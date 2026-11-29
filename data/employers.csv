@@ -150,7 +150,7 @@ fall-for-dance-north,Fall for Dance North Festival,P2,艺术节（Toronto）,,,h
 feheley-fine-arts,Feheley Fine Arts,P2,商业画廊（因纽特艺术）（Toronto）,,,,original,
 fidelity-investments-canada,Fidelity Investments Canada,P1,资产管理,workday,fil/wd3/fidelitycanada,https://careers.fidelity.ca/en/early-careers/,original,
 financial-consumer-agency-of-canada,Financial Consumer Agency of Canada,P2,公共部门（Ottawa）,,,,original,
-financial-modeling-prep,Financial Modeling Prep,P2,金融数据/FinTech SME,workday,michelinhr/wd3/Michelin,https://employmenthero.com/en-ca/jobs/organisations/financial-modeling-prep/,original,
+financial-modeling-prep,Financial Modeling Prep,P2,金融数据/FinTech SME,oracle,emgi.fa.ca3.oraclecloud.com/CX_1001,https://employmenthero.com/en-ca/jobs/organisations/financial-modeling-prep/,original,
 findev-canada,FinDev Canada,P2,政府发展金融机构（Crown）,,,https://jobs.workable.com/view/0879fa9e-008d-4cea-9e1e-710a2023350c,original,
 fintrac,FINTRAC,P2,公共部门（Ottawa）,,,,original,
 first-capital-reit,First Capital REIT,P2,房地产,,,https://fcr.ca/careers/,original,
@@ -309,7 +309,7 @@ osfi,OSFI,P1,公共部门,,,https://www.osfi-bsif.gc.ca/en/careers/job-opportuni
 ottawa-art-gallery,Ottawa Art Gallery (OAG),P2,美术馆(渥太华),,,https://oaggao.ca/about-us/careers-and-opportunities/,original,
 ottawa-chamberfest,Ottawa Chamberfest,P2,艺术节（Ottawa）,,,https://www.ottawafestivals.ca/jobs,original,
 ottawa-jazz-festival,Ottawa Jazz Festival,P2,艺术节（Ottawa）,,,https://www.ottawafestivals.ca/jobs,original,
-oxford-properties,Oxford Properties,P2,房地产,same_as:omers,,https://careers.omers.com/ca/en/Oxford-Careers,original,
+oxford-properties,Oxford Properties,P2,房地产,workday,omers/wd3/OMERS_External,https://careers.omers.com/ca/en/Oxford-Careers,original,
 pacart,PACART,P2,艺术品物流（（城市待核实））,,,http://pacart.ca/employment/,original,
 pact,Professional Association of Canadian Theatres (PACT),P2,艺术服务组织（兼招聘板）（Toronto）,,,,original,
 park-lawn-corporation,Park Lawn Corporation,P2,殡葬服务（Toronto）,ultipro,recruiting.ultipro.com/SIG1005SIGM/25f0a774-289e-4deb-a0c0-2982887ab0ba,https://www.parklawncorp.com/careers/,original,
@@ -327,7 +327,7 @@ power-corporation-great-west-lifeco,Power Corporation / Great-West Lifeco,P1,金
 procter-gamble-canada,Procter & Gamble Canada,P1,消费品,workday,pg/wd5/1000,https://www.pgcareers.com/location-Canada,original,
 protiviti-canada,Protiviti Canada,P2,咨询/内审,workday,roberthalf/wd1/ProtivitiNA,https://www.protiviti.com/us-en/careers,original,
 psp-investments,PSP Investments,P1,养老金,workday,investpsp/wd3/psp_careers,https://www.investpsp.com/en/work/careers/,original,
-publicis-sapient,Publicis Sapient,P2,咨询/科技,,,,original,
+publicis-sapient,Publicis Sapient,P2,咨询/科技,,,https://careers.publicissapient.com/,original,
 purolator,Purolator,P2,物流,successfactors,https://careers.purolator.com,https://careers.purolator.com/?locale=en_US,original,
 purpose-investments,Purpose Investments,P2,资产管理,,,https://www.purposeinvest.com/careers,original,
 pwc-canada,PwC Canada,P0,Big4,phenom,https://jobs-ca.pwc.com/ca/en,https://jobs-ca.pwc.com/campus/ca/en/new-graduate-opportunities,original,
@@ -543,14 +543,14 @@ optimum-assurance-generale,Optimum Assurance générale,P2,自动发现（Job Ba
 yunshang-rice-noodle,Yunshang Rice Noodle,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-21
 napkin-marketing,Napkin Marketing Inc.,P2,自动发现（Job Bank）,,,https://napkinmarketing.com/join-our-team/,auto:jobbank,2026-11-21
 stonelife-landscaping,Stonelife Landscaping Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-23
-humanbranding,HumanBranding,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-23
-forward,FORWARD,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-23
+humanbranding,HumanBranding,P2,自动发现（Job Bank）,,,https://humanbranding.com/careers,auto:jobbank,2026-11-23
+forward,FORWARD,P2,自动发现（Job Bank）,,,https://forward.com/about-us/employment/,auto:jobbank,2026-11-23
 ministry-health-ministere-de-la-sante,Ministry of Health / Ministère de la Santé,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-23
 betterview-construction,Betterview Construction Ltd,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-23
 engel-volkers-ottawa,Engel & Völkers Ottawa,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-23
 lemond-food,LEMOND FOOD CORP,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-23
 concord-premium-meats,CONCORD PREMIUM MEATS,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-24
-landinc,LANDinc,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-24
+landinc,LANDinc,P2,自动发现（Job Bank）,jazzhr,landinc,https://www.landinc.ca/careers-1,auto:jobbank,2026-11-24
 sauga-tax,SAUGA TAX,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-24
 global-media-communications,Global Media Communications,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-24
 appliance-recycling-enterprises,Canadian Appliance Recycling Enterprises Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-24
@@ -561,20 +561,21 @@ kingstec-technologies,Kingstec Technologies Inc,P2,自动发现（Job Bank）,,,
 white-cap,White Cap Canada Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-25
 ampfinity-electric,Ampfinity Electric Inc,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-25
 vape-daddy-distributors,Vape Daddy Distributors,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-25
-epic-investment-services,Epic Investment Services,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-25
+epic-investment-services,Epic Investment Services,P2,自动发现（Job Bank）,,,https://epicinvestmentservices.com/careers/,auto:jobbank,2026-11-25
 patisserie-monaco,Patisserie Monaco,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-25
-hakim-optical,Hakim Optical,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-26
+hakim-optical,Hakim Optical,P2,自动发现（Job Bank）,,,https://hakimoptical.ca/careers/,auto:jobbank,2026-11-26
 meherleen-consulting,Meherleen Consulting Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-26
-rxfood,RxFood,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-26
-scott-mission,Scott Mission,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-26
+rxfood,RxFood,P2,自动发现（Job Bank）,,,https://rxfood.com/careers,auto:jobbank,2026-11-26
+scott-mission,Scott Mission,P2,自动发现（Job Bank）,,,https://scottmission.com/employment-opportunities/,auto:jobbank,2026-11-26
 4sight-search-solutions,4Sight Search Solutions Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-26
 etobicoke-cpas,Etobicoke CPAs,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-26
 brace-law-professional,Brace Law Professional Corporation,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-26
-avante-security,Avante Security Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-28
-all-seniors-care-living-centers,All Seniors Care Living Centers,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-28
+avante-security,Avante Security Inc.,P2,自动发现（Job Bank）,,,https://www.avantesecurity.com/careers/,auto:jobbank,2026-11-28
+all-seniors-care-living-centers,All Seniors Care Living Centers,P2,自动发现（Job Bank）,,,https://www.allseniorscare.com/careers/,auto:jobbank,2026-11-28
 melbourne-property-management,Melbourne Property Management Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-28
 little-galaxy-childcare,Little Galaxy Childcare,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-28
 catsa,CATSA,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-28
 pristine-promotions,Pristine Promotions,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-28
 pristine-printing,PRISTINE PRINTING INC.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-28
 breezecome-home-services,BREEZECOME HOME SERVICES,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-28
+trident-builders,Trident Builders,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-29

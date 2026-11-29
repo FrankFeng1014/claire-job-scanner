@@ -39,6 +39,11 @@
   "first_ok": "2026-11-10",
   "kind": "page"
  },
+ "all-seniors-care-living-centers": {
+  "arg": "https://www.allseniorscare.com/careers/",
+  "first_ok": "2026-11-29",
+  "kind": "page"
+ },
  "allied-properties-reit": {
   "arg": "alliedreit",
   "first_ok": "2026-11-10",
@@ -112,6 +117,11 @@
  "avanade": {
   "arg": "https://www.avanade.com/en-ca/career",
   "first_ok": "2026-11-09",
+  "kind": "page"
+ },
+ "avante-security": {
+  "arg": "https://www.avantesecurity.com/careers/",
+  "first_ok": "2026-11-29",
   "kind": "page"
  },
  "avison-young": {
@@ -589,6 +599,11 @@
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
+ "epic-investment-services": {
+  "arg": "https://epicinvestmentservices.com/careers/",
+  "first_ok": "2026-11-29",
+  "kind": "page"
+ },
  "eq-bank": {
   "arg": "eqbank",
   "first_ok": "2026-11-08",
@@ -650,9 +665,9 @@
   "kind": "workday"
  },
  "financial-modeling-prep": {
-  "arg": "michelinhr/wd3/Michelin",
+  "arg": "emgi.fa.ca3.oraclecloud.com/CX_1001",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "oracle"
  },
  "findev-canada": {
   "arg": "https://jobs.workable.com/view/0879fa9e-008d-4cea-9e1e-710a2023350c",
@@ -678,6 +693,11 @@
   "arg": "foresters/wd3/ForestersFinancialCareers",
   "first_ok": "2026-11-10",
   "kind": "workday"
+ },
+ "forward": {
+  "arg": "https://forward.com/about-us/employment/",
+  "first_ok": "2026-11-29",
+  "kind": "page"
  },
  "fsra": {
   "arg": "fsra/wd3/FSRA_Careers",
@@ -784,6 +804,11 @@
   "first_ok": "2026-11-10",
   "kind": "page"
  },
+ "hakim-optical": {
+  "arg": "https://hakimoptical.ca/careers/",
+  "first_ok": "2026-11-29",
+  "kind": "page"
+ },
  "harbourfront-centre": {
   "arg": "https://harbourfrontcentre.com/careers/",
   "first_ok": "2026-11-08",
@@ -828,6 +853,11 @@
   "arg": "hoopp/wd10/HOOPPStudent;hoopp/wd10/HOOPP",
   "first_ok": "2026-11-08",
   "kind": "workday"
+ },
+ "humanbranding": {
+  "arg": "https://humanbranding.com/careers",
+  "first_ok": "2026-11-29",
+  "kind": "page"
  },
  "humberview-group": {
   "arg": "https://www.humberviewgroup.com/en/careers",
@@ -998,6 +1028,11 @@
   "arg": "https://careers.loreal.com",
   "first_ok": "2026-11-08",
   "kind": "radancy"
+ },
+ "landinc": {
+  "arg": "landinc",
+  "first_ok": "2026-11-29",
+  "kind": "jazzhr"
  },
  "laurentian-bank": {
   "arg": "https://www.laurentianbank.ca/en/about-us/careers",
@@ -1469,6 +1504,11 @@
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
+ "publicis-sapient": {
+  "arg": "https://careers.publicissapient.com/",
+  "first_ok": "2026-11-29",
+  "kind": "page"
+ },
  "purolator": {
   "arg": "https://careers.purolator.com",
   "first_ok": "2026-11-09",
@@ -1589,6 +1629,11 @@
   "first_ok": "2026-11-08",
   "kind": "ultipro"
  },
+ "rxfood": {
+  "arg": "https://rxfood.com/careers",
+  "first_ok": "2026-11-29",
+  "kind": "page"
+ },
  "s-p-global": {
   "arg": "spgi/wd5/SPGI_Careers",
   "first_ok": "2026-11-08",
@@ -1618,6 +1663,11 @@
   "arg": "https://jobs.scotiabank.com",
   "first_ok": "2026-11-08",
   "kind": "successfactors"
+ },
+ "scott-mission": {
+  "arg": "https://scottmission.com/employment-opportunities/",
+  "first_ok": "2026-11-29",
+  "kind": "page"
  },
  "secret-city": {
   "arg": "https://www.secretcityadventures.com",
