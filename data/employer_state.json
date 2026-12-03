@@ -1040,7 +1040,7 @@
   "kind": "page"
  },
  "lcbo": {
-  "arg": "lcbo/wd3/LCBOCareerSite",
+  "arg": "lcbo/wd3/LCBOCareerSite;lcbo/wd3/en",
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
