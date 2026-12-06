@@ -1135,7 +1135,7 @@
   "kind": "phenom"
  },
  "mastercard-canada": {
-  "arg": "mastercard/wd1/campus",
+  "arg": "mastercard/wd1/CorporateCareers",
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
