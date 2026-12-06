@@ -9,6 +9,11 @@
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
+ "active-dynamics": {
+  "arg": "https://www.activedynamics.com/careers",
+  "first_ok": "2026-12-06",
+  "kind": "page"
+ },
  "adobe-canada": {
   "arg": "adobe/wd5/external_experienced",
   "first_ok": "2026-11-10",
@@ -227,6 +232,11 @@
  "c-d-howe-institute": {
   "arg": "https://cdhowe.org/careers",
   "first_ok": "2026-11-08",
+  "kind": "page"
+ },
+ "c-s-construction": {
+  "arg": "https://csconstruction.com/careers/",
+  "first_ok": "2026-12-06",
   "kind": "page"
  },
  "caat-pension-plan": {
@@ -1044,6 +1054,11 @@
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
+ "led-giant": {
+  "arg": "https://www.ledgiant.ca/careers",
+  "first_ok": "2026-12-06",
+  "kind": "page"
+ },
  "library-and-archives-canada": {
   "arg": "https://www.canada.ca/en/library-archives/corporate/join-team/career.html",
   "first_ok": "2026-11-08",
@@ -1058,6 +1073,11 @@
   "arg": "fa-epmd-saasfaprod1.fa.ocs.oraclecloud.com/CX_3001",
   "first_ok": "2026-11-10",
   "kind": "oracle"
+ },
+ "linezero": {
+  "arg": "https://www.linezero.com/careers",
+  "first_ok": "2026-12-06",
+  "kind": "page"
  },
  "lmc-diabetes-endocrinology": {
   "arg": "lmcdiabetesendocrinology",
@@ -1527,6 +1547,11 @@
  "questrade": {
   "arg": "https://jobs.dayforcehcm.com/qfg/CANDIDATEPORTAL",
   "first_ok": "2026-11-08",
+  "kind": "page"
+ },
+ "ran-foods": {
+  "arg": "https://www.ranfoods.com/careers",
+  "first_ok": "2026-12-06",
   "kind": "page"
  },
  "ratehub": {

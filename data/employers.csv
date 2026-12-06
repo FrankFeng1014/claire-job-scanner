@@ -44,7 +44,7 @@ bmo,BMO,P0,银行,phenom,https://jobs.bmo.com/ca/en,https://jobs.bmo.com/ca/en/r
 bombardier,Bombardier,P2,航空/制造,successfactors,https://jobs.bombardier.com,https://jobs.bombardier.com/?locale=en_CA,original,
 borrowell,Borrowell,P2,金融科技,workable,borrowell,https://borrowell.com/careers,original,
 boston-consulting-group,Boston Consulting Group,P0,咨询,phenom,https://careers.bcg.com/global/en,https://careers.bcg.com/early-careers,original,
-broadridge-canada,Broadridge Canada,P2,金融科技,workday,broadridge/wd5/Careers,https://broadridge.wd5.myworkdayjobs.com/Careers,original,
+broadridge-canada,Broadridge Canada,P2,金融科技,workday,broadridge/wd5/Careers;broadridge/wd5/cdn-cgi;broadridge/wd5/2c63faa5-3645-408e-9e7d-993d1ded53d1,https://broadridge.wd5.myworkdayjobs.com/Careers,original,
 brookfield,Brookfield,P0,资产管理,workday,brookfield/wd5/brookfield,https://www.brookfield.com/careers/career-opportunities,original,
 brooklin-concrete-products,Brooklin Concrete Products,P2,预制混凝土建材（Whitby (Durham)）,,,,original,
 brunswick-bierworks,Brunswick Bierworks,P2,饮料代工（Toronto）,,,https://www.brunswickbierworks.com/careers,original,
@@ -81,7 +81,7 @@ cgi,CGI,P1,科技/咨询,,,https://www.cgi.com/en/careers,original,
 chamber-music-society-of-mississauga,The Chamber Music Society of Mississauga Inc.,P2,艺术非营利/古典音乐演出,,,https://workinculture.ca/jobs-and-more/the-chamber-music-society-of-mississauga-inc-independent-contractor-marketing-audience-development-coordinator/,original,
 charles-river-associates-toronto,Charles River Associates (Toronto),P2,经济咨询,greenhouse,charlesriverassociates,https://job-boards.greenhouse.io/charlesriverassociates,original,
 choice-properties-reit,Choice Properties REIT,P2,房地产,workday,myview/wd3/Choice_Properties_REIT,https://www.choicereit.ca/join-the-team/,original,
-ci-financial,CI Financial,P1,资产管理,workday,ci/wd3/CI_FINANCIAL_EXTERNAL_CAREER-SITE,https://ci.wd3.myworkdayjobs.com/CI_FINANCIAL_EXTERNAL_CAREER-SITE,original,
+ci-financial,CI Financial,P1,资产管理,workday,ci/wd3/CI_FINANCIAL_EXTERNAL_CAREER-SITE;ci/wd3/cdn-cgi;ci/wd3/e2c64ceb-3187-4a88-b8f8-107c765e6efe,https://ci.wd3.myworkdayjobs.com/CI_FINANCIAL_EXTERNAL_CAREER-SITE,original,
 cibc,CIBC,P0,银行,workday,cibc/wd3/search;cibc/wd3/campus,https://www.cibc.com/en/about-cibc/careers/students-and-graduates/new-graduates.html,original,
 cibc-mellon,CIBC Mellon,P2,资产服务,,,https://www.cibcmellon.com/en/careers-home.jsp,original,
 ciena,Ciena,P1,科技（Ottawa）,workday,ciena/wd5/Careers,https://www.ciena.com/careers/students-new-graduates,original,
@@ -133,7 +133,7 @@ dream-unlimited,Dream Unlimited,P2,房地产,ultipro,recruiting.ultipro.ca/DRE50
 dying-with-dignity-canada,Dying With Dignity Canada,P2,非营利/倡导,,,https://www.dyingwithdignity.ca/?p=3209,original,
 ellisdon,EllisDon Corporation,P2,建筑,workday,ellisdon/wd3/Ellis-Don,https://www.ellisdon.com/work-with-us,original,
 emco-corporation,EMCO Corporation,P2,工业/水务分销,smartrecruiters,EMCOCorporation,https://careers.smartrecruiters.com/EMCOCorporation,original,
-enbridge,Enbridge,P1,能源,workday,enbridge/wd3/enbridge_careers,https://www.enbridge.com/work-with-enbridge/careers/post-secondary-students,original,
+enbridge,Enbridge,P1,能源,workday,enbridge/wd3/enbridge_careers;enbridge/wd3/cdn-cgi;enbridge/wd3/65adf7e0-16ec-4e4c-85d5-0941838e58bb,https://www.enbridge.com/work-with-enbridge/careers/post-secondary-students,original,
 eq-bank,EQ Bank,P1,银行,lever,eqbank,https://jobs.lever.co/eqbank,original,
 equifax-canada,Equifax Canada,P2,金融数据,,,https://careers.equifax.com/en/,original,
 equitable-life-of-canada,Equitable Life of Canada,P2,保险,,,,original,
@@ -206,7 +206,7 @@ ingenium,Ingenium,P2,博物馆（Ottawa）,,,https://ingenium.ca/en/careers,orig
 instacart-canada,Instacart Canada,P2,科技,greenhouse,instacart,,original,
 intact-financial,Intact Financial,P0,保险,workday,intactfc/wd3/intactfc,https://careers.intactfc.com/new-grads,original,
 integricon,Integricon,P2,房屋修复（Vaughan）,,,,original,
-interac,Interac,P1,金融科技,workday,interac/wd3/Interac,https://interac.wd3.myworkdayjobs.com/Interac,original,
+interac,Interac,P1,金融科技,workday,interac/wd3/Interac;interac/wd3/cdn-cgi;interac/wd3/3662a307-4198-4800-857a-8d9d67cb6072,https://interac.wd3.myworkdayjobs.com/Interac,original,
 intuit-canada,Intuit Canada,P1,科技,radancy,https://jobs.intuit.com,https://jobs.intuit.com,original,
 inuit-art-foundation,Inuit Art Foundation,P2,艺术服务组织（Toronto）,,,https://www.inuitartfoundation.org/work-with-us,original,
 invest-ontario,Invest Ontario,P2,公共部门,,,https://www.investontario.ca/careers,original,
@@ -243,7 +243,7 @@ magna-international,Magna International,P1,工业/制造,,,https://www.magna.com
 manulife,Manulife,P0,保险,workday,manulife/wd3/MFCJH_Jobs,https://careers.manulife.com/global/en/new-graduate,original,
 maple-leaf-foods,Maple Leaf Foods,P2,消费品,,,https://www.mapleleaffoods.com/careers/,original,
 marsh-canada,Marsh Canada,P2,保险经纪/风险,phenom,https://careers.marsh.com/global/en,https://careers.marsh.com,original,
-mastercard-canada,Mastercard Canada,P1,支付,workday,mastercard/wd1/campus,https://careers.mastercard.com/us/en/search-results,original,
+mastercard-canada,Mastercard Canada,P1,支付,workday,mastercard/wd1/CorporateCareers,https://careers.mastercard.com/us/en/search-results,original,
 mattamy-homes,Mattamy Homes,P2,房地产,,,https://jobs.jobvite.com/mattamyhomes,original,
 mckinsey-company,McKinsey & Company,P0,咨询,,,https://www.mckinsey.com/ca/careers,original,
 mcmichael-canadian-art-collection,McMichael Canadian Art Collection,P2,博物馆,,,https://mcmichael.com/jobs/,original,
@@ -339,7 +339,7 @@ rbc,RBC,P0,银行,phenom,https://jobs.rbc.com/ca/en,https://jobs.rbc.com/ca/en/s
 red-head-gallery,Red Head Gallery,P2,画廊/艺术家合作社,,,https://www.redheadgallery.org,original,
 redstone-food-group,Redstone Food Group,P2,商业烘焙/自有品牌食品（Mississauga）,,,,original,
 region-of-peel,Region of Peel,P2,公共部门,,,https://peelregion.ca/careers,original,
-relx-lexisnexis-canada,RELX / LexisNexis Canada,P2,信息服务/出版,workday,relx/wd3/relx,https://relx.wd3.myworkdayjobs.com/relx,original,
+relx-lexisnexis-canada,RELX / LexisNexis Canada,P2,信息服务/出版,workday,relx/wd3/relx;relx/wd3/cdn-cgi;relx/wd3/624e8440-2f2d-4a9c-a168-84fe722a98da,https://relx.wd3.myworkdayjobs.com/relx,original,
 restaurant-brands-international,Restaurant Brands International,P2,消费品,phenom,https://careers.rbi.com/global/en,https://careers.rbi.com/global/en,original,
 rexall-pharmacy-group,Rexall Pharmacy Group,P2,连锁药房零售（GTA（总部待核实））,,,https://careers.rexall.ca/,original,
 rga-canada,RGA Canada,P2,再保险,workday,rgare/wd1/Careers,https://www.rgare.com/careers,original,
@@ -415,7 +415,7 @@ theatre-direct,Theatre Direct,P2,剧团（青少年剧）（Toronto）,,,,origin
 theatre-passe-muraille,Theatre Passe Muraille,P2,剧团（Toronto）,,,https://www.passemuraille.ca/employment-opportunities/,original,
 thomson-reuters,Thomson Reuters,P0,科技/信息,workday,thomsonreuters/wd5/External_Career_Site,https://www.thomsonreuters.com/en/careers.html,original,
 tiff,TIFF,P2,文化机构,,,https://tiff.net/careers,original,
-tmx-group,TMX Group,P1,资本市场,workday,tmx/wd3/TMX_Careers,https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers,original,
+tmx-group,TMX Group,P1,资本市场,workday,tmx/wd3/TMX_Careers;tmx/wd3/cdn-cgi;tmx/wd3/bc7a62f5-7b5b-4d17-af8e-2bd8aeeed796,https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers,original,
 toronto-arts-council,Toronto Arts Council,P2,公共部门/文化,,,https://torontoartsfoundation.org/opportunities/,original,
 toronto-biennial-of-art,Toronto Biennial of Art,P2,艺术/当代艺术,,,https://torontobiennial.org/opportunities,original,
 toronto-dance-theatre,Toronto Dance Theatre,P2,舞团（Toronto）,,,https://tdt.org/about/careers/,original,
@@ -476,7 +476,7 @@ dawson-partners,Dawson Partners Inc.,P2,自动发现（Job Bank）,bamboohr,daws
 investment-regulatory-organization,Canadian Investment Regulatory Organization,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-09
 sapling-financial-consultants,Sapling Financial Consultants Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-09
 sns-tax-professional,SNS Tax Professional Corporation,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-09
-ringcentral,RingCentral Canada Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-09
+ringcentral,RingCentral Canada Inc.,P2,自动发现（Job Bank）,workday,ringcentral/wd1/RingCentral_Careers,https://www.ringcentral.com/company/careers/overview.html,auto:jobbank,2026-11-09
 toradex-solutions,Toradex Solutions Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-09
 springfield-college,Springfield College,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-09
 philrobben,Philrobben Group,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-11-09
@@ -591,19 +591,19 @@ wellfab-services,WellFab Services Ltd.,P2,自动发现（Job Bank）,,,,auto:job
 house-commons,House of Commons (Employees),P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-02
 pod,The Pod Group,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-03
 inflector-environmental-services,Inflector Environmental Services,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-03
-ran-foods,Ran Foods Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-03
+ran-foods,Ran Foods Inc.,P2,自动发现（Job Bank）,,,https://www.ranfoods.com/careers,auto:jobbank,2026-12-03
 metelix-products,Metelix Products Inc,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-03
 printing-house,The Printing House,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-04
-led-giant,LED GIANT,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-04
+led-giant,LED GIANT,P2,自动发现（Job Bank）,,,https://www.ledgiant.ca/careers,auto:jobbank,2026-12-04
 s-e-a-consulting,S.E.A. Consulting,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-04
 englobe,Englobe Corp.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-04
 canbilt,CANBILT Group,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-04
 faster-delivery,FASTER DELIVERY,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-04
-c-s-construction,C&S construction,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-04
+c-s-construction,C&S construction,P2,自动发现（Job Bank）,,,https://csconstruction.com/careers/,auto:jobbank,2026-12-04
 rpm-home-team,RPM @ Home Team Ltd,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-04
 load-king-tranport,LOAD KING TRANPORT,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-04
-active-dynamics,Active Dynamics,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-05
+active-dynamics,Active Dynamics,P2,自动发现（Job Bank）,,,https://www.activedynamics.com/careers,auto:jobbank,2026-12-05
 standards-council,Standards Council of Canada,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-05
 coldwell-banker-real-estate-management-leaders,coldwell banker real estate management leaders,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-05
-linezero,LineZero Corporation,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-05
+linezero,LineZero Corporation,P2,自动发现（Job Bank）,,,https://www.linezero.com/careers,auto:jobbank,2026-12-05
 love-environment,Love Environment Inc,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-05
