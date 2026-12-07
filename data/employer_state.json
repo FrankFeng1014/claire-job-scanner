@@ -205,7 +205,7 @@
   "kind": "phenom"
  },
  "broadridge-canada": {
-  "arg": "broadridge/wd5/Careers",
+  "arg": "broadridge/wd5/Careers;broadridge/wd5/cdn-cgi;broadridge/wd5/2c63faa5-3645-408e-9e7d-993d1ded53d1",
   "first_ok": "2026-11-09",
   "kind": "workday"
  },
