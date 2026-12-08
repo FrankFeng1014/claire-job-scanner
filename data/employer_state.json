@@ -1604,6 +1604,11 @@
   "first_ok": "2026-11-08",
   "kind": "bamboohr"
  },
+ "ringcentral": {
+  "arg": "ringcentral/wd1/RingCentral_Careers",
+  "first_ok": "2026-12-08",
+  "kind": "workday"
+ },
  "riocan-reit": {
   "arg": "riocan",
   "first_ok": "2026-11-08",
