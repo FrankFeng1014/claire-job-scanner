@@ -1464,6 +1464,11 @@
   "first_ok": "2026-11-10",
   "kind": "page"
  },
+ "patel-brown": {
+  "arg": "http://www.patelbrown.com",
+  "first_ok": "2026-12-11",
+  "kind": "page"
+ },
  "pathstreams": {
   "arg": "https://pathstreams.ca/careers",
   "first_ok": "2026-11-10",
