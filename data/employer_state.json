@@ -15,9 +15,9 @@
   "kind": "page"
  },
  "adobe-canada": {
-  "arg": "adobe/wd5/external_experienced",
+  "arg": "https://careers.adobe.com/us/en",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "phenom"
  },
  "aga-khan-museum": {
   "arg": "https://agakhanmuseum.org/current-job-openings/",
@@ -93,6 +93,11 @@
   "arg": "aritzia/wd3/External",
   "first_ok": "2026-11-10",
   "kind": "workday"
+ },
+ "armour-insurance-brokers": {
+  "arg": "https://www.armourinsurance.ca/careers",
+  "first_ok": "2026-12-13",
+  "kind": "page"
  },
  "armstrong-fluid-technology": {
   "arg": "armstrongfluidtechnology",
@@ -664,6 +669,11 @@
   "first_ok": "2026-11-10",
   "kind": "page"
  },
+ "fairweather": {
+  "arg": "https://www.fairweather.com/careers",
+  "first_ok": "2026-12-13",
+  "kind": "page"
+ },
  "fall-for-dance-north": {
   "arg": "https://www.ffdnorth.com/about/join-our-team",
   "first_ok": "2026-11-10",
@@ -980,9 +990,9 @@
   "kind": "page"
  },
  "kearney": {
-  "arg": "https://kearney.recsolu.com/job_boards/1",
+  "arg": "kearney/wd504/External;kearney/wd504/cdn-cgi",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "workday"
  },
  "kenvue-canada": {
   "arg": "kenvue/wd5/kenvue",
