@@ -1590,7 +1590,7 @@
   "kind": "page"
  },
  "relx-lexisnexis-canada": {
-  "arg": "relx/wd3/relx;relx/wd3/cdn-cgi;relx/wd3/624e8440-2f2d-4a9c-a168-84fe722a98da",
+  "arg": "relx/wd3/relx",
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
