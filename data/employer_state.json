@@ -1969,6 +1969,11 @@
   "first_ok": "2026-11-08",
   "kind": "page"
  },
+ "toronto-children-s-chorus": {
+  "arg": "http://torontochildrenschorus.com",
+  "first_ok": "2026-12-16",
+  "kind": "page"
+ },
  "toronto-dance-theatre": {
   "arg": "https://tdt.org/about/careers/",
   "first_ok": "2026-11-10",
