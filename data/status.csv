@@ -1,5 +1,4 @@
 id,name,status,detail,relevant_now,checked,scan_state,jobs_found,complete,note
-3m-canada,3M Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs,0,2026-12-18,failed,0,no,
 accenture-canada,Accenture Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs,0,2026-12-18,failed,0,no,
 altus-group,Altus Group,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://altusgroup.wd3.myworkdayjobs.com/wday/cxs/altusgroup/AltusGroup/jobs,0,2026-12-18,failed,0,no,
 amd-canada,AMD Canada,fail,"page: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs?location=Markham (Caused by ConnectTimeoutErr",0,2026-12-18,failed,0,no,
@@ -21,19 +20,19 @@ citi-canada,Citi Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requ
 colliers,Colliers,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://colliers.wd3.myworkdayjobs.com/wday/cxs/colliers/Colliers-External-Career-Site/jobs,0,2026-12-18,failed,0,no,
 corus-entertainment,Corus Entertainment,fail,"page: SSLError: HTTPSConnectionPool(host='www.corus.ca', port=443): Max retries exceeded with url: /en/careers/ (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAN",0,2026-12-18,failed,0,no,
 cpkc,CPKC,fail,"page: SSLError: HTTPSConnectionPool(host='careers.cpkcr.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, ""[SSL: CERTI",0,2026-12-18,failed,0,no,
+cushman-wakefield-canada,Cushman & Wakefield Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/External/jobs,0,2026-12-18,failed,0,no,
 diageo-canada,Diageo Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs,0,2026-12-18,failed,0,no,
-ellisdon,EllisDon Corporation,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ellisdon.wd3.myworkdayjobs.com/wday/cxs/ellisdon/Ellis-Don/jobs,0,2026-12-18,failed,0,no,
-enbridge,Enbridge,fail,workday: HTTPError: 404 Client Error: Not Found for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/115039ae-1763-4809-aee4-4788626c3420/jobs,0,2026-12-18,failed,0,no,
+enbridge,Enbridge,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/115039ae-1763-4809-aee4-4788626c3420/jobs,0,2026-12-18,failed,0,no,
 fidelity-investments-canada,Fidelity Investments Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/fidelitycanada/jobs,0,2026-12-18,failed,0,no,
 findev-canada,FinDev Canada,fail,page: HTTPError: 410 Client Error: Gone for url: https://jobs.workable.com/view/23H94p8G1Rrgw7VSvHTynA/hybrid-analyst%2C-investments-in-montreal-at-findev-canada,0,2026-12-18,failed,0,no,
 foresters-financial,Foresters Financial,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://foresters.wd3.myworkdayjobs.com/wday/cxs/foresters/ForestersFinancialCareers/jobs,0,2026-12-18,failed,0,no,
 fsra,FSRA,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fsra.wd3.myworkdayjobs.com/wday/cxs/fsra/FSRA_Careers/jobs,0,2026-12-18,failed,0,no,
-general-mills-canada,General Mills Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs,0,2026-12-18,failed,0,no,
 genumark,Genumark,fail,successfactors: HTTPError: 404 Client Error: Not Found for url: https://genumark.espwebsites.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0,0,2026-12-18,failed,0,no,
 giant-tiger,Giant Tiger,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://gianttiger.wd3.myworkdayjobs.com/wday/cxs/gianttiger/gianttiger/jobs,0,2026-12-18,failed,0,no,
 holt-renfrew,Holt Renfrew,fail,page: HTTPError: 403 Client Error: Forbidden for url: https://www.holtrenfrew.com/en/careers,0,2026-12-18,failed,0,no,
 home-depot-canada,Home Depot Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepotCanada/jobs,0,2026-12-18,failed,0,no,
 hydro-ottawa,Hydro Ottawa,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://hydroottawa.wd3.myworkdayjobs.com/wday/cxs/hydroottawa/hydro_ottawa_careersite/jobs,0,2026-12-18,failed,0,no,
+ia-financial-group,iA Financial Group,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ia.wd3.myworkdayjobs.com/wday/cxs/ia/Professional/jobs,0,2026-12-18,failed,0,no,
 imco,IMCO,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://imcoinvest.wd3.myworkdayjobs.com/wday/cxs/imcoinvest/IMCO/jobs,0,2026-12-18,failed,0,no,
 intact-financial,Intact Financial,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://intactfc.wd3.myworkdayjobs.com/wday/cxs/intactfc/intactfc/jobs,0,2026-12-18,failed,0,no,
 interac,Interac,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://interac.wd3.myworkdayjobs.com/wday/cxs/interac/6b0ae3c3-fc26-4555-9f7a-e1c3c09622c2/jobs,0,2026-12-18,failed,0,no,
@@ -43,11 +42,9 @@ kimberly-clark-canada,Kimberly-Clark Canada,fail,page: HTTPError: 403 Client Err
 kinaxis,Kinaxis,fail,page: HTTPError: 405 Client Error: Not Allowed for url: https://careers-kinaxis.icims.com/jobs/search,0,2026-12-18,failed,0,no,
 kpmg-canada,KPMG Canada,fail,"sitemap: ConnectTimeout: HTTPSConnectionPool(host='careers.kpmg.ca', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(hos",0,2026-12-18,failed,0,no,
 lcbo,LCBO,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://lcbo.wd3.myworkdayjobs.com/wday/cxs/lcbo/en/jobs,0,2026-12-18,failed,0,no,
-led-giant,LED GIANT,fail,"page: ConnectionError: HTTPSConnectionPool(host='www.ledgiant.ca', port=443): Max retries exceeded with url: /careers (Caused by NewConnectionError(""HTTPSConnection(host='ww",0,2026-12-18,failed,0,no,
 manulife,Manulife,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs,0,2026-12-18,failed,0,no,
 mastercard-canada,Mastercard Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs,0,2026-12-18,failed,0,no,
 mckinsey-company,McKinsey & Company,fail,"page: ReadTimeout: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=25)",0,2026-12-18,failed,0,no,
-mercer-canada,Mercer Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs,0,2026-12-18,failed,0,no,
 moneris,Moneris,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://moneris.wd3.myworkdayjobs.com/wday/cxs/moneris/Moneris/jobs,0,2026-12-18,failed,0,no,
 morningstar-dbrs,Morningstar DBRS,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/jobs,0,2026-12-18,failed,0,no,
 mosaic-north-america,Mosaic North America,fail,"page: SSLError: HTTPSConnectionPool(host='mosaicjobs.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME]",0,2026-12-18,failed,0,no,
@@ -60,7 +57,6 @@ ontario-teachers-pension-plan,Ontario Teachers' Pension Plan,fail,workday: HTTPE
 optrust,OPTrust,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://optrust.wd3.myworkdayjobs.com/wday/cxs/optrust/OPTrust/jobs,0,2026-12-18,failed,0,no,
 oxford-properties,Oxford Properties,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/OMERS_External/jobs,0,2026-12-18,failed,0,no,
 pepsico-canada,PepsiCo Canada,fail,"page: ConnectTimeout: HTTPSConnectionPool(host='www.pepsicojobs.com', port=443): Max retries exceeded with url: /main/our-locations/northamerica/canada (Caused by ConnectTi",0,2026-12-18,failed,0,no,
-piper-arms,PIPER ARMS,fail,"page: ConnectTimeout: HTTPSConnectionPool(host='piperarms.com', port=443): Max retries exceeded with url: /job-openings/ (Caused by ConnectTimeoutError(<HTTPSConnection(hos",0,2026-12-18,failed,0,no,
 porter-airlines,Porter Airlines,fail,"page: ConnectTimeout: HTTPSConnectionPool(host='careers.flyporter.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ca",0,2026-12-18,failed,0,no,
 procter-gamble-canada,Procter & Gamble Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs,0,2026-12-18,failed,0,no,
 protiviti-canada,Protiviti Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://roberthalf.wd1.myworkdayjobs.com/wday/cxs/roberthalf/ProtivitiNA/jobs,0,2026-12-18,failed,0,no,
@@ -68,9 +64,8 @@ psp-investments,PSP Investments,fail,workday: HTTPError: 429 Client Error: Too M
 purpose-investments,Purpose Investments,fail,page: HTTPError: 429 Client Error: Too Many Requests for url: https://www.purposeinvest.com/careers,0,2026-12-18,failed,0,no,
 relx-lexisnexis-canada,RELX / LexisNexis Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/relx/jobs,0,2026-12-18,failed,0,no,
 rga-canada,RGA Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://rgare.wd1.myworkdayjobs.com/wday/cxs/rgare/Careers/jobs,0,2026-12-18,failed,0,no,
-royal-academy-of-dance-canada,Royal Academy of Dance (Canada),fail,page: HTTPError: 403 Client Error: Forbidden for url: https://www.royalacademyofdance.org/en-au/about-the-rad/work-at-the-rad/,0,2026-12-18,failed,0,no,
+ringcentral,RingCentral Canada Inc.,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ringcentral.wd1.myworkdayjobs.com/wday/cxs/ringcentral/RingCentral_Careers/jobs,0,2026-12-18,failed,0,no,
 rsm-canada,RSM Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://rsm.wd1.myworkdayjobs.com/wday/cxs/rsm/RSMCareers/jobs,0,2026-12-18,failed,0,no,
-s-p-global,S&P Global (Ratings),fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs,0,2026-12-18,failed,0,no,
 state-street-canada,State Street Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs,0,2026-12-18,failed,0,no,
 sun-life,Sun Life,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/Experienced-Jobs/jobs,0,2026-12-18,failed,0,no,
 tc-energy,TC Energy,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tcenergy.wd3.myworkdayjobs.com/wday/cxs/tcenergy/CAREER_SITE_TC/jobs,0,2026-12-18,failed,0,no,
@@ -78,20 +73,24 @@ td-bank,TD Bank,fail,workday: HTTPError: 429 Client Error: Too Many Requests for
 thomson-reuters,Thomson Reuters,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs,0,2026-12-18,failed,0,no,
 tmx-group,TMX Group,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tmx.wd3.myworkdayjobs.com/wday/cxs/tmx/c41cebcc-f7a0-4878-b583-d24d26985179/jobs,0,2026-12-18,failed,0,no,
 toronto-public-library-foundation,Toronto Public Library Foundation,fail,"page: ConnectTimeout: HTTPSConnectionPool(host='tplfoundation.ca', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=",0,2026-12-18,failed,0,no,
+toyota-canada,Toyota Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs,0,2026-12-18,failed,0,no,
+transunion-canada,TransUnion Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/transunion/jobs,0,2026-12-18,failed,0,no,
 unilever-canada,Unilever Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs,0,2026-12-18,failed,0,no,
 visa-canada,Visa Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Early_Careers/jobs,0,2026-12-18,failed,0,no,
+walmart-canada,Walmart Canada,fail,workday: HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs,0,2026-12-18,failed,0,no,
+3m-canada,3M Canada,ok,workday: 20 个职位,0,2026-12-18,partial,20,no,第 2 页读取失败（HTTPError），已读 20 个
 active-dynamics,Active Dynamics,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-adobe-canada,Adobe Canada,ok,phenom: 271 个职位,0,2026-12-18,complete,271,yes,
+adobe-canada,Adobe Canada,ok,phenom: 266 个职位,0,2026-12-18,complete,266,yes,
 aga-khan-museum,Aga Khan Museum,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 agincourt-community-services-association,Agincourt Community Services Association,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-air-canada,Air Canada,ok,phenom: 47 个职位,0,2026-12-18,complete,47,yes,
+air-canada,Air Canada,ok,phenom: 42 个职位,0,2026-12-18,complete,42,yes,
 albourne-partners,Albourne Partners (Canada),ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 alectra-utilities,Alectra Utilities,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 all-seniors-care-living-centers,All Seniors Care Living Centers,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页：无法确认是否读全，只用于发现新职位
 allied-properties-reit,Allied Properties REIT,ok,lever: 12 个职位,4,2026-12-18,complete,12,yes,
 amazon-canada,Amazon Canada,ok,amazon: 342 个职位,7,2026-12-18,complete,342,yes,
-american-express-canada,American Express Canada,ok,oracle: 396 个职位,0,2026-12-18,complete,396,yes,
-amir-quality-meats,Amir Quality Meats,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+american-express-canada,American Express Canada,ok,oracle: 397 个职位,0,2026-12-18,complete,397,yes,
+amir-quality-meats,Amir Quality Meats,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页：无法确认是否读全，只用于发现新职位
 anova-fertility,ANOVA Fertility & Reproductive Health,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 aon-canada,Aon Canada,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 armour-insurance-brokers,Armour Insurance Brokers Ltd,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
@@ -108,14 +107,14 @@ bain-company,Bain & Company,ok,page: 10 个职位,0,2026-12-18,unverified,10,no,
 ballet-jorgen,Ballet Jörgen,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 bank-of-canada,Bank of Canada,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 bata-shoe-museum,Bata Shoe Museum,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-bdc,BDC,ok,workday: 35 个职位,0,2026-12-18,complete,35,yes,
-bell-canada,Bell Canada,ok,successfactors: 126 个职位,5,2026-12-18,complete,126,yes,
-blackrock,BlackRock,ok,radancy: 264 个职位,0,2026-12-18,complete,264,yes,
-bloomberg-toronto,Bloomberg (Toronto),ok,avature: 175 个职位,0,2026-12-18,partial,175,no,报告共 287 个，实际只读到 175 个
-bmo,BMO,ok,phenom: 589 个职位,40,2026-12-18,complete,589,yes,
-bombardier,Bombardier,ok,successfactors: 537 个职位,0,2026-12-18,partial,537,no,报告共 652 个，实际只读到 537 个
+bdc,BDC,ok,workday: 32 个职位,0,2026-12-18,complete,32,yes,
+bell-canada,Bell Canada,ok,successfactors: 121 个职位,3,2026-12-18,complete,121,yes,
+blackrock,BlackRock,ok,radancy: 267 个职位,0,2026-12-18,complete,267,yes,
+bloomberg-toronto,Bloomberg (Toronto),ok,avature: 174 个职位,0,2026-12-18,partial,174,no,报告共 286 个，实际只读到 174 个
+bmo,BMO,ok,phenom: 558 个职位,35,2026-12-18,complete,558,yes,
+bombardier,Bombardier,ok,successfactors: 550 个职位,0,2026-12-18,partial,550,no,报告共 651 个，实际只读到 550 个
 borrowell,Borrowell,ok,workable: 5 个职位,0,2026-12-18,complete,5,yes,
-boston-consulting-group,Boston Consulting Group,ok,phenom: 969 个职位,1,2026-12-18,complete,969,yes,
+boston-consulting-group,Boston Consulting Group,ok,phenom: 968 个职位,1,2026-12-18,complete,968,yes,
 brunswick-bierworks,Brunswick Bierworks,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 buddies-in-bad-times-theatre,Buddies in Bad Times Theatre,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 burgundy-asset-management,Burgundy Asset Management,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
@@ -128,32 +127,32 @@ can-art-aluminum-extrusion,Can Art Aluminum Extrusion,ok,jazzhr: 6 个职位,0,2
 canaccord-genuity,Canaccord Genuity,ok,workday: 31 个职位,0,2026-12-18,complete,31,yes,
 canada-council-for-the-arts,Canada Council for the Arts,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 canada-infrastructure-bank,Canada Infrastructure Bank,ok,greenhouse: 6 个职位,2,2026-12-18,complete,6,yes,
-canada-life,Canada Life,ok,successfactors: 85 个职位,0,2026-12-18,complete,85,yes,
-canada-post,Canada Post,ok,successfactors: 1075 个职位,1,2026-12-18,partial,1075,no,只读到最新职位的 RSS（不完整）
+canada-life,Canada Life,ok,successfactors: 88 个职位,0,2026-12-18,complete,88,yes,
+canada-post,Canada Post,ok,successfactors: 1072 个职位,1,2026-12-18,partial,1072,no,只读到最新职位的 RSS（不完整）
 canada-revenue-agency,Canada Revenue Agency,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-canadian-heritage,Canadian Heritage,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+canadian-heritage,Canadian Heritage,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 canadian-museum-of-history,Canadian Museum of History,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 canadian-museum-of-nature,Canadian Museum of Nature,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 canadian-music-centre,Canadian Music Centre,ok,page: 5 个职位,0,2026-12-18,unverified,5,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 canadian-opera-company,Canadian Opera Company,ok,bamboohr: 1 个职位,0,2026-12-18,complete,1,yes,
 canadian-stage,Canadian Stage,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-capco,Capco,ok,greenhouse: 656 个职位,0,2026-12-18,complete,656,yes,
-capital-one-canada,Capital One Canada,ok,workday: 59 个职位,3,2026-12-18,partial,59,no,招聘板共 2053 个职位，按地点筛选只读目标地区
-celestica,Celestica,ok,successfactors: 1119 个职位,2,2026-12-18,complete,1119,yes,
+capco,Capco,ok,greenhouse: 661 个职位,0,2026-12-18,complete,661,yes,
+capital-one-canada,Capital One Canada,ok,workday: 60 个职位,3,2026-12-18,partial,60,no,招聘板共 2053 个职位，按地点筛选只读目标地区
+celestica,Celestica,ok,successfactors: 1122 个职位,1,2026-12-18,complete,1122,yes,
 cgi,CGI,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 chamber-music-society-of-mississauga,The Chamber Music Society of Mississauga Inc.,ok,page: 1 个职位,1,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 charles-river-associates-toronto,Charles River Associates (Toronto),ok,greenhouse: 92 个职位,2,2026-12-18,complete,92,yes,
 cibc-mellon,CIBC Mellon,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 ciro,CIRO,ok,ultipro: 24 个职位,5,2026-12-18,complete,24,yes,
-cisco-canada,Cisco Canada,ok,phenom: 1421 个职位,0,2026-12-18,complete,1421,yes,
-city-of-mississauga,City of Mississauga,ok,successfactors: 4 个职位,0,2026-12-18,complete,4,yes,
-city-of-ottawa,City of Ottawa,ok,successfactors: 81 个职位,2,2026-12-18,complete,81,yes,
-city-of-toronto,City of Toronto,ok,successfactors: 28 个职位,0,2026-12-18,partial,28,no,按网站地图读取（不完整）
-clearpoint-health-network,ClearPoint Health Network,ok,ultipro: 35 个职位,0,2026-12-18,complete,35,yes,
-cmhc,CMHC,ok,successfactors: 41 个职位,0,2026-12-18,complete,41,yes,
-cn-rail,CN Rail,ok,successfactors: 137 个职位,0,2026-12-18,partial,137,no,报告共 161 个，实际只读到 137 个
-cohere,Cohere,ok,ashby: 130 个职位,4,2026-12-18,complete,130,yes,
-colgate-palmolive-canada,Colgate-Palmolive Canada,ok,successfactors: 209 个职位,0,2026-12-18,partial,209,no,报告共 276 个，实际只读到 209 个
+cisco-canada,Cisco Canada,ok,phenom: 1349 个职位,0,2026-12-18,complete,1349,yes,
+city-of-mississauga,City of Mississauga,ok,successfactors: 10 个职位,0,2026-12-18,complete,10,yes,
+city-of-ottawa,City of Ottawa,ok,successfactors: 82 个职位,2,2026-12-18,complete,82,yes,
+city-of-toronto,City of Toronto,ok,successfactors: 31 个职位,0,2026-12-18,partial,31,no,按网站地图读取（不完整）
+clearpoint-health-network,ClearPoint Health Network,ok,ultipro: 34 个职位,0,2026-12-18,complete,34,yes,
+cmhc,CMHC,ok,successfactors: 42 个职位,0,2026-12-18,complete,42,yes,
+cn-rail,CN Rail,ok,successfactors: 118 个职位,0,2026-12-18,partial,118,no,报告共 158 个，实际只读到 118 个
+cohere,Cohere,ok,ashby: 131 个职位,4,2026-12-18,complete,131,yes,
+colgate-palmolive-canada,Colgate-Palmolive Canada,ok,successfactors: 220 个职位,0,2026-12-18,partial,220,no,报告共 272 个，实际只读到 220 个
 combined-metal-industries,Combined Metal Industries,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 conference-board-of-canada,Conference Board of Canada,ok,bamboohr: 4 个职位,0,2026-12-18,complete,4,yes,
 convoy-finance,Convoy Finance,ok,workable: 3 个职位,0,2026-12-18,complete,3,yes,
@@ -162,32 +161,32 @@ costi-immigrant-services,COSTI Immigrant Services,ok,page: 0 个职位,0,2026-12
 council-of-ontario-universities,Council of Ontario Universities,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 cowley-abbott,Cowley Abbott,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 cpac,CPAC (Cable Public Affairs Channel),ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-cpp-investments,CPP Investments,ok,workday: 38 个职位,1,2026-12-18,complete,38,yes,
+cpp-investments,CPP Investments,ok,workday: 32 个职位,1,2026-12-18,complete,32,yes,
 crowe-soberman,Crowe Soberman,ok,bamboohr: 8 个职位,2,2026-12-18,complete,8,yes,
 crows-theatre,Crow's Theatre,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-cushman-wakefield-canada,Cushman & Wakefield Canada,ok,workday: 29 个职位,3,2026-12-18,partial,29,no,招聘板共 2000 个职位，按地点筛选只读目标地区
 d2l,D2L,ok,greenhouse: 26 个职位,1,2026-12-18,complete,26,yes,
 dance-umbrella-of-ontario,Dance Umbrella of Ontario (DUO),ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 dawson-partners,Dawson Partners Inc.,ok,bamboohr: 2 个职位,0,2026-12-18,complete,2,yes,
-dayforce,Dayforce,ok,page: 18 个职位,0,2026-12-18,unverified,18,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+dayforce,Dayforce,ok,page: 17 个职位,0,2026-12-18,unverified,17,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 definity-financial,Definity Financial,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-deloitte-canada,Deloitte Canada,ok,successfactors: 349 个职位,7,2026-12-18,partial,349,no,报告共 453 个，实际只读到 349 个
-desjardins,Desjardins,ok,workday: 237 个职位,0,2026-12-18,complete,237,yes,
-dexterra,Dexterra,ok,smartrecruiters: 501 个职位,2,2026-12-18,complete,501,yes,
-diamond-schmitt,Diamond Schmitt,ok,page: 4 个职位,0,2026-12-18,unverified,4,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+deloitte-canada,Deloitte Canada,ok,successfactors: 344 个职位,5,2026-12-18,partial,344,no,报告共 450 个，实际只读到 344 个
+desjardins,Desjardins,ok,workday: 224 个职位,0,2026-12-18,complete,224,yes,
+dexterra,Dexterra,ok,smartrecruiters: 503 个职位,2,2026-12-18,complete,503,yes,
+diamond-schmitt,Diamond Schmitt,ok,page: 3 个职位,0,2026-12-18,unverified,3,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 dollarama,Dollarama,ok,successfactors: 20 个职位,0,2026-12-18,complete,20,yes,
 dream-unlimited,Dream Unlimited,ok,ultipro: 11 个职位,3,2026-12-18,complete,11,yes,
-dying-with-dignity-canada,Dying With Dignity Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页：无法确认是否读全，只用于发现新职位
-emco-corporation,EMCO Corporation,ok,smartrecruiters: 256 个职位,17,2026-12-18,complete,256,yes,
+dying-with-dignity-canada,Dying With Dignity Canada,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+ellisdon,EllisDon Corporation,ok,workday: 20 个职位,0,2026-12-18,partial,20,no,第 2 页读取失败（HTTPError），已读 20 个
+emco-corporation,EMCO Corporation,ok,smartrecruiters: 252 个职位,16,2026-12-18,complete,252,yes,
 epic-investment-services,Epic Investment Services,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-eq-bank,EQ Bank,ok,lever: 57 个职位,3,2026-12-18,complete,57,yes,
-equifax-canada,Equifax Canada,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+eq-bank,EQ Bank,ok,lever: 56 个职位,3,2026-12-18,complete,56,yes,
+equifax-canada,Equifax Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 erco-worldwide,ERCO Worldwide,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 ericsson-canada,Ericsson Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 esprit-orchestra,Esprit Orchestra,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页：无法确认是否读全，只用于发现新职位
-est-e-lauder-canada,Estée Lauder Canada,ok,successfactors: 1832 个职位,2,2026-12-18,complete,1832,yes,
+est-e-lauder-canada,Estée Lauder Canada,ok,successfactors: 1844 个职位,1,2026-12-18,complete,1844,yes,
 export-development-canada,Export Development Canada,ok,workable: 0 个职位,0,2026-12-18,zero_jobs,0,no,
-ey-canada,EY Canada,ok,page: 20 个职位,0,2026-12-18,unverified,20,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+ey-canada,EY Canada,ok,page: 23 个职位,0,2026-12-18,unverified,23,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 faire,Faire,ok,greenhouse: 64 个职位,0,2026-12-18,complete,64,yes,
 fairfax-financial,Fairfax Financial,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 fairweather,Fairweather Ltd.,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
@@ -195,11 +194,12 @@ fall-for-dance-north,Fall for Dance North Festival,ok,page: 0 个职位,0,2026-1
 financial-modeling-prep,Financial Modeling Prep,ok,oracle: 31 个职位,0,2026-12-18,complete,31,yes,
 first-capital-reit,First Capital REIT,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 first-national-financial,First National Financial,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-ford-motor-company-of-canada,Ford Motor Company of Canada,ok,oracle: 846 个职位,2,2026-12-18,complete,846,yes,
+ford-motor-company-of-canada,Ford Motor Company of Canada,ok,oracle: 847 个职位,2,2026-12-18,complete,847,yes,
 forward,FORWARD,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-fti-consulting-canada,FTI Consulting Canada,ok,workday: 228 个职位,0,2026-12-18,complete,228,yes,
+fti-consulting-canada,FTI Consulting Canada,ok,workday: 226 个职位,0,2026-12-18,complete,226,yes,
 fundata-canada,Fundata Canada,ok,bamboohr: 0 个职位,0,2026-12-18,zero_jobs,0,no,
 gardiner-museum,Gardiner Museum,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+general-mills-canada,General Mills Canada,ok,workday: 354 个职位,0,2026-12-18,complete,354,yes,
 general-motors-canada,General Motors Canada,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 gesco,Gesco,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 gfl-environmental,GFL Environmental,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
@@ -226,68 +226,69 @@ hoopp,HOOPP,ok,workday: 16 个职位,0,2026-12-18,complete,16,yes,
 humanbranding,HumanBranding,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 humberview-group,Humberview Group,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 hydro-one,Hydro One,ok,successfactors: 24 个职位,1,2026-12-18,complete,24,yes,
-ia-financial-group,iA Financial Group,ok,workday: 40 个职位,0,2026-12-18,partial,40,no,第 3 页读取失败（HTTPError），已读 40 个
-ibm-canada,IBM Canada,ok,page: 6 个职位,0,2026-12-18,unverified,6,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+ibm-canada,IBM Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页：无法确认是否读全，只用于发现新职位
 ieso,IESO,ok,successfactors: 11 个职位,0,2026-12-18,partial,11,no,按网站地图读取（不完整）
 igm-financial-mackenzie-investments,IGM Financial / Mackenzie Investments,ok,page: 5 个职位,0,2026-12-18,unverified,5,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-ikea-canada,IKEA Canada,ok,radancy: 1204 个职位,0,2026-12-18,complete,1204,yes,
-indigo,Indigo,ok,smartrecruiters: 45 个职位,1,2026-12-18,complete,45,yes,
+ikea-canada,IKEA Canada,ok,radancy: 1250 个职位,0,2026-12-18,complete,1250,yes,
+indigo,Indigo,ok,smartrecruiters: 45 个职位,2,2026-12-18,complete,45,yes,
 info-tech-research-group,Info-Tech Research Group / McLean & Company,ok,ultipro: 54 个职位,1,2026-12-18,complete,54,yes,
 infrastructure-ontario,Infrastructure Ontario,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 ingenium,Ingenium,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-instacart-canada,Instacart Canada,ok,greenhouse: 89 个职位,0,2026-12-18,complete,89,yes,
-intuit-canada,Intuit Canada,ok,radancy: 577 个职位,0,2026-12-18,complete,577,yes,
+instacart-canada,Instacart Canada,ok,greenhouse: 87 个职位,0,2026-12-18,complete,87,yes,
+intuit-canada,Intuit Canada,ok,radancy: 573 个职位,0,2026-12-18,complete,573,yes,
 inuit-art-foundation,Inuit Art Foundation,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 invest-ontario,Invest Ontario,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 johnvince-foods,JohnVince Foods,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-kearney,Kearney,ok,workday: 80 个职位,0,2026-12-18,partial,80,no,第 5 页读取失败（HTTPError），已读 80 个；部分入口读取失败：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://kearney.wd504.myworkdayjobs.com/wday/cxs/kearney/cdn-cgi/jobs
+kearney,Kearney,ok,workday: 149 个职位,1,2026-12-18,partial,149,no,部分入口读取失败：workday: HTTPError: 404 Client Error: Not Found for url: https://kearney.wd504.myworkdayjobs.com/wday/cxs/kearney/cdn-cgi/jobs
 koffler-arts,Koffler Arts,ok,bamboohr: 17 个职位,0,2026-12-18,complete,17,yes,
 koho,KOHO,ok,ashby: 5 个职位,0,2026-12-18,complete,5,yes,
-kraft-heinz-canada,Kraft Heinz Canada,ok,page: 15 个职位,0,2026-12-18,unverified,15,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+kraft-heinz-canada,Kraft Heinz Canada,ok,page: 11 个职位,0,2026-12-18,unverified,11,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 kroll-canada,Kroll Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-kruger-products,Kruger Products,ok,workday: 31 个职位,0,2026-12-18,complete,31,yes,
+kruger-products,Kruger Products,ok,workday: 33 个职位,0,2026-12-18,complete,33,yes,
 l-e-k-consulting,L.E.K. Consulting,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-l-or-al-canada,L'Oréal Canada,ok,radancy: 1460 个职位,0,2026-12-18,complete,1460,yes,
+l-or-al-canada,L'Oréal Canada,ok,radancy: 1468 个职位,0,2026-12-18,complete,1468,yes,
 landinc,LANDinc,ok,jazzhr: 3 个职位,0,2026-12-18,complete,3,yes,
 laurentian-bank,Laurentian Bank,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+led-giant,LED GIANT,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 library-and-archives-canada,Library and Archives Canada,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 lightspeed-commerce,Lightspeed Commerce,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-linamar,Linamar,ok,oracle: 225 个职位,0,2026-12-18,complete,225,yes,
+linamar,Linamar,ok,oracle: 224 个职位,0,2026-12-18,complete,224,yes,
 linezero,LineZero Corporation,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 lmc-diabetes-endocrinology,LMC Diabetes & Endocrinology,ok,jazzhr: 20 个职位,4,2026-12-18,complete,20,yes,
 loblaw-companies,Loblaw Companies,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 lord-cultural-resources,Lord Cultural Resources,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 lululemon,Lululemon,ok,avature: 463 个职位,0,2026-12-18,partial,463,no,报告共 935 个，实际只读到 463 个
 luminato,Luminato Festival Toronto,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-lush-handmade-cosmetics,Lush Handmade Cosmetics,ok,greenhouse: 49 个职位,0,2026-12-18,complete,49,yes,
+lush-handmade-cosmetics,Lush Handmade Cosmetics,ok,greenhouse: 50 个职位,0,2026-12-18,complete,50,yes,
 mad-elevator,MAD Elevator Inc.,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 magna-international,Magna International,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 maple-leaf-foods,Maple Leaf Foods,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-marsh-canada,Marsh Canada,ok,phenom: 1937 个职位,2,2026-12-18,complete,1937,yes,
+marsh-canada,Marsh Canada,ok,phenom: 1926 个职位,2,2026-12-18,complete,1926,yes,
 mattamy-homes,Mattamy Homes,ok,page: 45 个职位,0,2026-12-18,unverified,45,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 mcmichael-canadian-art-collection,McMichael Canadian Art Collection,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 media-resources-inc,Media Resources Inc.,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 medspa-partners,MedSpa Partners,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-mejuri,Mejuri,ok,greenhouse: 156 个职位,0,2026-12-18,complete,156,yes,
+mejuri,Mejuri,ok,greenhouse: 155 个职位,0,2026-12-18,complete,155,yes,
 menkes-developments,Menkes Developments,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页：无法确认是否读全，只用于发现新职位
+mercer-canada,Mercer Canada,ok,workday: 20 个职位,1,2026-12-18,partial,20,no,招聘板共 1999 个职位，按地点筛选只读目标地区；第 2 页读取失败（HTTPError），已读 20 个
 mercor,Mercor,ok,ashby: 95 个职位,0,2026-12-18,complete,95,yes,
 metalogics,Metalogics,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 metro-inc,Metro Inc.,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-metrolinx,Metrolinx,ok,oracle: 46 个职位,0,2026-12-18,complete,46,yes,
+metrolinx,Metrolinx,ok,oracle: 45 个职位,0,2026-12-18,complete,45,yes,
 mevotech,Mevotech,ok,jazzhr: 15 个职位,0,2026-12-18,complete,15,yes,
 microsoft-canada,Microsoft Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 mirvish-productions,Mirvish Productions,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 mnp,MNP,ok,ultipro: 49 个职位,3,2026-12-18,complete,49,yes,
 molson-coors-canada,Molson Coors Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-mondelez-canada,Mondelez Canada,ok,page: 3 个职位,0,2026-12-18,unverified,3,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+mondelez-canada,Mondelez Canada,ok,page: 12 个职位,0,2026-12-18,unverified,12,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 moorelands-kids,Moorelands Kids,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-munich-re-canada,Munich Re Canada,ok,radancy: 1712 个职位,3,2026-12-18,complete,1712,yes,
+munich-re-canada,Munich Re Canada,ok,radancy: 1707 个职位,3,2026-12-18,complete,1707,yes,
 museum-of-contemporary-art-toronto,Museum of Contemporary Art Toronto,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 musicounts,MusiCounts,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 napkin-marketing,Napkin Marketing Inc.,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 national-arts-centre,National Arts Centre,ok,page: 6 个职位,0,2026-12-18,unverified,6,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 national-ballet-of-canada,National Ballet of Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-national-bank-of-canada,National Bank of Canada,ok,avature: 345 个职位,0,2026-12-18,complete,345,yes,
+national-bank-of-canada,National Bank of Canada,ok,avature: 344 个职位,0,2026-12-18,complete,344,yes,
 national-gallery-of-canada,National Gallery of Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 native-earth-performing-arts,Native Earth Performing Arts,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 neighbourly-pharmacy,Neighbourly Pharmacy,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
@@ -302,10 +303,10 @@ omers,OMERS,ok,phenom: 39 个职位,0,2026-12-18,complete,39,yes,
 onex,Onex,ok,greenhouse: 2 个职位,0,2026-12-18,complete,2,yes,
 ontario-arts-council,Ontario Arts Council,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 ontario-pension-board,Ontario Pension Board,ok,page: 4 个职位,2,2026-12-18,unverified,4,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-ontario-power-generation,Ontario Power Generation,ok,successfactors: 18 个职位,1,2026-12-18,partial,18,no,只读到最新职位的 RSS（不完整）
+ontario-power-generation,Ontario Power Generation,ok,successfactors: 17 个职位,1,2026-12-18,partial,17,no,只读到最新职位的 RSS（不完整）
 ontario-public-service,Ontario Public Service,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 ontario-securities-commission,Ontario Securities Commission,ok,page: 3 个职位,0,2026-12-18,unverified,3,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-opentext,OpenText,ok,phenom: 326 个职位,0,2026-12-18,complete,326,yes,
+opentext,OpenText,ok,phenom: 324 个职位,0,2026-12-18,complete,324,yes,
 opera-atelier,Opera Atelier,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 oracle-canada,Oracle Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 osfi,OSFI,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
@@ -314,46 +315,48 @@ ottawa-chamberfest,Ottawa Chamberfest,ok,page: 0 个职位,0,2026-12-18,zero_job
 ottawa-jazz-festival,Ottawa Jazz Festival,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 pacart,PACART,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 paradigm-sample,Paradigm Sample,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-park-lawn-corporation,Park Lawn Corporation,ok,ultipro: 183 个职位,5,2026-12-18,complete,183,yes,
+park-lawn-corporation,Park Lawn Corporation,ok,ultipro: 180 个职位,5,2026-12-18,complete,180,yes,
 parkdale-community-food-bank,Parkdale Community Food Bank,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 patel-brown,Patel Brown,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 pathstreams,Pathstreams,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 peoples-group,Peoples Group (Peoples Trust),ok,ultipro: 9 个职位,3,2026-12-18,complete,9,yes,
-picton-investments,PICTON Investments,ok,bamboohr: 23 个职位,4,2026-12-18,complete,23,yes,
-pointclickcare,PointClickCare,ok,lever: 71 个职位,2,2026-12-18,complete,71,yes,
+picton-investments,PICTON Investments,ok,bamboohr: 24 个职位,4,2026-12-18,complete,24,yes,
+piper-arms,PIPER ARMS,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+pointclickcare,PointClickCare,ok,lever: 69 个职位,2,2026-12-18,complete,69,yes,
 prep-doctors,Prep Doctors,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 publicis-sapient,Publicis Sapient,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-purolator,Purolator,ok,successfactors: 45 个职位,1,2026-12-18,complete,45,yes,
-pwc-canada,PwC Canada,ok,phenom: 200 个职位,1,2026-12-18,complete,200,yes,
+purolator,Purolator,ok,successfactors: 42 个职位,1,2026-12-18,complete,42,yes,
+pwc-canada,PwC Canada,ok,phenom: 199 个职位,1,2026-12-18,complete,199,yes,
 q4-inc,Q4 Inc.,ok,page: 3 个职位,0,2026-12-18,unverified,3,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 questrade,Questrade,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 ran-foods,Ran Foods Inc.,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 ratehub,Ratehub.ca,ok,jazzhr: 10 个职位,0,2026-12-18,complete,10,yes,
-rbc,RBC,ok,phenom: 991 个职位,40,2026-12-18,complete,991,yes,
+rbc,RBC,ok,phenom: 968 个职位,34,2026-12-18,complete,968,yes,
 red-head-gallery,Red Head Gallery,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 region-of-peel,Region of Peel,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 restaurant-brands-international,Restaurant Brands International,ok,phenom: 134 个职位,4,2026-12-18,complete,134,yes,
 rexall-pharmacy-group,Rexall Pharmacy Group,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 richter,Richter,ok,ultipro: 5 个职位,3,2026-12-18,complete,5,yes,
 rideau-hall-foundation,Rideau Hall Foundation,ok,bamboohr: 0 个职位,0,2026-12-18,zero_jobs,0,no,
-ringcentral,RingCentral Canada Inc.,ok,workday: 20 个职位,0,2026-12-18,partial,20,no,第 2 页读取失败（HTTPError），已读 20 个
 riocan-reit,RioCan REIT,ok,lever: 6 个职位,0,2026-12-18,complete,6,yes,
-robert-half-canada,Robert Half Canada,ok,page: 20 个职位,0,2026-12-18,unverified,20,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+robert-half-canada,Robert Half Canada,ok,page: 22 个职位,0,2026-12-18,unverified,22,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 robert-mclaughlin-gallery,Robert McLaughlin Gallery,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-rogers,Rogers,ok,successfactors: 185 个职位,8,2026-12-18,complete,185,yes,
+rogers,Rogers,ok,successfactors: 182 个职位,8,2026-12-18,complete,182,yes,
 roots,Roots,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页：无法确认是否读全，只用于发现新职位
+royal-academy-of-dance-canada,Royal Academy of Dance (Canada),ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 royal-conservatory-of-music,Royal Conservatory of Music,ok,page: 5 个职位,0,2026-12-18,unverified,5,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-royal-ontario-museum,Royal Ontario Museum,ok,jazzhr: 12 个职位,0,2026-12-18,complete,12,yes,
+royal-ontario-museum,Royal Ontario Museum,ok,jazzhr: 13 个职位,1,2026-12-18,complete,13,yes,
 russel-metals,Russel Metals,ok,ultipro: 29 个职位,1,2026-12-18,complete,29,yes,
 rxfood,RxFood,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
+s-p-global,S&P Global (Ratings),ok,workday: 364 个职位,2,2026-12-18,complete,364,yes,
 sagard,Sagard,ok,workday: 36 个职位,2,2026-12-18,complete,36,yes,
 salesforce-canada,Salesforce Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页：无法确认是否读全，只用于发现新职位
 salesgamma,SalesGamma,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 sap-canada,SAP Canada,ok,greenhouse: 9 个职位,0,2026-12-18,complete,9,yes,
-scotiabank,Scotiabank,ok,successfactors: 1340 个职位,23,2026-12-18,complete,1340,yes,
+scotiabank,Scotiabank,ok,successfactors: 1346 个职位,21,2026-12-18,complete,1346,yes,
 scott-mission,Scott Mission,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 secret-city,Secret City,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-sephora-canada,Sephora Canada,ok,successfactors: 709 个职位,2,2026-12-18,complete,709,yes,
+sephora-canada,Sephora Canada,ok,successfactors: 699 个职位,2,2026-12-18,complete,699,yes,
 shaw-festival,Shaw Festival,ok,page: 3 个职位,0,2026-12-18,unverified,3,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 shopify,Shopify,ok,page: 8 个职位,0,2026-12-18,unverified,8,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 sia-partners,Sia Partners,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
@@ -368,7 +371,7 @@ small-world-music,Small World Music,ok,page: 0 个职位,0,2026-12-18,zero_jobs,
 smartcentres,SmartCentres REIT,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 snappay,Snappay Inc.,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 sobeys,Sobeys,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-sotheby-s-canada,Sotheby's Canada,ok,greenhouse: 65 个职位,0,2026-12-18,complete,65,yes,
+sotheby-s-canada,Sotheby's Canada,ok,greenhouse: 59 个职位,0,2026-12-18,complete,59,yes,
 soulpepper-theatre,Soulpepper Theatre Company,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 soundstreams-canada,Soundstreams Canada,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 south-riverdale-community-health-centre,South Riverdale Community Health Centre,ok,bamboohr: 1 个职位,0,2026-12-18,complete,1,yes,
@@ -377,20 +380,20 @@ staples-canada,Staples Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,�
 starlight-investments,Starlight Investments,ok,page: 9 个职位,0,2026-12-18,unverified,9,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 stellantis-canada,Stellantis Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 stratford-festival,Stratford Festival,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-stripe-canada,Stripe Canada,ok,greenhouse: 742 个职位,0,2026-12-18,complete,742,yes,
+stripe-canada,Stripe Canada,ok,greenhouse: 741 个职位,0,2026-12-18,complete,741,yes,
 substrakt,Substrakt Limited,ok,workable: 0 个职位,0,2026-12-18,zero_jobs,0,no,
 swiss-re-canada,Swiss Re Canada,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 tapa,Toronto Alliance for the Performing Arts (TAPA),ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 tapestry-opera,Tapestry Opera,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 tarragon-theatre,Tarragon Theatre,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 telesat,Telesat,ok,lever: 43 个职位,1,2026-12-18,complete,43,yes,
-telus,TELUS,ok,successfactors: 107 个职位,1,2026-12-18,complete,107,yes,
+telus,TELUS,ok,successfactors: 104 个职位,1,2026-12-18,complete,104,yes,
 terrapure,Terrapure,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 textile-museum-of-canada,Textile Museum of Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 the-519,The 519,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 the-bentway,The Bentway Conservancy,ok,page: 4 个职位,0,2026-12-18,unverified,4,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-the-brattle-group-toronto,The Brattle Group (Toronto),ok,greenhouse: 43 个职位,2,2026-12-18,complete,43,yes,
-the-co-operators,The Co-operators,ok,ultipro: 93 个职位,8,2026-12-18,complete,93,yes,
+the-brattle-group-toronto,The Brattle Group (Toronto),ok,greenhouse: 44 个职位,2,2026-12-18,complete,44,yes,
+the-co-operators,The Co-operators,ok,ultipro: 96 个职位,8,2026-12-18,complete,96,yes,
 the-power-plant-contemporary-art-gallery,The Power Plant Contemporary Art Gallery,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 the-theatre-centre,The Theatre Centre,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 theatre-passe-muraille,Theatre Passe Muraille,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
@@ -400,31 +403,28 @@ toronto-biennial-of-art,Toronto Biennial of Art,ok,page: 0 个职位,0,2026-12-1
 toronto-children-s-chorus,Toronto Children's Chorus,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 toronto-dance-theatre,Toronto Dance Theatre,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 toronto-foundation,Toronto Foundation,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-toronto-hydro,Toronto Hydro,ok,successfactors: 10 个职位,3,2026-12-18,partial,10,no,报告共 24 个，去重后只有 10 个
+toronto-hydro,Toronto Hydro,ok,successfactors: 10 个职位,2,2026-12-18,partial,10,no,报告共 22 个，去重后只有 10 个
 toronto-mendelssohn-choir,Toronto Mendelssohn Choir,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 toronto-metropolitan-university,Toronto Metropolitan University,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 toronto-public-library,Toronto Public Library,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 toronto-summer-music,Toronto Summer Music Festival,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 toronto-symphony-orchestra,Toronto Symphony Orchestra,ok,page: 2 个职位,0,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-toyota-canada,Toyota Canada,ok,workday: 99 个职位,0,2026-12-18,complete,99,yes,
 trailcon-leasing,Trailcon,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-transunion-canada,TransUnion Canada,ok,workday: 60 个职位,0,2026-12-18,partial,60,no,第 4 页读取失败（HTTPError），已读 60 个
 tridel,Tridel,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 ttc,TTC,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 uber-canada,Uber Canada,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 united-way-greater-toronto,United Way Greater Toronto,ok,page: 1 个职位,1,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 university-health-network,University Health Network,ok,page: 0 个职位,0,2026-12-18,zero_jobs,0,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-university-of-toronto,University of Toronto,ok,successfactors: 168 个职位,5,2026-12-18,complete,168,yes,
+university-of-toronto,University of Toronto,ok,successfactors: 166 个职位,6,2026-12-18,complete,166,yes,
 util-assist,Util-Assist Inc.,ok,lever: 2 个职位,0,2026-12-18,complete,2,yes,
 vale-base-metals,Vale Base Metals,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
-walmart-canada,Walmart Canada,ok,workday: 80 个职位,0,2026-12-18,partial,80,no,招聘板共 2000 个职位，按地点筛选只读目标地区；第 5 页读取失败（HTTPError），已读 80 个
 waterfront-toronto,Waterfront Toronto,ok,page: 2 个职位,1,2026-12-18,unverified,2,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 wave-financial,Wave Financial,ok,lever: 10 个职位,1,2026-12-18,complete,10,yes,
 wawanesa-insurance,Wawanesa Insurance,ok,successfactors: 52 个职位,0,2026-12-18,complete,52,yes,
 wealthsimple,Wealthsimple,ok,ashby: 20 个职位,2,2026-12-18,complete,20,yes,
 welch-llp,Welch LLP,ok,page: 3 个职位,0,2026-12-18,unverified,3,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 wildbrain,WildBrain,ok,smartrecruiters: 11 个职位,0,2026-12-18,complete,11,yes,
-woodgreen-community-services,WoodGreen Community Services,ok,jazzhr: 5 个职位,0,2026-12-18,complete,5,yes,
+woodgreen-community-services,WoodGreen Community Services,ok,jazzhr: 8 个职位,0,2026-12-18,complete,8,yes,
 workman-arts,Workman Arts,ok,page: 1 个职位,0,2026-12-18,unverified,1,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 york-region,York Region,ok,page: 3 个职位,0,2026-12-18,unverified,3,no,普通网页（浏览器打开）：无法确认是否读全，只用于发现新职位
 yorkville-university,Yorkville University,ok,jazzhr: 12 个职位,3,2026-12-18,complete,12,yes,
@@ -436,6 +436,7 @@ agora-dealer-services,Agora Dealer Services Corp.,skip,没有招聘系统或官�
 alliance-solution-group,Alliance Solution Group,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 allied-mortgages,Allied Mortgages,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 alvarez-marsal-canada,Alvarez & Marsal Canada,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
+amj,AMJ,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 ampfinity-electric,Ampfinity Electric Inc,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 amynta-group,Amynta Group (Canada),skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 anglican-church,The Anglican Church of Canada,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
@@ -477,6 +478,7 @@ craft-ontario,Craft Ontario,skip,没有招聘系统或官方招聘页,0,2026-12-
 d-ta-systems,D-TA Systems Inc,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 denison-gallery,Denison Gallery Ltd.,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 derose-barristers-solicitors-professional,DeRose Barristers & Solicitors Professional Corporation,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
+dexd,DEXD,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 diamond-corporation,Diamond Corporation,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 elite-m-d-developments,Elite M.D. Developments,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 engel-volkers-ottawa,Engel & Völkers Ottawa,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
@@ -488,6 +490,7 @@ faster-delivery,FASTER DELIVERY,skip,没有招聘系统或官方招聘页,0,2026
 feheley-fine-arts,Feheley Fine Arts,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 financial-consumer-agency-of-canada,Financial Consumer Agency of Canada,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 fintrac,FINTRAC,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
+fivestar-insurance-brokers,Fivestar insurance brokers ltd.,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 fomento-de-construcciones-y-contratas,Fomento de Construcciones y Contratas Canada Ltd.,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 future-appliances,Future Appliances Inc.,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 g-p-millwork,G&P Millwork Ltd.,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
@@ -505,6 +508,7 @@ homeequity-bank,HomeEquity Bank,skip,没有招聘系统或官方招聘页,0,2026
 house-commons,House of Commons (Employees),skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 imgadgets,IMGadgets,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 imp-aerospace-defence,IMP Aerospace and Defence,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
+independent-trading,Independent Trading Group (ITG) Inc.,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 inflector-environmental-services,Inflector Environmental Services,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 integricon,Integricon,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 investment-regulatory-organization,Canadian Investment Regulatory Organization,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
@@ -623,6 +627,7 @@ varley-art-gallery,Varley Art Gallery of Markham,skip,没有招聘系统或官�
 veradek,Veradek,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 viana,Viana Inc.,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 visa-depot,The Visa Depot Inc.,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
+visions-science-network-for-learning,Visions of Science Network for Learning,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 voda-backyard-leisure-group,VODA Backyard Leisure Group,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 vtmn-packs,VTMN Packs,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,
 waddington-s,Waddington's,skip,没有招聘系统或官方招聘页,0,2026-12-18,not_configured,0,no,

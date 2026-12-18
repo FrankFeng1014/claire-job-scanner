@@ -1,17 +1,16 @@
 # 扫描简报 2026-12-18
 
-雇主共 637 家：读取成功 349，失败 81，无招聘页跳过 207。
+雇主共 642 家：读取成功 351，失败 79，无招聘页跳过 212。
 
-读取质量：完整成功 116，部分成功 18，返回零职位 149，需人工核验 66，数据异常 1。（只有“完整成功”的雇主才会判定职位下架）
+读取质量：完整成功 117，部分成功 16，返回零职位 152，需人工核验 66，数据异常 1。（只有“完整成功”的雇主才会判定职位下架）
 
-## ⏰ 7 天内截止（35）
+## ⏰ 7 天内截止（33）
 
 所有在招、可能相关的职位里，职位页写明的截止日期在 7 天内的（不只是本次新出现的）。
 
 | 截止 | 剩余 | 雇主 | 职位 | 地点 | 职位页信息 | 链接 |
 |---|---|---|---|---|---|---|
 | 2026-12-18 | 0 天 | Bell Canada | Responsible AI Specialist | Toronto, ON, CA | 截止 2026-12-18；要求 Python 等技术能力（简历里没有） | [打开](https://jobs.bce.ca/bell/job/Toronto-Responsible-AI-Specialist-ON/1454898700/) |
-| 2026-12-18 | 0 天 | CPP Investments | Analyst, External Funds Operations (12-Month Contract) | Toronto | 经验≥1年；截止 2026-12-18 | [打开](https://cppib.wd10.myworkdayjobs.com/en-US/cppinvestments/job/Toronto/Analyst--External-Funds-Operations_JR00845) |
 | 2026-12-18 | 0 天 | FirstOntario Performing Arts Centre | Audience Engagement & Client Services Coordinator | — | 截止 2026-12-18 | [打开](https://workinculture.ca/jobs-and-more/firstontario-performing-arts-centre-full-time-audience-engagement-client-services-coordinator/) |
 | 2026-12-18 | 0 天 | FirstOntario Performing Arts Centre | Audience Engagement & Promotions Coordinator | — | 截止 2026-12-18 | [打开](https://workinculture.ca/jobs-and-more/firstontario-performing-arts-centre-full-time-audience-engagement-promotions-coordinator/) |
 | 2026-12-18 | 0 天 | University of Toronto | Research Associate- Limited Term | Mississauga, ON, CA | 截止 2026-12-18 | [打开](https://jobs.utoronto.ca/job/Mississauga-Research-Associate-Limited-Term-ON/608850617/) |
@@ -19,7 +18,7 @@
 | 2026-12-19 | 1 天 | Home Depot Canada | BUSINESS ANALYST | VAUGHAN DC - 7275 | 截止 2026-12-19；$62,200.00 - $70,100.00；要求 SQL 等技术能力（简历里没有） | [打开](https://homedepot.wd5.myworkdayjobs.com/en-US/CareerDepotCanada/job/VAUGHAN-DC---7275/BUSINESS-ANALYST_Req201082) |
 | 2026-12-19 | 1 天 | Metrolinx | Track Protection Officer | Canada | 截止 2026-12-19 | [打开](https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117944) |
 | 2026-12-19 | 1 天 | Six Shooter Records | Physical Product Specialist | Toronto, ON | 截止 2026-12-19 | [打开](https://workinculture.ca/jobs-and-more/six-shooter-records-full-time-physical-product-specialist/) |
-| 2026-12-20 | 2 天 | BMO | Bilingual Specialist, Credit Card Lending | REMOTE/TELETRAVAIL, QC H1X 1X1, Canada | 经验≥2年；截止 2026-12-20；$37 000 | [打开](https://jobs.bmo.com/ca/en/job/R260030071/Bilingual-Specialist-Credit-Card-Lending) |
+| 2026-12-20 | 2 天 | BMO | Bilingual Specialist, Credit Card Lending | REMOTE/TELETRAVAIL, NL X0X 0X0, Canada | 经验≥2年；截止 2026-12-20；$37 000 | [打开](https://jobs.bmo.com/ca/en/job/R260030071/Bilingual-Specialist-Credit-Card-Lending) |
 | 2026-12-20 | 2 天 | Bell Canada | Retail Operations Expert, Upper Canada Mall | Newmarket, ON, CA | 截止 2026-12-20 | [打开](https://jobs.bce.ca/Best-Buy-Express/job/Newmarket-Retail-Operations-Expert%2C-Upper-Canada-Mall-ON/1456124700/) |
 | 2026-12-20 | 2 天 | Bell Canada | Sales Consultant, Square One, Non-mgmt​ | Mississauga, ON, CA | 截止 2026-12-20 | [打开](https://jobs.bce.ca/Best-Buy-Express/job/Mississauga-Sales-Consultant%2C-Square-One%2C-Non-mgmt%E2%80%8B-ON/1456398900/) |
 | 2026-12-20 | 2 天 | Bell Canada | Retail Operations Expert, Erin Mills Town Centre | Mississauga, ON, CA | 截止 2026-12-20 | [打开](https://jobs.bce.ca/Best-Buy-Express/job/Mississauga-Retail-Operations-Expert%2C-Erin-Mills-Town-Centre-ON/1457754100/) |
@@ -31,12 +30,11 @@
 | 2026-12-21 | 3 天 | JLL Canada | Resident Experience Coordinator | Toronto, ON | 经验≥2年；截止 2026-12-21 | [打开](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Toronto-ON/Resident-Experience-Coordinator_REQ553444) |
 | 2026-12-21 | 3 天 | TD Bank | Actuarial Analyst I - Capital | Toronto, Ontario | 截止 2026-12-21 | [打开](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Analyst-III---Capital_R_1509752) |
 | 2026-12-21 | 3 天 | University of Toronto | Graduate Administrator & Academic Advisor | Toronto, ON, CA | 截止 2026-12-21；$89,794 | [打开](https://jobs.utoronto.ca/job/Toronto-Graduate-Administrator-&amp;-Academic-Advisor-ON/608892517/) |
-| 2026-12-22 | 4 天 | BMO | Specialist, Credit Card Lending (English Only) | REMOTE/TELETRAVAIL, SK X0X 0X0, Canada | 经验≥2年；截止 2026-12-22；$40,500.00 - $80,000.00 | [打开](https://jobs.bmo.com/ca/en/job/R260032727/Specialist-Credit-Card-Lending-English-Only) |
+| 2026-12-22 | 4 天 | BMO | Specialist, Credit Card Lending (English Only) | REMOTE/TELETRAVAIL, MB R3X 0X1, Canada | 经验≥2年；截止 2026-12-22；$40,500.00 - $80,000.00 | [打开](https://jobs.bmo.com/ca/en/job/R260032727/Specialist-Credit-Card-Lending-English-Only) |
 | 2026-12-22 | 4 天 | Haus of Dada (Lisa Anita Wegner studio) | Studio Assistant & Project Coordinator (part time) | Toronto, ON | 截止 2026-12-22；$25/hr | [打开](https://workinculture.ca/jobs-and-more/haus-of-dada-part-time-studio-assistant-project-coordinator/) |
 | 2026-12-22 | 4 天 | Haus of Dada (Lisa Anita Wegner studio) | Studio Assistant & Project Coordinator | — | 截止 2026-12-22；$25/hr | [打开](https://workinculture.ca/jobs-and-more/haus-of-dada-part-time-studio-assistant-project-coordinator/) |
 | 2026-12-22 | 4 天 | The Chamber Music Society of Mississauga Inc. | Marketing & Audience Development Coordinator (independent contractor) | Mississauga, ON | 截止 2026-12-22；$35/hour | [打开](https://workinculture.ca/jobs-and-more/the-chamber-music-society-of-mississauga-inc-independent-contractor-marketing-audience-development-coordinator/) |
 | 2026-12-22 | 4 天 | The Chamber Music Society of Mississauga Inc. | Marketing & Audience Development Coordinator | — | 截止 2026-12-22；$35/hour | [打开](https://workinculture.ca/jobs-and-more/the-chamber-music-society-of-mississauga-inc-independent-contractor-marketing-audience-development-coordinator/) |
-| 2026-12-23 | 5 天 | BMO | Campus Recruiter | Toronto, ON M8X 1C4, Canada | 截止 2026-12-23；$55,500.00 - $120,000.00 | [打开](https://jobs.bmo.com/ca/en/job/R260033883/Campus-Recruiter) |
 | 2026-12-23 | 5 天 | BMO | Client Service Assistant, Private Wealth | Toronto, ON M8X 1C4, Canada | 经验≥1年；截止 2026-12-23；$43,600 | [打开](https://jobs.bmo.com/ca/en/job/R260033964/Client-Service-Assistant-Private-Wealth) |
 | 2026-12-23 | 5 天 | University of Toronto | Program Assistant | Toronto, ON, CA | 经验≥2年；截止 2026-12-23；$66,522 | [打开](https://jobs.utoronto.ca/job/Toronto-Program-Assistant-ON/608997517/) |
 | 2026-12-23 | 5 天 | University of Toronto | Operations and Finance Assistant | Toronto, ON, CA | 截止 2026-12-23；$70,633 | [打开](https://jobs.utoronto.ca/job/Toronto-Operations-and-Finance-Assistant-ON/608998217/) |
@@ -46,126 +44,92 @@
 | 2026-12-25 | 7 天 | Metrolinx | Contract Administrator | Canada | 截止 2026-12-25；要求 Power BI 等技术能力（简历里没有） | [打开](https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117913) |
 | 2026-12-25 | 7 天 | TD Bank | Personal Banking Associate Trainee | Etobicoke, Ontario | 截止 2026-12-25 | [打开](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Etobicoke-Ontario/Personal-Banking-Associate-Trainee_R_1518686-1) |
 
-## ⚠️ 重点雇主突然读不到（1）
+## ⚠️ 重点雇主突然读不到（2）
 
 上次还能读取、这次读取失败的 P0/P1 雇主，可能是招聘网站改版或临时拦截，需要修复。这是数据读取问题，不代表没有职位；它们已有的职位不会被判为下架。
 
-- P0 Sun Life：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/Experienced-Jobs/jobs
+- P1 iA Financial Group：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ia.wd3.myworkdayjobs.com/wday/cxs/ia/Professional/jobs
+- P1 Walmart Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
 
-## 本次可申请的职位（12）
+## 本次可申请的职位（0）
 
-其中新发布 12 个，其余是 Claire 之前没见过的已有职位（新接入的雇主/渠道，或搜索规则扩大后新纳入）。全部一视同仁，**先按资格等级、再按与 Claire 的匹配度排序**。
+其中新发布 0 个，其余是 Claire 之前没见过的已有职位（新接入的雇主/渠道，或搜索规则扩大后新纳入）。全部一视同仁，**先按资格等级、再按与 Claire 的匹配度排序**。
 
 资格等级（扫描程序根据职位页自动初评，最终以打开职位页核对为准）：**A 已满足**＝职位页读到了，没发现她不满足的硬性要求；**B 部分满足**＝有 1 项需要确认或弥补（如要 2 年经验、要证书）；**C 待核查**＝职位页没读到或差距 2 项以上。明确不符合的（要 3 年以上经验、仅限在校生的全职岗）已排除，单独列在后面。
 
-| 资格 | 匹配 | 雇主 | 职位 | 地点 | 来源 | 匹配原因 | 职位页信息 | 建议简历 | 链接 |
-|---|---|---|---|---|---|---|---|---|---|
-| A | 86 | Visions of Science Network for Learning | program coordinator - alternative secondary education | Toronto, ON | 新发布 | 多伦多/渥太华、入门级、艺术/文化 | $60,000 | Project_Proposal_Program | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50948145) |
-| A | 85 | Scotiabank | IIA Administrative Associate, ScotiaMcLeod (Spanish/English) | Toronto, ON, CA, M5H 4A9 | 新发布 | 多伦多/渥太华、入门级、运营/项目类 | 写明应届可申 | Coordination_Client_Ops | [打开](https://jobs.scotiabank.com/job/Toronto-IIA-Administrative-Associate%2C-ScotiaMcLeod-%28SpanishEnglish%29-ON-M5H-4A9/609112817/) |
-| A | 85 | Sub Management Group | Francais! Native French Music Funding Coordinator | Toronto, ON | 新发布 | 多伦多/渥太华、入门级、艺术/文化 | 截止 2027-02-15 | Coordination_Client_Ops | [打开](https://workinculture.ca/jobs-and-more/sub-management-group-full-time-francais-native-french-music-funding-coordinator/) |
-| A | 83 | Fivestar insurance brokers ltd. | marketing coordinator | Brampton, ON | 新发布 | 多伦多/渥太华、入门级、运营/项目类 | 经验≥1年 | Coordination_Client_Ops | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50943687) |
-| A | 71 | Estée Lauder Canada | Digital Business Analyst - Origins | Toronto, ON, CA | 新发布 | 多伦多/渥太华、财务/审计/分析 | $70,000 to $75,000 | Business_Analyst | [打开](https://elchxmprod.jobs.hr.cloud.sap/job/Toronto-Digital-Business-Analyst-Origins-ON/1459701300/) |
-| A | 67 | CEC Personnel Solutions | administrative assistant - office | Mississauga, ON | 新发布 | 多伦多/渥太华、入门级、运营/项目类、通用行政岗，和财务/分析/艺术方向关系较远 | 经验≥1年 | Coordination_Client_Ops | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50943661) |
-| A | 67 | Cobblestone Lodge Retirement Home | administrative assistant | Aurora, ON | 新发布 | 多伦多/渥太华、入门级、运营/项目类、通用行政岗，和财务/分析/艺术方向关系较远 | 经验≥1年 | Coordination_Client_Ops | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50940254) |
-| A | 67 | Smart International Immigration Solutions | administrative assistant | Brampton, ON | 新发布 | 多伦多/渥太华、入门级、运营/项目类、通用行政岗，和财务/分析/艺术方向关系较远 | 经验≥1年 | Coordination_Client_Ops | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50948128) |
-| A | 56 | Independent Trading Group (ITG) Inc. | financial accountant | Toronto, ON | 新发布 | 多伦多/渥太华、财务/审计/分析 | — | Audit_FinOps | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50943102) |
-| A | 37 | GM TRUCK & TRAILER REPAIR SERVICES INC. | office administrator | Mississauga, ON | 新发布 | 多伦多/渥太华、运营/项目类、通用行政岗，和财务/分析/艺术方向关系较远 | 经验≥1年 | Coordination_Client_Ops | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50944561) |
-| A | 37 | P SHARMA & ASSOCIATES INC | office administrator | Scarborough, ON | 新发布 | 多伦多/渥太华、运营/项目类、通用行政岗，和财务/分析/艺术方向关系较远 | 经验≥1年 | Coordination_Client_Ops | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50940256) |
-| C | 73 | RBC | Service Associate | TORONTO, Ontario, Canada | 新发布 | 多伦多/渥太华、入门级 | 经验≥1年 | Business_Analyst | [打开](https://jobs.rbc.com/ca/en/job/R-0000194943/Service-Associate) |
+无
 
-## 可能相关、需要核实（16）
+## 可能相关、需要核实（9）
 
 实习、兼职、合同、地点只写了 Canada 等需要先确认的职位，同样按匹配度排序。
 
 | 资格 | 匹配 | 雇主 | 职位 | 地点 | 来源 | 待核实原因 | 职位页信息 | 建议简历 | 链接 |
 |---|---|---|---|---|---|---|---|---|---|
-| A | 73 | Deloitte Canada | Analyst, Early Talent Acquisition (6 month contract) | Toronto, ON, CAN, M5C 3G7、Montreal, QC、St. John's, NL | 新发布 | 合同/临时岗：需确认入职时间 | 经验≥1年；$25- $29 per hour | Business_Analyst | [打开](https://careers.deloitte.ca/job/Analyst%2C-Early-Talent-Acquisition-%286-month-contract%29/136357-en_US/) |
-| A | 53 | GFL Environmental | Proposal Coordinator | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市 | — | Project_Proposal_Program | [打开](https://careers.gflenv.com/proposal-coordinator/job/70BC8230FE934D381BE5A823000C5F48) |
-| A | 42 | L'Oréal Canada | Business Development Analyst Panama City, Provincia de Panamá, Panama | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市 | — | Business_Analyst | [打开](https://careers.loreal.com/en/job/panama-city/business-development-analyst/3456/47853637184) |
-| A | 26 | Robert Half Canada | Accountant | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市 | — | Audit_FinOps | [打开](https://www.roberthalf.com/ca/en/job/niagara-on-the-lake-on/accountant/001271324-caen) |
-| A | 14 | Metrolinx | Contracts Administrator | Canada | 新发布 | 合同/临时岗：需确认入职时间；地点只写了 Canada，需确认城市；没写地点，需确认是否在加拿大/目标城市 | 截止 2027-01-11 | Coordination_Client_Ops | [打开](https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117075) |
-| B | 88 | RBC | 2027 Treasury Summer Intern, Term Funding and Securitization (4 Months) | TORONTO, Ontario, Canada | 新发布 | 实习：需确认是否接受 2027 年 5 月毕业生 | 要求 Python/Tableau 等技术能力（简历里没有） | Finance | [打开](https://jobs.rbc.com/ca/en/job/R-0000195061/2027-Treasury-Summer-Intern-Term-Funding-and-Securitization-4-Months) |
-| B | 88 | RBC | 2027 Capital Markets, COO Group, Summer Business Analyst (12 months) | TORONTO, Ontario, Canada | 新发布 | 职位页：仅限在校生/需返校 | 仅限在校生/需返校 | IB_Capital_Markets | [打开](https://jobs.rbc.com/ca/en/job/R-0000195555/2027-Capital-Markets-COO-Group-Summer-Business-Analyst-12-months) |
-| B | 88 | RBC | 2027 CFO, Summer Liquidity Analyst, Liquidity Parameters (8 Months) | TORONTO, Ontario, Canada | 新发布 | 职位页：要求 SQL/Python/Tableau 等技术能力（简历里没有） | 要求 SQL/Python/Tableau 等技术能力（简历里没有） | Finance | [打开](https://jobs.rbc.com/ca/en/job/R-0000195108/2027-CFO-Summer-Liquidity-Analyst-Liquidity-Parameters-8-Months) |
-| B | 48 | AMJ | property management operations coordinator | Mississauga, ON | 新发布 | 职位页要求 2 年经验 | 经验≥2年；$ 70,000 to $ 80,000 | Coordination_Client_Ops | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50947548) |
-| B | 48 | RBC | Data Governance Analyst | TORONTO, Ontario, Canada | 新发布 | 职位页要求 2 年经验 | 经验≥2年；$70,000.00 - $90,000.00 | Business_Analyst | [打开](https://jobs.rbc.com/ca/en/job/R-0000195270/Data-Governance-Analyst) |
-| B | 33 | Estée Lauder Canada | Online Marketing Specialist - Origins | Toronto, ON, CA | 新发布 | 职位页要求 2 年经验 | 经验≥2年；$68,000 to $73,000 | Business_Analyst | [打开](https://elchxmprod.jobs.hr.cloud.sap/job/Toronto-Online-Marketing-Specialist-Origins-ON/1459700200/) |
-| B | 30 | AMJ | accounts payable clerk | Mississauga, ON | 新发布 | 职位页要求 2 年经验 | 经验≥2年；$ 50,000 to $ 55,000 | Audit_FinOps | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50947553) |
-| B | 28 | GFL Environmental | Project Coordinator | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市；职位页要求 2 年经验 | 经验≥2年 | Project_Proposal_Program | [打开](https://careers.gflenv.com/project-coordinator/job/170070DDCD9971F7E5C01217BEF53D58) |
-| C | 52 | L'Oréal Canada | Graduate Trainee - Medical Relations Jeddah, Mecca Region, Saudi Arabia | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市 | 写明应届可申 | Business_Analyst | [打开](https://careers.loreal.com/en/job/jeddah/graduate-trainee-medical-relations/3456/47853639296) |
-| C | 48 | BMO | Blue Rewards – Early & End of lifecycle, Specialist (14 month contract) | Toronto, ON M8X 1C4, Canada | 新发布 | 合同/临时岗：需确认入职时间 | 经验≥1年；截止 2027-01-30；$45,000.00 - $100,000.00 | Business_Analyst | [打开](https://jobs.bmo.com/ca/en/job/R260033675/Blue-Rewards-Early-End-of-lifecycle-Specialist-14-month-contract) |
-| C | 5 | Neilson Financial Services | life insurance salesman/woman | Toronto, ON | 新发布 | 职位页：要求投资/保险执照 | $ 36,000 to $ 60,000；要求投资/保险执照 | Finance | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50948150) |
+| A | 76 | Lululemon | Analyst - Lease Administration | Contract until November 2027 | — | 新发布 | 合同/临时岗：需确认入职时间；没写地点，需确认是否在加拿大/目标城市 | $71,400 - 93,800 | Coordination_Client_Ops | [打开](https://careers.lululemon.com/en_US/careers/JobDetail/Analyst-Lease-Administration-Contract-until-November-2027/66143) |
+| A | 57 | Mondelez Canada | Junior Business Application Support Analyst | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市 | — | Business_Analyst | [打开](https://www.mondelezinternational.com/careers/jobs/job?jobid=R-185073&jobtitle=Junior%20Business%20Application%20Support%20Analyst) |
+| A | 30 | EY Canada | Administrative & Business Support Specialist - Bari | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市 | — | Coordination_Client_Ops | [打开](https://eyglobal.yello.co/jobs/o8Guf6Nsvj0n1gO8e_VgtQ?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
+| C | 88 | Scotiabank | Associate, Investment Banking, Mining & Metals - Toronto, ON | Toronto, ON, CA, M5H0B4 | 新发布 | 投行/资本市场 Associate 级别，通常要求 MBA 或 2–3 年分析师经验；职位页要求 2 年经验；职位页：要求交易/估值建模经验 | 经验≥2年；要求交易/估值建模经验 | IB_Capital_Markets | [打开](https://jobs.scotiabank.com/job/Toronto-Associate%2C-Investment-Banking%2C-Mining-&amp;-Metals-Toronto%2C-ON-ON-M5H0B4/604138417/) |
+| C | 78 | Scotiabank | Bilingual (Mandarin/Cantonese/English) Customer Care Advisor - February 2027 | Scarborough, ON, CA | 新发布 | 顾问/Advisor 头衔在银行和大公司常是中级岗，需确认是否入门 | 写明应届可申 | Coordination_Client_Ops | [打开](https://jobs.scotiabank.com/job/Scarborough-Bilingual-%28MandarinCantoneseEnglish%29-Customer-Care-Advisor-February-2027-ON/609116817/) |
+| C | 31 | City of Mississauga | Golf Attendant - Player Assistant | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市 | 截止 2027-01-31 | Business_Analyst | [打开](https://jobs.mississauga.ca/job/Mississauga-Golf-Attendant-Player-Assistant-ON/609122017/) |
+| C | 31 | City of Mississauga | Pro Shop Shift Coordinator | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市 | 截止 2027-01-31 | Coordination_Client_Ops | [打开](https://jobs.mississauga.ca/job/Mississauga-Pro-Shop-Shift-Coordinator-ON/609121417/) |
+| C | 17 | Mondelez Canada | Corporate Affairs Specialist | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市 | — | Business_Analyst | [打开](https://www.mondelezinternational.com/careers/jobs/job?jobid=R-184392&jobtitle=Corporate%20Affairs%20Specialist) |
+| C | 1 | City of Ottawa | Development Information Officer | — | 新发布 | 没写地点，需确认是否在加拿大/目标城市；职位页要求 2 年经验 | 经验≥2年；截止 2027-11-01；$64,175.02 - $75,085.92 | Coordination_Client_Ops | [打开](https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Development-Information-Officer-ON-Ottawa%2C-ON/1291879547/) |
 
-## 打开职位页后排除（11）
+## 打开职位页后排除（8）
 
 职位名看起来合适，但职位页写明要求 3 年以上经验或仅限在校生。列在这里备查，不用申请。
 
-- RBC · Analyst - Credit Transaction Management (CTM), Global Credit, Global Corporate Banking：职位页要求 5 年以上经验（[打开](https://jobs.rbc.com/ca/en/job/R-0000195586/Analyst-Credit-Transaction-Management-CTM-Global-Credit-Global-Corporate-Banking)）
-- BMO · Equity Research Associate – Metals & Mining：职位页要求 3 年以上经验（[打开](https://jobs.bmo.com/ca/en/job/R260034462/Equity-Research-Associate-Metals-Mining)）
-- Bell Canada · Specialist, Marketing Communications, Parental Leave：职位页要求 3 年以上经验（[打开](https://jobs.bce.ca/bell/job/Toronto-Specialist%2C-Marketing-Communications%2C-Parental-Leave-ON/1459736100/)）
-- DEXD · marketing specialist：职位页要求 5 年以上经验（[打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50942722)）
-- Ritz Furniture Planet Ltd. · sales analyst：职位页要求 5 年以上经验（[打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50947735)）
-- BMO · Personal Real Estate Secured Lending Specialist, Governance and Controls：职位页要求 4 年以上经验（[打开](https://jobs.bmo.com/ca/en/job/R260033892/Personal-Real-Estate-Secured-Lending-Specialist-Governance-and-Controls)）
-- Celestica · Specialist, Material Costing and Awards：职位页要求 3 年以上经验（[打开](https://careers.celestica.com/job/Toronto-Specialist%2C-Material-Costing-and-Awards-ON/1467486033/)）
-- Lululemon · Carrier Compliance Specialist：职位页要求 3 年以上经验（[打开](https://careers.lululemon.com/en_US/careers/JobDetail/Carrier-Compliance-Specialist/66455)）
-- Service Plus Aquatics Inc. · bookkeeper：职位页要求 3 年以上经验（[打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50942705)）
-- Robert Half Canada · Property Accountant：职位页要求 3 年以上经验（[打开](https://www.roberthalf.com/ca/en/job/toronto-on/property-accountant/001271764-caen)）
-- Robert Half Canada · Bookkeeper：职位页要求 5 年以上经验（[打开](https://www.roberthalf.com/ca/en/job/scarborough-on/bookkeeper/001271763-caen)）
+- Indigo · Lease Auditor Specialist：职位页要求 7 年以上经验（[打开](https://jobs.smartrecruiters.com/IndigoBooksMusic/744000167929419)）
+- University of Toronto · Employer Strategy & Engagement Specialist：职位页要求 3 年以上经验（[打开](https://jobs.utoronto.ca/job/Toronto-Employer-Strategy-&amp;-Engagement-Specialist-ON/609120617/)）
+- Royal Ontario Museum · Coordinator, Membership：职位页要求 5 年以上经验（[打开](https://royalontariomuseum.applytojob.com/apply/n4JZuF2Kqq/Coordinator-Membership)）
+- Celestica · Specialist, Material Costing and Sourcing：职位页要求 3 年以上经验（[打开](https://careers.celestica.com/job/Toronto-Specialist%2C-Material-Costing-and-Sourcing-ON/1467912433/)）
+- Canada Post · Advisor, Strategy Consulting and Analysis 1：职位页要求 3 年以上经验（[打开](https://jobs.canadapost.ca/job/Ottawa%2C-Toronto%2C-Montreal-Advisor%2C-Strategy-Consulting-and-Analysis-1-ON/609122317/)）
+- Robert Half Canada · Data Analyst：职位页要求 5 年以上经验（[打开](https://www.roberthalf.com/ca/en/job/toronto-on/data-analyst/001270960-caen)）
+- Robert Half Canada · Accounting Clerk：职位页要求 3 年以上经验（[打开](https://www.roberthalf.com/ca/en/job/ottawa-on/accounting-clerk/001271754-caen)）
+- Robert Half Canada · Controller：职位页要求 5 年以上经验（[打开](https://www.roberthalf.com/ca/en/job/st-catharines-on/controller/001271327-caen)）
 
-## 新加入名单的雇主（5）
+## 重新出现的相关职位（1）
 
-这些雇主不在原来的名单里，是从外部招聘渠道发现的（发布了与 Claire 相关的职位），已自动加入 `data/employers.csv`，以后每次都会扫描。
+- RBC · Disability Claims Analyst, Individual Claims（[打开](https://jobs.rbc.com/ca/en/job/R-0000193036/Disability-Claims-Analyst-Individual-Claims)）
 
-| 雇主 | 来源 | 发现的职位 | 招聘系统 |
-|---|---|---|---|
-| Independent Trading Group (ITG) Inc. | jobbank | [financial accountant](https://www.jobbank.gc.ca/jobsearch/jobposting/50943102) | 待识别 |
-| Visions of Science Network for Learning | jobbank | [program coordinator - alternative secondary education](https://www.jobbank.gc.ca/jobsearch/jobposting/50948145) | 待识别 |
-| AMJ | jobbank | [property management operations coordinator](https://www.jobbank.gc.ca/jobsearch/jobposting/50947548) | 待识别 |
-| Fivestar insurance brokers ltd. | jobbank | [marketing coordinator](https://www.jobbank.gc.ca/jobsearch/jobposting/50943687) | 待识别 |
-| DEXD | jobbank | [marketing specialist](https://www.jobbank.gc.ca/jobsearch/jobposting/50942722) | 待识别 |
+## 已下架的相关职位（11）
 
-## 重新出现的相关职位（3）
-
-- BMO · Client Service Associate, Private Wealth（[打开](https://jobs.bmo.com/ca/en/job/R260029712/Client-Service-Associate-Private-Wealth)）
-- PICTON Investments · Fixed Income Trading Associate（[打开](https://pictonmahoney.bamboohr.com/careers/395)）
-- RBC · Analyst - Credit and Transaction Management (CTM)（[打开](https://jobs.rbc.com/ca/en/job/R-0000190704/Analyst-Credit-and-Transaction-Management-CTM)）
-
-## 已下架的相关职位（6）
-
-- Amazon Canada · WHS Specialist（首次出现 2026-11-09）
+- Bell Canada · Operations Support, BCI（首次出现 2026-12-11）
+- BMO · Business Development Specialist, BMO Insurance（首次出现 2026-11-16）
+- BMO · Administration Associate, Private Wealth（首次出现 2026-11-20）
+- BMO · Client Service Assistant, Private Wealth (Mandarin)（首次出现 2026-12-04）
+- Celestica · Material Pricing Analyst（首次出现 2026-11-09）
 - EMCO Corporation · Strategic Development Program Trainee（首次出现 2026-11-10）
-- EMCO Corporation · Strategic Development Program Trainee（首次出现 2026-11-10）
-- EQ Bank · Financial Analyst, Accounting Operations（首次出现 2026-12-08）
-- MNP · Accountant, U.S. Corporate Tax（首次出现 2026-12-17）
-- Rogers · Merchandising Assistant（首次出现 2026-11-27）
+- RBC · Pension Analyst - Terminations（首次出现 2026-11-09）
+- RBC · Investment Associate - Trading & Administration（首次出现 2026-11-09）
+- RBC · Trust Administrator（首次出现 2026-12-05）
+- Scotiabank · Trust Officer, Indigenous Wealth Solutions（首次出现 2026-11-09）
+- Scotiabank · Operations Support（首次出现 2026-11-09）
 
-## 只读到部分或数据异常的雇主（19）
+## 只读到部分或数据异常的雇主（17）
 
-- Bloomberg (Toronto)：部分成功，报告共 287 个，实际只读到 175 个
-- Bombardier：部分成功，报告共 652 个，实际只读到 537 个
+- 3M Canada：部分成功，第 2 页读取失败（HTTPError），已读 20 个
+- Bloomberg (Toronto)：部分成功，报告共 286 个，实际只读到 174 个
+- Bombardier：部分成功，报告共 651 个，实际只读到 550 个
 - Canada Post：部分成功，只读到最新职位的 RSS（不完整）
 - Capital One Canada：部分成功，招聘板共 2053 个职位，按地点筛选只读目标地区
 - CBRE Canada：数据异常
 - City of Toronto：部分成功，按网站地图读取（不完整）
-- CN Rail：部分成功，报告共 161 个，实际只读到 137 个
-- Colgate-Palmolive Canada：部分成功，报告共 276 个，实际只读到 209 个
-- Cushman & Wakefield Canada：部分成功，招聘板共 2000 个职位，按地点筛选只读目标地区
-- Deloitte Canada：部分成功，报告共 453 个，实际只读到 349 个
-- iA Financial Group：部分成功，第 3 页读取失败（HTTPError），已读 40 个
+- CN Rail：部分成功，报告共 158 个，实际只读到 118 个
+- Colgate-Palmolive Canada：部分成功，报告共 272 个，实际只读到 220 个
+- Deloitte Canada：部分成功，报告共 450 个，实际只读到 344 个
+- EllisDon Corporation：部分成功，第 2 页读取失败（HTTPError），已读 20 个
 - IESO：部分成功，按网站地图读取（不完整）
-- Kearney：部分成功，第 5 页读取失败（HTTPError），已读 80 个；部分入口读取失败：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://kearney.wd504.myworkdayjobs.com/wday/cxs/kearney/cdn-cgi/jobs
+- Kearney：部分成功，部分入口读取失败：workday: HTTPError: 404 Client Error: Not Found for url: https://kearney.wd504.myworkdayjobs.com/wday/cxs/kearney/cdn-cgi/jobs
 - Lululemon：部分成功，报告共 935 个，实际只读到 463 个
+- Mercer Canada：部分成功，招聘板共 1999 个职位，按地点筛选只读目标地区；第 2 页读取失败（HTTPError），已读 20 个
 - Ontario Power Generation：部分成功，只读到最新职位的 RSS（不完整）
-- Toronto Hydro：部分成功，报告共 24 个，去重后只有 10 个
-- TransUnion Canada：部分成功，第 4 页读取失败（HTTPError），已读 60 个
-- Walmart Canada：部分成功，招聘板共 2000 个职位，按地点筛选只读目标地区；第 5 页读取失败（HTTPError），已读 80 个
-- RingCentral Canada Inc.：部分成功，第 2 页读取失败（HTTPError），已读 20 个
+- Toronto Hydro：部分成功，报告共 22 个，去重后只有 10 个
 
-## 读取失败的雇主（81）
+## 读取失败的雇主（79）
 
 这是**数据读取问题**，不代表这些雇主没有职位：上次读到的职位保持在招状态，不会因此判为下架。需要人工到官网核查，或等下次扫描恢复。
 
-- 3M Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs
 - Accenture Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs
 - Altus Group：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://altusgroup.wd3.myworkdayjobs.com/wday/cxs/altusgroup/AltusGroup/jobs
 - AMD Canada：page: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs?location=Markham (Caused by ConnectTimeoutErr
@@ -187,19 +151,19 @@
 - Colliers：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://colliers.wd3.myworkdayjobs.com/wday/cxs/colliers/Colliers-External-Career-Site/jobs
 - Corus Entertainment：page: SSLError: HTTPSConnectionPool(host='www.corus.ca', port=443): Max retries exceeded with url: /en/careers/ (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAN
 - CPKC：page: SSLError: HTTPSConnectionPool(host='careers.cpkcr.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTI
+- Cushman & Wakefield Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/External/jobs
 - Diageo Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs
-- EllisDon Corporation：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ellisdon.wd3.myworkdayjobs.com/wday/cxs/ellisdon/Ellis-Don/jobs
-- Enbridge：workday: HTTPError: 404 Client Error: Not Found for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/115039ae-1763-4809-aee4-4788626c3420/jobs
+- Enbridge：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/115039ae-1763-4809-aee4-4788626c3420/jobs
 - Fidelity Investments Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/fidelitycanada/jobs
 - FinDev Canada：page: HTTPError: 410 Client Error: Gone for url: https://jobs.workable.com/view/23H94p8G1Rrgw7VSvHTynA/hybrid-analyst%2C-investments-in-montreal-at-findev-canada
 - Foresters Financial：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://foresters.wd3.myworkdayjobs.com/wday/cxs/foresters/ForestersFinancialCareers/jobs
 - FSRA：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fsra.wd3.myworkdayjobs.com/wday/cxs/fsra/FSRA_Careers/jobs
-- General Mills Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs
 - Genumark：successfactors: HTTPError: 404 Client Error: Not Found for url: https://genumark.espwebsites.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0
 - Giant Tiger：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://gianttiger.wd3.myworkdayjobs.com/wday/cxs/gianttiger/gianttiger/jobs
 - Holt Renfrew：page: HTTPError: 403 Client Error: Forbidden for url: https://www.holtrenfrew.com/en/careers
 - Home Depot Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepotCanada/jobs
 - Hydro Ottawa：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://hydroottawa.wd3.myworkdayjobs.com/wday/cxs/hydroottawa/hydro_ottawa_careersite/jobs
+- iA Financial Group：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ia.wd3.myworkdayjobs.com/wday/cxs/ia/Professional/jobs
 - IMCO：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://imcoinvest.wd3.myworkdayjobs.com/wday/cxs/imcoinvest/IMCO/jobs
 - Intact Financial：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://intactfc.wd3.myworkdayjobs.com/wday/cxs/intactfc/intactfc/jobs
 - Interac：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://interac.wd3.myworkdayjobs.com/wday/cxs/interac/6b0ae3c3-fc26-4555-9f7a-e1c3c09622c2/jobs
@@ -212,7 +176,6 @@
 - Manulife：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs
 - Mastercard Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
 - McKinsey & Company：page: ReadTimeout: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=25)
-- Mercer Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs
 - Moneris：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://moneris.wd3.myworkdayjobs.com/wday/cxs/moneris/Moneris/jobs
 - Morningstar DBRS：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/jobs
 - Mosaic North America：page: SSLError: HTTPSConnectionPool(host='mosaicjobs.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME]
@@ -232,9 +195,7 @@
 - Purpose Investments：page: HTTPError: 429 Client Error: Too Many Requests for url: https://www.purposeinvest.com/careers
 - RELX / LexisNexis Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/relx/jobs
 - RGA Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://rgare.wd1.myworkdayjobs.com/wday/cxs/rgare/Careers/jobs
-- Royal Academy of Dance (Canada)：page: HTTPError: 403 Client Error: Forbidden for url: https://www.royalacademyofdance.org/en-au/about-the-rad/work-at-the-rad/
 - RSM Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://rsm.wd1.myworkdayjobs.com/wday/cxs/rsm/RSMCareers/jobs
-- S&P Global (Ratings)：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs
 - State Street Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs
 - Sun Life：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/Experienced-Jobs/jobs
 - TC Energy：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tcenergy.wd3.myworkdayjobs.com/wday/cxs/tcenergy/CAREER_SITE_TC/jobs
@@ -242,17 +203,19 @@
 - Thomson Reuters：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs
 - TMX Group：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tmx.wd3.myworkdayjobs.com/wday/cxs/tmx/c41cebcc-f7a0-4878-b583-d24d26985179/jobs
 - Toronto Public Library Foundation：page: ConnectTimeout: HTTPSConnectionPool(host='tplfoundation.ca', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=
+- Toyota Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs
+- TransUnion Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/transunion/jobs
 - Unilever Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs
 - Visa Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Early_Careers/jobs
-- PIPER ARMS：page: ConnectTimeout: HTTPSConnectionPool(host='piperarms.com', port=443): Max retries exceeded with url: /job-openings/ (Caused by ConnectTimeoutError(<HTTPSConnection(hos
-- LED GIANT：page: ConnectionError: HTTPSConnectionPool(host='www.ledgiant.ca', port=443): Max retries exceeded with url: /careers (Caused by NewConnectionError("HTTPSConnection(host='ww
+- Walmart Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
+- RingCentral Canada Inc.：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ringcentral.wd1.myworkdayjobs.com/wday/cxs/ringcentral/RingCentral_Careers/jobs
 
 ## 外部招聘渠道
 
-- Work In Culture：成功，89 个职位，新记录相关 1 个，新加入名单的雇主 0 家
-- Job Bank：成功，338 个职位，新记录相关 14 个，新加入名单的雇主 5 家
+- Work In Culture：成功，89 个职位，新记录相关 0 个，新加入名单的雇主 0 家
+- Job Bank：失败，ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
 - Adzuna：跳过，未设置接口密钥，跳过
 
-## 还没有招聘入口的雇主（207）
+## 还没有招聘入口的雇主（212）
 
 每周一会自动按公司名寻找它们的官网招聘页。其中重点雇主：Power Corporation / Great-West Lifeco。
