@@ -610,7 +610,7 @@
   "kind": "smartrecruiters"
  },
  "enbridge": {
-  "arg": "enbridge/wd3/enbridge_careers",
+  "arg": "enbridge/wd3/enbridge_careers;enbridge/wd3/cdn-cgi;enbridge/wd3/115039ae-1763-4809-aee4-4788626c3420",
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
