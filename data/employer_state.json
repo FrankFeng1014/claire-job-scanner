@@ -2044,6 +2044,11 @@
   "first_ok": "2026-11-09",
   "kind": "workday"
  },
+ "tp-link": {
+  "arg": "tplink/wd503/External",
+  "first_ok": "2026-12-20",
+  "kind": "workday"
+ },
  "trailcon-leasing": {
   "arg": "https://trailcon.com/about/careers/",
   "first_ok": "2026-11-08",
