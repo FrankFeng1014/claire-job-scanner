@@ -143,7 +143,8 @@ def fetch(s, url):
     api = _workday_api(url)
     if api:
         from .adapters import workday_request
-        r = workday_request(lambda: s.get(api, headers={"Accept": "application/json"}, timeout=TIMEOUT))
+        r = workday_request(lambda: s.get(api, headers={"Accept": "application/json"}, timeout=TIMEOUT),
+                            api, kind="detail", tries=3)
         r.raise_for_status()
         info = (r.json() or {}).get("jobPostingInfo") or {}
         return _text(info.get("jobDescription") or ""), {"startDate": info.get("startDate"),

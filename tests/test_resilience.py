@@ -37,7 +37,7 @@ class Board:
 def test_429_is_retried_and_board_still_complete():
     b = Board(45, limit_first=2)
     r = adapters.workday(b, "t/wd3/S")
-    assert r.complete and len(r) == 45 and adapters.GATE.limited == 2
+    assert r.complete and len(r) == 45 and adapters.gate_for(".wd3.").limited == 2
 
 
 def test_429_forever_fails_without_endless_loop():
@@ -55,16 +55,29 @@ def test_incremental_stops_after_two_known_pages_and_is_partial():
     assert {"/job/T/0", "/job/T/1", "/job/T/2"} <= {j["job_id"] for j in r}
 
 
+REAL_GATE = adapters.WorkdayGate
+
+
 def test_gate_slows_down_then_budget_runs_out():
-    g = adapters.WorkdayGate(interval=1, cooldown=30, budget=10)
+    g = REAL_GATE(interval=1, slow=30, budget=10)
     g.wait()
     g.hit_limit()
-    assert g.interval == 1.5
     with pytest.raises(adapters.WorkdayBudgetError):
         g.wait()
-    g2 = adapters.WorkdayGate(interval=1, cooldown=1, budget=1000)
+    g2 = REAL_GATE(interval=1, slow=1, budget=1000)
     g2.hit_limit("120")
     assert g2.next_at - adapters.time.monotonic() > 100     # 听从网站给的 Retry-After
+    g2.ok()
+    assert g2.interval == 1
+
+
+def test_limit_on_one_server_does_not_affect_others():
+    with pytest.raises(Exception, match="429"):
+        adapters.workday(Board(5, limit_first=999), "td/wd3/S")
+    assert adapters.workday(Board(5), "bdc/wd10/S").complete
+    assert adapters.gate_for(".wd10.").limited == 0 and adapters.gate_for(".wd3.").limited == adapters.WORKDAY_TRIES
+    assert adapters.workday_host("td/wd3/TD_Bank_Careers") == "wd3"
+    assert adapters.workday_host("https://x.wd103.myworkdayjobs.com/wday") == "wd103"
 
 
 def test_plan_puts_stale_p0_first_and_rotates_full_reads(monkeypatch):

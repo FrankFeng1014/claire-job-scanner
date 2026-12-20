@@ -184,11 +184,14 @@ def workable(s, account):
 # 3. 找不到地点筛选：退回关键词搜索 → complete=False，并在 note 里写明。
 # 任何一页中途失败、空页提前出现、总数和实际不符，都会标记为不完整，不会静默截断。
 #
-# 限流（429）：Workday 按访问来源统一计数，几十家公司共用一个额度。2026-11 中旬起每次运行只有前 100 多个
-# 请求成功，其余全部被拒，TD、Manulife 等连续几周读不到。所以：
-#   - 所有 Workday 请求排队走同一个闸门（WorkdayGate），被限流时全体暂停并放慢；
+# 限流（429）按 Workday 服务器（wd1、wd3、wd5…）分开计算，而且 GitHub 的机器和别人共用出口地址：
+# 2026-11-26 到 12-20 的 36 次扫描里，wd10 的 9 家每次都成功，wd3 的 37 家（TD、Manulife、Intact、BDO…）
+# 只有约 9% 成功。所以：
+#   - 每台服务器单独一个闸门（WorkdayGate）、单独排队，一台被限流不影响其他；
+#   - 被限流后每隔几秒才试一次，不连续猛发；每台服务器有时间预算，用完就留到下次；
 #   - 平时只增量读取：职位按发布时间倒序，连续两页都是见过的职位就停（complete=False，不判定下架）；
 #     每家定期轮到一次完整读取（由 main.py 安排），那时才判定下架。
+# 这只能提高读到的机会，不能保证 wd3 每次都读到；读不到的重点雇主会列在简报顶部。
 WORKDAY_PAGE = 20
 INCREMENTAL = "增量读取"
 WORKDAY_FULL_MAX = 1000          # 完整分页的上限（50 页）
@@ -201,26 +204,18 @@ WORKDAY_LOC_WORDS = re.compile(
 
 
 class WorkdayBudgetError(RuntimeError):
-    """本次运行分给 Workday 的时间用完了。"""
+    """本次运行分给这台 Workday 服务器的时间用完了。"""
 
 
 class WorkdayGate:
-    """所有 Workday 请求共用的闸门：控制间隔，被限流（429）时统一暂停、放慢。线程安全。"""
+    """一台 Workday 服务器的闸门：控制请求间隔，被限流（429）后放慢。线程安全。"""
 
-    def __init__(self, interval=1.0, max_interval=8.0, cooldown=30.0, budget=2400.0):
-        self.base, self.max_interval, self.cooldown, self.budget = interval, max_interval, cooldown, budget
+    def __init__(self, interval=0.7, slow=6.0, budget=1500.0):
+        self.base, self.slow, self.budget = interval, slow, budget
+        self.interval, self.next_at, self.deadline = interval, 0.0, None
         self.lock = threading.Lock()
-        self.reset()
-
-    def reset(self, budget=None):
-        """开始新的一段读取（重新计算时间预算），保留已经学到的间隔。"""
-        if budget is not None:
-            self.budget = budget
-        self.interval = getattr(self, "interval", self.base)
-        self.next_at = getattr(self, "next_at", 0.0)
-        self.deadline = None
-        self.streak = self.strikes = 0
         self.sent = self.limited = 0
+        self.retry_after = ""
 
     def wait(self):
         with self.lock:
@@ -229,7 +224,7 @@ class WorkdayGate:
                 self.deadline = now + self.budget
             at = max(now, self.next_at)
             if at > self.deadline:
-                raise WorkdayBudgetError("本次 Workday 读取时间用完，留到下次优先读取")
+                raise WorkdayBudgetError("这台 Workday 服务器持续限流（429），本次时间用完，下次优先读取")
             self.next_at = at + self.interval
             self.sent += 1
         if at > now:
@@ -237,42 +232,51 @@ class WorkdayGate:
 
     def ok(self):
         with self.lock:
-            self.strikes = 0
-            self.streak += 1
-            if self.streak >= 40:                 # 连续成功，慢慢恢复速度
-                self.streak = 0
-                self.interval = max(self.base, self.interval * 0.8)
+            self.interval = self.base
 
     def hit_limit(self, retry_after=None):
         with self.lock:
-            now = time.monotonic()
             self.limited += 1
-            self.streak = 0
-            if self.next_at - now > self.interval * 2:      # 别的线程刚触发过暂停，不重复加倍
-                return
-            self.strikes += 1
-            pause = min(300.0, self.cooldown * 2 ** (self.strikes - 1))
-            try:
-                pause = min(600.0, max(pause, float(retry_after)))
-            except (TypeError, ValueError):
-                pass
-            self.interval = min(self.max_interval, max(self.interval, 0.1) * 1.5)
-            self.next_at = now + pause
+            self.interval = self.slow
+            pause = self.slow
+            if retry_after:
+                self.retry_after = str(retry_after)[:40]
+                try:                          # 网站写明了要等多久，就听它的
+                    pause = max(pause, float(retry_after))
+                except ValueError:
+                    pass
+            self.next_at = max(self.next_at, time.monotonic() + pause)
 
 
-GATE = WorkdayGate()
-WORKDAY_TRIES = 5
+GATES: dict = {}
+_GATES_LOCK = threading.Lock()
+WORKDAY_TRIES = 8
 
 
-def workday_request(send):
-    """经过闸门发送一个 Workday 请求；被限流时等一会儿再试。send 是不带参数的函数，返回 response。"""
-    for _ in range(WORKDAY_TRIES):
-        GATE.wait()
+def workday_host(url):
+    """链接或 ats_id 里的 Workday 服务器名，如 wd3。"""
+    m = re.search(r"(?:\.|/)(wd\d+)(?:\.|/)", url or "")
+    return m.group(1) if m else "wd"
+
+
+def gate_for(url, kind="list"):
+    key = (kind, workday_host(url))
+    with _GATES_LOCK:
+        if key not in GATES:
+            GATES[key] = WorkdayGate() if kind == "list" else WorkdayGate(interval=0.3, budget=600)
+        return GATES[key]
+
+
+def workday_request(send, url, kind="list", tries=None):
+    """经过该服务器的闸门发送一个请求；被限流时隔几秒再试。send 是不带参数的函数，返回 response。"""
+    g = gate_for(url, kind)
+    for _ in range(tries or WORKDAY_TRIES):
+        g.wait()
         r = send()
         if getattr(r, "status_code", 200) != 429:
-            GATE.ok()
+            g.ok()
             return r
-        GATE.hit_limit((getattr(r, "headers", None) or {}).get("Retry-After"))
+        g.hit_limit((getattr(r, "headers", None) or {}).get("Retry-After"))
     return r
 
 
@@ -315,7 +319,7 @@ def workday(s, ats_id, known=None):
         hdr = {"Accept": "application/json", "Content-Type": "application/json", "Accept-Language": "en-US",
                "Origin": base, "Referer": f"{base}/en-US/{site}"}
         send = lambda: s.post(api, json=body, headers=hdr, timeout=TIMEOUT)   # noqa: E731
-        r = workday_request(send)
+        r = workday_request(send, base)
         if getattr(r, "status_code", 200) in (401, 403, 422) and not warmed:
             # 有的 Workday 招聘板要求先打开一次招聘页、拿到会话 cookie 才肯回答接口（BDO 2026-11-14 起如此）
             warmed.append(True)
@@ -324,7 +328,7 @@ def workday(s, ats_id, known=None):
             except Exception:  # noqa: BLE001
                 pass
             time.sleep(2)
-            r = workday_request(send)
+            r = workday_request(send, base)
         r.raise_for_status()
         d = r.json()
         if not isinstance(d, dict) or not isinstance(d.get("jobPostings"), list):

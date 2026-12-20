@@ -658,15 +658,23 @@ def scan(only=None, workers=8, channels=True):
         print(f"浏览器打开 {len(page_urls)} 个招聘页：成功 {ok_n} 个，用时 {time.time() - t0:.0f} 秒")
     suggested = _browser_suggestions(emps, ADAPTERS_RENDERED)
 
-    # Workday 雇主单独排队（共用一个限流额度），其余雇主照常并行
+    # Workday 按服务器（wd1、wd3…）分组：每台服务器一条队伍，互不影响；组内重点雇主和最久没读到的先读
     wd_emps, wd_full = plan_workday([e for e in emps if target(e)[0] == "workday"], seen, state, d)
     others = [e for e in emps if target(e)[0] != "workday"]
     last_ok = last_success(seen, state)
-    _ad.GATE.reset(budget=2400)
-    with cf.ThreadPoolExecutor(max_workers=workers) as ex, cf.ThreadPoolExecutor(max_workers=2) as wx:
+    _ad.GATES.clear()
+    groups = {}
+    for e in wd_emps:
+        groups.setdefault(_ad.workday_host(e.get("ats_id")), []).append(e)
+
+    def read_group(g):
+        return [scan_one(e, None if e["id"] in wd_full else known.get(e["id"])) for e in g]
+
+    with cf.ThreadPoolExecutor(max_workers=workers) as ex, \
+            cf.ThreadPoolExecutor(max_workers=max(1, len(groups))) as wx:
         r_others = ex.map(lambda e: scan_one(e, known.get(e["id"])), others)
-        r_wd = wx.map(lambda e: scan_one(e, None if e["id"] in wd_full else known.get(e["id"])), wd_emps)
-        results = itertools.chain(r_others, r_wd)
+        r_wd = wx.map(read_group, groups.values())
+        results = itertools.chain(r_others, itertools.chain.from_iterable(r_wd))
         for emp, st, msg, jobs, state_, complete, note in results:
             n_rel = 0
             if st == "ok":
@@ -743,8 +751,11 @@ def scan(only=None, workers=8, channels=True):
                                 "note": note})
 
     if wd_emps:
-        print(f"Workday：{len(wd_emps)} 家，完整读取 {len(wd_full)} 家，其余增量；发出 {_ad.GATE.sent} 个请求，"
-              f"被限流 {_ad.GATE.limited} 次，当前间隔 {_ad.GATE.interval:.1f} 秒")
+        print(f"Workday：{len(wd_emps)} 家，计划完整读取 {len(wd_full)} 家，其余增量")
+        for h, g in sorted(groups.items()):
+            gate = _ad.gate_for(f".{h}.")
+            print(f"  {h}：读到 {sum(e['id'] in ok_ids for e in g)}/{len(g)} 家，请求 {gate.sent} 个，"
+                  f"被限流 {gate.limited} 次" + (f"，Retry-After={gate.retry_after}" if gate.retry_after else ""))
 
     # 搜索规则放宽后，这次没有重新读到的在招职位（增量读取、雇主读取失败）也按新规则重新判断
     if not only:
@@ -788,7 +799,6 @@ def scan(only=None, workers=8, channels=True):
     excluded, details_checked = [], 0
     if details_enabled() and not only:
         from . import details as D
-        _ad.GATE.reset(budget=1200)
         this_run = [r for r in new + review + baseline if D.needs_check(r, d)]
         ids = {id(r) for r in this_run}
         older = [r for r in seen.values() if r.get("active") and id(r) not in ids and D.needs_check(r, d)
