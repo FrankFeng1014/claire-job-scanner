@@ -20,13 +20,14 @@ import argparse
 import concurrent.futures as cf
 import csv
 import io
+import itertools
 import json
 import os
 import re
 import tempfile
 import time
 import uuid
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import requests
 
@@ -114,6 +115,43 @@ def _atomic_write(path, text):
         if os.path.exists(tmp):
             os.unlink(tmp)
         raise
+
+
+KEEP_CLOSED_DAYS = 30
+
+
+def compact_seen(seen, d):
+    """给 seen.json 减重（GitHub 单个文件上限 100 MB，超过后扫描结果会完全存不进去）。
+
+    - 明确不相关、且已下架超过 30 天的记录：删除；
+    - 其余明确不相关的记录：保留（以后放宽规则还能找回），只去掉修改历史等用不上的字段；
+    - 相关和待核实的职位：全部保留，不动。
+    """
+    cutoff = (datetime.fromisoformat(d) - timedelta(days=KEEP_CLOSED_DAYS)).strftime("%Y-%m-%d")
+    dropped = 0
+    for key in list(seen):
+        r = seen[key]
+        if r.get("candidate_status") != "irrelevant" or r.get("excluded_by_details"):
+            continue
+        if not r.get("active", True) and (r.get("closed_seen") or r.get("last_seen") or d) < cutoff:
+            del seen[key]
+            dropped += 1
+            continue
+        for f in ("change_history", "last_modified_seen", "first_seen_run", "closed_run", "legacy_job_id"):
+            r.pop(f, None)
+    return dropped
+
+
+def save_seen(seen):
+    """每条记录一行：比逐字段换行小得多，git 也能只存变化的行。"""
+    body = ",\n".join(f"{json.dumps(k, ensure_ascii=False)}:"
+                      + json.dumps(seen[k], ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+                      for k in sorted(seen))
+    _atomic_write(os.path.join(DATA, "seen.json"), "{\n" + body + "\n}\n")
+    mb = os.path.getsize(os.path.join(DATA, "seen.json")) / 1e6
+    print(f"seen.json：{len(seen)} 条记录，{mb:.1f} MB")
+    if mb > 85:
+        print("::warning::seen.json 接近 GitHub 的 100 MB 上限，需要进一步清理")
 
 
 def save_json(name, obj):
@@ -269,7 +307,8 @@ def update_existing(rec, job, emp, d, scan_id):
     for f in UPDATABLE:
         new = job.get(f)
         if new and new != rec.get(f):
-            changes[f] = [rec.get(f, ""), new]
+            if f != "posted":        # “3 天前发布”每天都会变，不算修改
+                changes[f] = [rec.get(f, ""), new]
             rec[f] = new
     if emp.get("name") and emp["name"] != rec.get("employer"):
         rec["employer"] = emp["name"]
@@ -521,6 +560,63 @@ def _browser_suggestions(emps, rendered):
     return out
 
 
+# ---------- Workday 读取安排 ----------
+WORKDAY_FULL_PAGES = 150      # 每次运行最多安排多少页的“完整读取”，其余雇主只增量读取
+WORKDAY_FULL_EVERY = 7        # 每家雇主至少隔几天完整读取一次（小招聘板每次都完整读取）
+WORKDAY_SMALL = 60
+
+
+def plan_workday(emps, seen, state, d):
+    """决定 Workday 雇主的读取顺序，以及哪些这次完整读取。返回 (排好序的雇主, 完整读取的雇主 id 集合)。
+
+    顺序：P0、P1、P2；同一层级里最久没读到的先读，这样即使中途被限流，重点雇主也不会连续几周读不到。
+    """
+    last, size = last_success(seen, state), {}
+    for r in seen.values():
+        if r.get("active") and r.get("source") == "workday":
+            size[r.get("employer_id")] = size.get(r.get("employer_id"), 0) + 1
+    order = sorted(emps, key=lambda e: (_TIER_RANK.get(e.get("tier"), 9), last.get(e["id"], ""), e["id"]))
+    cutoff = (datetime.fromisoformat(d) - timedelta(days=WORKDAY_FULL_EVERY)).strftime("%Y-%m-%d")
+    full = {e["id"] for e in emps if size.get(e["id"], 0) <= WORKDAY_SMALL}
+    pages = 0
+    for e in sorted(emps, key=lambda e: ((state.get(e["id"]) or {}).get("last_full") or "", order.index(e))):
+        if e["id"] in full or ((state.get(e["id"]) or {}).get("last_full") or "") > cutoff:
+            continue
+        need = min(50, size[e["id"]] // 20 + 1)
+        if pages + need <= WORKDAY_FULL_PAGES:
+            full.add(e["id"])
+            pages += need
+    return order, full
+
+
+def last_success(seen, state):
+    """每家雇主最近一次读取成功的日期（旧数据里没有记录时，用职位最后出现的日期推断）。"""
+    out = {}
+    for r in seen.values():
+        if not str(r.get("source", "")).startswith("channel:"):
+            e = r.get("employer_id")
+            out[e] = max(out.get(e, ""), r.get("last_seen") or "")
+    for k, v in state.items():
+        if isinstance(v, dict) and v.get("last_ok"):
+            out[k] = max(out.get(k, ""), v["last_ok"])
+    return out
+
+
+def long_broken(status_rows, emps, last, d, days=3):
+    """连续几天读不到的 P0/P1 雇主。只在“刚坏”那天提醒过一次的，也会一直列在这里，直到恢复。"""
+    tiers = {e["id"]: e.get("tier", "") for e in emps}
+    out = []
+    for r in status_rows:
+        if tiers.get(r["id"]) not in ("P0", "P1") or r["status"] != "fail":
+            continue
+        since = last.get(r["id"], "")
+        n = (datetime.fromisoformat(d) - datetime.fromisoformat(since)).days if since else None
+        if n is None or n >= days:
+            out.append({"id": r["id"], "name": r["name"], "tier": tiers[r["id"]], "last_ok": since, "days": n,
+                        "detail": r["detail"][:150]})
+    return sorted(out, key=lambda x: (x["tier"], -(x["days"] or 9999)))
+
+
 # ---------- 主流程 ----------
 def scan(only=None, workers=8, channels=True):
     emps_all = load_employers()
@@ -562,8 +658,15 @@ def scan(only=None, workers=8, channels=True):
         print(f"浏览器打开 {len(page_urls)} 个招聘页：成功 {ok_n} 个，用时 {time.time() - t0:.0f} 秒")
     suggested = _browser_suggestions(emps, ADAPTERS_RENDERED)
 
-    with cf.ThreadPoolExecutor(max_workers=workers) as ex:
-        results = ex.map(lambda e: scan_one(e, known.get(e["id"])), emps)
+    # Workday 雇主单独排队（共用一个限流额度），其余雇主照常并行
+    wd_emps, wd_full = plan_workday([e for e in emps if target(e)[0] == "workday"], seen, state, d)
+    others = [e for e in emps if target(e)[0] != "workday"]
+    last_ok = last_success(seen, state)
+    _ad.GATE.reset(budget=2400)
+    with cf.ThreadPoolExecutor(max_workers=workers) as ex, cf.ThreadPoolExecutor(max_workers=2) as wx:
+        r_others = ex.map(lambda e: scan_one(e, known.get(e["id"])), others)
+        r_wd = wx.map(lambda e: scan_one(e, None if e["id"] in wd_full else known.get(e["id"])), wd_emps)
+        results = itertools.chain(r_others, r_wd)
         for emp, st, msg, jobs, state_, complete, note in results:
             n_rel = 0
             if st == "ok":
@@ -577,6 +680,15 @@ def scan(only=None, workers=8, channels=True):
                 if fresh:
                     fresh_ids.add(emp["id"])
                 state[emp["id"]] = {"kind": kind, "arg": arg, "first_ok": prev.get("first_ok") or d}
+                if jobs:
+                    state[emp["id"]]["last_ok"] = d
+                elif prev.get("last_ok"):
+                    state[emp["id"]]["last_ok"] = prev["last_ok"]
+                if kind == "workday":
+                    read_full = complete or (emp["id"] in wd_full and "读取失败" not in note)
+                    lf = d if read_full else prev.get("last_full")
+                    if lf:
+                        state[emp["id"]]["last_full"] = lf
                 # 网站地图需要分几次才能读完所有职位页：读完之前，读到的都还算“现有职位”
                 if fresh and not complete and kind == "sitemap":
                     state[emp["id"]]["pending_baseline"] = True
@@ -630,6 +742,23 @@ def scan(only=None, workers=8, channels=True):
                                 "jobs_found": len(jobs), "complete": "yes" if complete else "no",
                                 "note": note})
 
+    if wd_emps:
+        print(f"Workday：{len(wd_emps)} 家，完整读取 {len(wd_full)} 家，其余增量；发出 {_ad.GATE.sent} 个请求，"
+              f"被限流 {_ad.GATE.limited} 次，当前间隔 {_ad.GATE.interval:.1f} 秒")
+
+    # 搜索规则放宽后，这次没有重新读到的在招职位（增量读取、雇主读取失败）也按新规则重新判断
+    if not only:
+        recent_cut = (datetime.fromisoformat(d) - timedelta(days=14)).strftime("%Y-%m-%d")
+        for key, rec in seen.items():
+            if (key in seen_now or not rec.get("active") or rec.get("candidate_status") != "irrelevant"
+                    or rec.get("excluded_by_details") or (rec.get("last_seen") or "") < recent_cut
+                    or str(rec.get("source", "")).startswith("channel:")):
+                continue
+            st, why = classify(rec)
+            if st != "irrelevant":
+                rec.update(candidate_status=st, filter_reason=why, relevant=st == "relevant", rule_included=d)
+                baseline.append(rec)
+
     # 下架：只针对本次“完整读取成功”的雇主；以本次 scan_id 判断，同一天多次运行也正确。
     # 来自外部渠道（Job Bank 等）的记录不在雇主自己的招聘系统里，不参与下架判断。
     removed = []
@@ -659,9 +788,10 @@ def scan(only=None, workers=8, channels=True):
     excluded, details_checked = [], 0
     if details_enabled() and not only:
         from . import details as D
-        this_run = [r for r in new + review + baseline if not r.get("details")]
+        _ad.GATE.reset(budget=1200)
+        this_run = [r for r in new + review + baseline if D.needs_check(r, d)]
         ids = {id(r) for r in this_run}
-        older = [r for r in seen.values() if r.get("active") and id(r) not in ids and not r.get("details")
+        older = [r for r in seen.values() if r.get("active") and id(r) not in ids and D.needs_check(r, d)
                  and r.get("candidate_status") in ("relevant", "review") and classify(r)[0] != "irrelevant"]
         rank = lambda r: -fit_score(r)[0]   # noqa: E731
         batch = (sorted(this_run, key=rank) + sorted(older, key=rank))[:D.MAX_PER_RUN]
@@ -671,6 +801,7 @@ def scan(only=None, workers=8, channels=True):
             excluded, details_checked = res["excluded"], res["checked"]
             print(f"打开职位页 {len(batch)} 个：读到 {res['checked']} 个，排除 {len(res['excluded'])} 个，"
                   f"改为需核实 {len(res['review'])} 个，用时 {time.time() - t0:.0f} 秒")
+        new, review, baseline = ([r for r in g if r.get("active")] for g in (new, review, baseline))
         moved = [r for r in new if r.get("candidate_status") == "review"]
         new = [r for r in new if r.get("candidate_status") == "relevant"]
         review = [r for r in review if r.get("candidate_status") == "review"] + moved
@@ -724,10 +855,12 @@ def scan(only=None, workers=8, channels=True):
               "candidates": cand_rel, "candidates_review": cand_rev,
               "deadlines_7d": deadlines, "excluded_by_details": excluded, "details_checked": details_checked,
               "newly_broken": _newly_broken(status_rows, emps_all),
+              "long_broken": long_broken(status_rows, emps_all, last_ok, d),
               "new_employers": new_emps, "channels": ch_status, "ats_detected_by_browser": suggested,
               "reopened_relevant": reopened,
               "removed_relevant": removed, "failed": fails, "unreadable": unreadable,
-              "needs_attention": [r for r in status_rows if r["scan_state"] in ("partial", "invalid")]}
+              "needs_attention": [r for r in status_rows if r["scan_state"] in ("partial", "invalid")
+                                  and not (r.get("note") or "").startswith(_ad.INCREMENTAL)]}
 
     # 先在内存里把所有输出准备好、校验通过，再统一写入
     validate_seen(seen)
@@ -750,7 +883,10 @@ def scan(only=None, workers=8, channels=True):
               "，".join(f"{x['name']}={x['ats']}" for x in suggested))
     if new_emps or (suggested and not only):
         save_employers(emps_all)
-    save_json("seen.json", seen)
+    if not only:
+        dropped = compact_seen(seen, d)
+        print(f"清理已下架超过 {KEEP_CLOSED_DAYS} 天的不相关记录 {dropped} 条")
+    save_seen(seen)
     save_json("latest.json", latest)
     save_json("employer_state.json", state)
     update_recent(latest, now_iso)
@@ -882,6 +1018,14 @@ def render_report(L):
         for b in broken:
             lines.append(f"- {b['tier']} {b['name']}：{b['detail']}")
         lines.append("")
+    lb = L.get("long_broken", [])
+    if lb:
+        lines += [f"## 🔕 重点雇主连续多天读不到（{len(lb)}）", "",
+                  "这些 P0/P1 雇主的新职位目前扫描不到，恢复之前需要到官网人工查看。", ""]
+        for b in lb:
+            when = f"已 {b['days']} 天（上次成功 {b['last_ok']}）" if b.get("last_ok") else "从未读到"
+            lines.append(f"- {b['tier']} {b['name']}：{when}；{b['detail']}")
+        lines.append("")
     cands = L.get("candidates", L["new_relevant"])
     n_new = sum(1 for r in cands if r.get("found_as", "新发布") == "新发布")
     lines += [f"## 本次可申请的职位（{len(cands)}）", "",
@@ -985,7 +1129,7 @@ def reclassify():
         if st != old:
             changed.append((rec, old, st))
         rec["candidate_status"], rec["filter_reason"], rec["relevant"] = st, why, st == "relevant"
-    save_json("seen.json", seen)
+    save_seen(seen)
     up = [(r, o, n) for r, o, n in changed if r.get("active") and n in ("relevant", "review")]
     print(f"分类变化 {len(changed)} 个；其中在招且升级为相关/待核实的 {len(up)} 个：")
     for r, o, n in up[:200]:
