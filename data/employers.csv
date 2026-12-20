@@ -149,10 +149,10 @@ fairfax-financial,Fairfax Financial,P2,保险/投资,,,https://www.fairfax.ca/em
 fall-for-dance-north,Fall for Dance North Festival,P2,艺术节（Toronto）,,,https://www.ffdnorth.com/about/join-our-team,original,
 feheley-fine-arts,Feheley Fine Arts,P2,商业画廊（因纽特艺术）（Toronto）,,,,original,
 fidelity-investments-canada,Fidelity Investments Canada,P1,资产管理,workday,fil/wd3/fidelitycanada,https://careers.fidelity.ca/en/early-careers/,original,
-financial-consumer-agency-of-canada,Financial Consumer Agency of Canada,P2,公共部门（Ottawa）,,,,original,
+financial-consumer-agency-of-canada,Financial Consumer Agency of Canada,P2,公共部门（Ottawa）,,,https://www.canada.ca/en/financial-consumer-agency/corporate/job-opportunities.html,original,
 financial-modeling-prep,Financial Modeling Prep,P2,金融数据/FinTech SME,oracle,emgi.fa.ca3.oraclecloud.com/CX_1001,https://employmenthero.com/en-ca/jobs/organisations/financial-modeling-prep/,original,
 findev-canada,FinDev Canada,P2,政府发展金融机构（Crown）,,,https://jobs.workable.com/view/0879fa9e-008d-4cea-9e1e-710a2023350c,original,
-fintrac,FINTRAC,P2,公共部门（Ottawa）,,,,original,
+fintrac,FINTRAC,P2,公共部门（Ottawa）,,,https://fintrac-canafe.canada.ca/emplo/opp-eng,original,
 first-capital-reit,First Capital REIT,P2,房地产,,,https://fcr.ca/careers/,original,
 first-national-financial,First National Financial,P2,金融,,,https://www.firstnational.ca/about/careers,original,
 ford-motor-company-of-canada,Ford Motor Company of Canada,P2,汽车,oracle,efds.fa.em5.oraclecloud.com/CX_1,https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1,original,
@@ -651,3 +651,5 @@ elite-alliance-services-learning-center,"Elite Alliance Services(EAS) Inc., Lear
 treasure-hunt,Treasure Hunt,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-19
 cre-ajax-fix-auto-ajax,CRE Ajax/Fix Auto Ajax,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-19
 toureto-travel-tours,Toureto Travel and Tours Inc,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-19
+ontario-energy-board,Ontario Energy Board,P1,公共部门/能源监管,successfactors,https://careers.oeb.ca,https://careers.oeb.ca/,manual,2026-12-20
+cdic,Canada Deposit Insurance Corporation,P1,Crown corporation/金融监管,,,https://www.cdic.ca/about/careers/career-opportunities/,manual,2026-12-20

@@ -48,7 +48,7 @@ FOREIGN_URL = re.compile(r"/job/[^/]*(united-states|usa-|mexico|india|brazil|phi
 # ---------- 职位名 ----------
 # 明确不相关（资深 / 技术 / 门店与网点销售 / 需执照 / 体力岗）
 HARD_EXCLUDE = [
-    (r"\bsenior\b|\bsr\.?\b|\bdirector\b|\bhead of\b|\bvp\b|vice president|\bprincipal\b|\bchief\b|"
+    (r"\bsenior\b|\bsr\.?\b|\bdirector\b|\bhead of\b|^head\b|\bvp\b|vice president|\bprincipal\b|\bchief\b|"
      r"\bmanager\b|\bteam lead\b|\blead\b|\bleader\b|\bpartner\b|associate director|associate vice|"
      r"associate partner",
      "资深或管理岗"),
@@ -131,6 +131,13 @@ RELEVANT = [
     r"assurance|\baml\b|anti-money|financial crime|fund account|fund admin|fund services|investment operations|"
     r"art handl|preparator|catalogu|cataloger|exhibition technician|installation technician|"
     r"mandarin|cantonese|chinese[- ]speaking|bilingual \(?(?:mandarin|chinese)",
+    # 2026-12-20 新增：风险/合规/内控/监管/政策、AI 治理与模型风险、能源与基础设施、艺术金融与数字版权
+    r"governance|regulatory|regulation|\bpolicy\b|internal controls?|\bcontrols? (?:analyst|testing|assurance)|"
+    r"\bgrc\b|\bsox\b|model validation|responsible ai|\bai (?:ethics|policy|assurance)|privacy|digital trust|"
+    r"third[- ]party risk|market conduct|consumer protection|sanctions|fraud|"
+    r"energy (?:market|policy|econom|regulat|transition|planning)|electricity market|infrastructure financ|project finance|"
+    r"art (?:advis|financ|lending|insurance|market|valuation)|(?:art|jewel\w*|estate) apprais|apprais\w+ (?:associate|assistant|coordinator)|provenance|copyright|"
+    r"rights (?:and|&) (?:licensing|permissions|reproductions?)|digital asset management|digital archiv",
     # 通用入门头衔
     r"\bassociate\b|coordinator|administrator|assistant|officer|specialist|junior|\bjr\b",
 ]
@@ -146,6 +153,28 @@ def _needs_cpa(title):
 
 # 职位名命中这些时，不被“技术/IT岗”规则误伤（布展技术员、艺术品搬运不是 IT）
 ARTS_TECH = re.compile(r"exhibit|installation technician|art handl|preparator|gallery|museum|collections", re.I)
+# 职位名命中这些时，不被“技术/IT岗”规则误伤：风险、治理、信任、策略类岗位，名字里带 cyber / infrastructure /
+# software 等词，但做的是风险评估、合规、咨询或融资，不写代码（如 Deloitte “Cyber Strategy & Transformation – New Grad”）。
+GOV_TECH = re.compile(
+    r"cyber.{0,30}(?:strategy|risk|governance|\bgrc\b|compliance|forensic|trust)|(?:risk|governance|\bgrc\b).{0,20}cyber|"
+    r"digital trust|technology (?:risk|governance|controls?)|\bIT\b.{0,5}(?:/\s?IS )?(?:audit|governance|risk|controls?|compliance)|"
+    r"(?:technical|data|cloud|information security|identity).{0,15}(?:governance|compliance|risk) (?:analyst|associate|specialist|coordinator)|"
+    r"software strategy|financial engineering (?:&|and) model|model (?:risk|validation|governance)|"
+    r"infrastructure.{0,25}(?:financ|capital markets|invest|banking|advisory|energy transition|econom|policy)|"
+    r"(?:financ|capital markets|invest|banking|econom|policy).{0,25}infrastructure", re.I)
+# 即使命中上面的词，这些仍然是真正的技术岗
+REAL_TECH = re.compile(r"\bengineers?\b|developer|architect|scientist|programmer|technician|devops|\bsoc\b|penetration|"
+                       r"software engineering|full[- ]?stack|administrator", re.I)
+_NEWGRAD = re.compile(r"new grad|recent grad|\b2027\b|graduate program|campus|entry[- ]level|trainee", re.I)
+
+
+def _gov_tech(title: str) -> bool:
+    return bool(GOV_TECH.search(title or "")) and not REAL_TECH.search(title or "")
+
+
+# Workday 职位挂在多个城市时，列表里的地点只写 “2 Locations”，真正的城市在链接里
+_US_SEG_END = re.compile(r"\s(?:" + US_CODES.replace("|CA|", "|") + r")\s*$")   # 链接里的 "Burlington MA"
+MULTI_LOC = re.compile(r"\s*\d+\s+locations?\s*", re.I)
 # 有相关性但需要核实的信号
 REVIEW_SIGNALS = [
     (r"\bintern(ship)?\b|summer analyst", "实习：需确认是否接受 2027 年 5 月毕业生"),
@@ -214,6 +243,7 @@ def classify(job: dict):
     loc = job.get("location") or ""
     url = job.get("url") or ""
     t = title.lower()
+    multi_by_title = False
 
     if not loc and (NON_TARGET_URL.search(url) or FOREIGN_URL.search(url)):
         return "irrelevant", "地点不在目标地区（从链接识别）"
@@ -224,6 +254,17 @@ def classify(job: dict):
     country_only = bool(re.fullmatch(r"\s*(canada|ca|can|multiple locations|various locations)\s*", loc, re.I))
     if country_only:
         loc = ""
+    # "2 Locations"：用链接里的首个城市，或职位名里写明的城市判断；都不是目标地区时才排除
+    if MULTI_LOC.fullmatch(loc):
+        first = _url_location(url)
+        if first and _loc.search(first.lower()) and not is_foreign(first) and not _US_SEG_END.search(first):
+            loc = first
+        elif _loc.search(t):
+            loc, multi_by_title = "Toronto", True
+        elif first:
+            return "irrelevant", f"多地点职位，链接显示的首个地点不在目标地区：{first[:40]}"
+        else:
+            loc = ""
     url_loc = _url_location(url) if not loc else ""
     if url_loc and not _url_loc_ok(url_loc):
         return "irrelevant", f"地点不在目标地区（链接显示：{url_loc[:40]}）"
@@ -231,7 +272,13 @@ def classify(job: dict):
         return "irrelevant", f"地点不在目标地区：{loc[:40]}"
 
     review_reasons = [why for rx, why in _review if rx.search(t)]
-    if _it.search(title):                 # 大写 IT 才算技术岗，避免误伤普通单词
+    gov_tech = _gov_tech(title)
+    if multi_by_title:
+        review_reasons.append("多地点职位，需确认是否包含多伦多/渥太华")
+    if gov_tech and not _NEWGRAD.search(t) and (
+            _it.search(title) or any(rx.search(t) for rx, why in _hard if why == "技术/IT岗")):
+        review_reasons.append("科技风险/治理类：需确认技术和经验要求")
+    if _it.search(title) and not gov_tech:   # 大写 IT 才算技术岗，避免误伤普通单词
         return "irrelevant", "技术/IT岗"
     if _needs_cpa(t):
         return "irrelevant", "要求已有 CPA 资格"
@@ -239,9 +286,11 @@ def classify(job: dict):
         if rx.search(t):
             if why == "技术/IT岗" and ARTS_TECH.search(t) and not re.search(r"engineer|developer|software", t):
                 continue
+            if why == "技术/IT岗" and gov_tech:
+                continue
             # “仅限学生”的实习另作处理：实习本身进 review，Co-op/学生岗直接排除
             return "irrelevant", why
-    if not _rel.search(t):
+    if not gov_tech and not _rel.search(t):
         return "irrelevant", "职位名没有相关职能关键词"
     if re.search(r"consultant|advisor", t) and not _entry.search(t):
         review_reasons.append("顾问/Advisor 头衔在银行和大公司常是中级岗，需确认是否入门")
@@ -287,7 +336,9 @@ _FIT_CORE = re.compile(r"audit|accounting|accountant|financial analyst|finance|f
                        r"reconcil|assurance|fund account|fund admin|fund services|investment operations|"
                        r"trade support|settlements? (?:analyst|associate|specialist|officer)|\bkyc\b|\baml\b|"
                        r"anti-money|financial crime|financial operations|accounts (?:payable|receivable)|"
-                       r"financial officer|budget officer|treasury", re.I)
+                       r"financial officer|budget officer|treasury|"
+                       r"governance|regulatory|internal control|\bgrc\b|\bsox\b|model validation|privacy|digital trust|"
+                       r"market conduct|consumer protection|sanctions|fraud|cyber strategy|policy (?:analyst|advisor|officer|associate)", re.I)
 # 新增岗位族：能力对口的协调/运营岗（排序用，不等于满足招聘要求）
 _FIT_EXPANDED = re.compile(
     r"data quality|data integrity|data validat|data governance|data steward|master data|cash management|"
@@ -381,7 +432,10 @@ _FAMILY = [
              r"\barts?\b|artist|theatre|festival|grants?\b|fundrais|donor|philanthrop|"
              r"development (?:assistant|coordinator|officer|associate)|advancement|"
              r"box office|patron|membership|collections? (?:assistant|coordinator|technician|manager|registrar)"),
-    ("audit", r"audit|assurance|accountant|accounting|reconcil|fund account|fund admin|fund services|"
+    ("audit", r"(?<!data )(?<!data & ai )governance|regulatory(?! organi)|internal control|operational risk|enterprise risk|technology risk|"
+              r"third[- ]party risk|risk (?:management|governance|&|and) |cyber|digital trust|privacy|model (?:risk|validation)|"
+              r"responsible ai|\bgrc\b|\bsox\b|market conduct|sanctions|fraud|"
+              r"audit|assurance|accountant|accounting|reconcil|fund account|fund admin|fund services|"
               r"settlement|trade support|middle office|back office|investment operations|accounts (?:payable|receivable)|"
               r"bookkeep|\btax\b|\bkyc\b|\baml\b|anti-money|financial crime|compliance|(?<!project )controls?\b|"
               r"financial operations|finance operations|payments? operations|payments? analyst|payment processing|"
