@@ -2,7 +2,6 @@ id,name,tier,careers_url,new_careers_url,ats,ats_id,confidence,how
 3m-canada,3M Canada,P2,https://www.3m.ca/3M/en_CA/careers-ca/,,workday,3m/wd1/Search,,招聘页打不开：ConnectionError
 accenture-canada,Accenture Canada,P0,https://www.accenture.com/ca-en/careers/life-at-accenture/entry-level,,workday,accenture/wd103/AccentureCareers,,已是当前设置
 ada,Ada,P2,,,,,,未识别
-adobe-canada,Adobe Canada,P2,https://careers.adobe.com/us/en,,phenom,https://careers.adobe.com/us/en,high,网页源码中找到招聘系统
 aga-khan-museum,Aga Khan Museum,P2,https://agakhanmuseum.org/current-job-openings/,,,,,未识别
 agincourt-community-services-association,Agincourt Community Services Association,P2,https://www.agincourtcommunityservices.com/,,,,,未识别
 albourne-partners,Albourne Partners (Canada),P2,https://www.albourne.com/careers,,,,,未识别
@@ -10,12 +9,12 @@ alectra-utilities,Alectra Utilities,P2,https://www.alectra.com/careers,,,,,未�
 alliance-solution-group,Alliance Solution Group,P2,,,,,,未识别
 altus-group,Altus Group,P2,https://careers.altusgroup.com/global/en/search-results,,workday,altusgroup/wd3/AltusGroup,,已是当前设置
 alvarez-marsal-canada,Alvarez & Marsal Canada,P2,,,,,,未识别
-amd-canada,AMD Canada,P1,https://careers.amd.com/careers-home/jobs?location=Markham,,,,,未识别
+amd-canada,AMD Canada,P1,https://careers.amd.com/careers-home/jobs?location=Markham,,,,,招聘页打不开：ConnectTimeout
 amir-quality-meats,Amir Quality Meats,P2,https://amirqualitymeats.com/careers/,,,,,未识别
 amynta-group,Amynta Group (Canada),P2,,,,,,未识别
 anova-fertility,ANOVA Fertility & Reproductive Health,P2,https://anovafertility.com/careers/,,,,,未识别
 aon-canada,Aon Canada,P2,https://jobs.aon.com/jobs?location=Canada,,,,,未识别
-aritzia,Aritzia,P2,https://www.aritzia.com/en/aritzia/corporate-hub/careers/retail,,workday,aritzia/wd3/External,high,浏览器打开招聘页后找到招聘系统
+aritzia,Aritzia,P2,https://www.aritzia.com/en/aritzia/corporate-hub/careers/retail,,workday,aritzia/wd3/External,,招聘页打不开：HTTPError
 armstrong-fine-art-services,Armstrong Fine Art Services,P2,,,,,,未识别
 art-canada-institute,Art Canada Institute (ACI),P2,https://artcanada.com/about/jobs,,,,,未识别
 art-gallery-of-hamilton,Art Gallery of Hamilton,P2,https://www.artgalleryofhamilton.com/about-the-agh/careers/,,,,,未识别
@@ -30,8 +29,7 @@ bamford-group,Bamford Group of Companies (Everything Produce),P2,,,,,,未识别
 bank-of-canada,Bank of Canada,P0,https://www.bankofcanada.ca/careers/students/,,,,,招聘页打不开：HTTPError
 bata-shoe-museum,Bata Shoe Museum,P2,https://batashoemuseum.ca/careers,,,,,未识别
 bau-xi-gallery,Bau-Xi Gallery,P2,,,,,,未识别
-bdo-canada,BDO Canada,P1,https://www.bdo.ca/careers/students,,workday,bdo/wd3/BDO,,招聘页打不开：HTTPError
-broadridge-canada,Broadridge Canada,P2,https://broadridge.wd5.myworkdayjobs.com/Careers,,workday,broadridge/wd5/Careers;broadridge/wd5/cdn-cgi;broadridge/wd5/22491104-1698-4215-85cf-8893c4848e2a,high,浏览器打开招聘页后找到招聘系统
+bdo-canada,BDO Canada,P1,https://www.bdo.ca/careers/students,,workday,bdo/wd3/BDO,high,浏览器打开招聘页后找到招聘系统
 brookfield,Brookfield,P0,https://www.brookfield.com/careers/career-opportunities,,workday,brookfield/wd5/brookfield,,已是当前设置
 brooklin-concrete-products,Brooklin Concrete Products,P2,,,,,,未识别
 brunswick-bierworks,Brunswick Bierworks,P2,https://www.brunswickbierworks.com/careers,,,,,未识别
@@ -45,17 +43,17 @@ canada-revenue-agency,Canada Revenue Agency,P2,https://www.canada.ca/en/revenue-
 canadian-heritage,Canadian Heritage,P2,https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/students-graduates/careers-heritage-graduates.html,,,,,招聘页打不开：ReadTimeout
 canadian-museum-of-history,Canadian Museum of History,P2,https://historymuseum.ca/about/jobs-redirect,,,,,未识别
 canadian-museum-of-nature,Canadian Museum of Nature,P2,https://nature.ca/en/careers/,,,,,未识别
-canadian-music-centre,Canadian Music Centre,P2,https://cmccanada.org/employment-opportunities/,,,,,未识别
+canadian-music-centre,Canadian Music Centre,P2,https://cmccanada.org/employment-opportunities/,,,,,招聘页打不开：HTTPError
 canadian-stage,Canadian Stage,P2,https://www.canadianstage.com/about/jobs,,,,,未识别
 canadian-tire,Canadian Tire,P0,https://corp.canadiantire.ca/careers/campus,,workday,canadiantirecorporation/wd3/Enterprise_External_Careers_Site,,已是当前设置
 canadian-wildlife-federation,Canadian Wildlife Federation,P2,,,,,,未识别
 cannect-mortgage-investment-corp,Cannect Mortgage Investment Corp.,P2,,,,,,未识别
 capreit,CAPREIT (Canadian Apartment Properties REIT),P2,https://careers-capreit.icims.com/jobs/search,,,,,招聘页打不开：HTTPError
-cbre-canada,CBRE Canada,P2,https://www.cbre.com/careers,,avature,https://careers.cbre.com/en_US/careers,,已是当前设置
+cbre-canada,CBRE Canada,P2,https://www.cbre.com/careers,,avature,https://careers.cbre.com/en_US/careers,high,浏览器打开招聘页后找到招聘系统
 cgi,CGI,P1,https://www.cgi.com/en/careers,,,,,未识别
 chamber-music-society-of-mississauga,The Chamber Music Society of Mississauga Inc.,P2,https://workinculture.ca/jobs-and-more/the-chamber-music-society-of-mississauga-inc-independent-contractor-marketing-audience-development-coordinator/,,,,,未识别
 choice-properties-reit,Choice Properties REIT,P2,https://www.choicereit.ca/join-the-team/,,workday,myview/wd3/Choice_Properties_REIT,,已是当前设置
-ci-financial,CI Financial,P1,https://ci.wd3.myworkdayjobs.com/CI_FINANCIAL_EXTERNAL_CAREER-SITE,,workday,ci/wd3/CI_FINANCIAL_EXTERNAL_CAREER-SITE;ci/wd3/cdn-cgi;ci/wd3/c1854773-b17e-45ec-beee-8e8c3f57fcb4,high,浏览器打开招聘页后找到招聘系统
+ci-financial,CI Financial,P1,https://ci.wd3.myworkdayjobs.com/CI_FINANCIAL_EXTERNAL_CAREER-SITE,,workday,ci/wd3/CI_FINANCIAL_EXTERNAL_CAREER-SITE,high,浏览器打开招聘页后找到招聘系统
 cibc,CIBC,P0,https://www.cibc.com/en/about-cibc/careers/students-and-graduates/new-graduates.html,,workday,cibc/wd3/search;cibc/wd3/campus,,已是当前设置
 cibc-mellon,CIBC Mellon,P2,https://www.cibcmellon.com/en/careers-home.jsp,,,,,未识别
 ciena,Ciena,P1,https://www.ciena.com/careers/students-new-graduates,,workday,ciena/wd5/Careers,high,浏览器打开招聘页后找到招聘系统
@@ -64,7 +62,7 @@ cineplex,Cineplex,P2,https://careers.cineplex.com,,workday,cineplex/wd3/Cineplex
 citi-canada,Citi Canada,P1,https://jobs.citi.com/analyst,,workday,citi/wd5/2,,已是当前设置
 cityfolk,CityFolk,P2,,,,,,未识别
 cmic,CMiC,P2,,,,,,未识别
-colliers,Colliers,P2,https://www.colliers.com/en/careers,,workday,colliers/wd3/Colliers-External-Career-Site,,已是当前设置
+colliers,Colliers,P2,https://www.colliers.com/en/careers,,workday,colliers/wd3/Colliers-External-Career-Site,high,浏览器打开招聘页后找到招聘系统
 combined-metal-industries,Combined Metal Industries,P2,https://www.combinedmetal.com/careers/,,,,,未识别
 competition-bureau,Competition Bureau,P2,,,,,,未识别
 constellation-software,Constellation Software,P2,,,,,,未识别
@@ -88,11 +86,10 @@ diamond-corporation,Diamond Corporation,P2,,,,,,未识别
 diamond-schmitt,Diamond Schmitt,P2,https://dsai.ca/careers/,,,,,未识别
 dying-with-dignity-canada,Dying With Dignity Canada,P2,https://www.dyingwithdignity.ca/?p=3209,,,,,未识别
 ellisdon,EllisDon Corporation,P2,https://www.ellisdon.com/work-with-us,,workday,ellisdon/wd3/Ellis-Don,,已是当前设置
-enbridge,Enbridge,P1,https://www.enbridge.com/work-with-enbridge/careers/post-secondary-students,,workday,enbridge/wd3/enbridge_careers;enbridge/wd3/cdn-cgi;enbridge/wd3/115039ae-1763-4809-aee4-4788626c3420,high,浏览器顺着招聘页链接找到招聘系统
 equifax-canada,Equifax Canada,P2,https://careers.equifax.com/en/,,,,,未识别
 equitable-life-of-canada,Equitable Life of Canada,P2,,,,,,未识别
 erco-worldwide,ERCO Worldwide,P2,https://www.ercoworldwide.com/careers/,,,,,未识别
-ericsson-canada,Ericsson Canada,P2,https://www.ericsson.ca/fr/careers,,,,,未识别
+ericsson-canada,Ericsson Canada,P2,https://www.ericsson.ca/fr/careers,,,,,招聘页打不开：HTTPError
 esprit-orchestra,Esprit Orchestra,P2,https://workinculture.ca/jobs-and-more/esprit-orchestra-contract-full-time-administrative-coordinator-1-year-contract-with-possible-extension/,,,,,未识别
 export-development-canada,Export Development Canada,P1,https://apply.workable.com/edc/,,workable,edc,,已是当前设置
 ey-canada,EY Canada,P0,https://eyglobal.yello.co/job_boards/c1riT--B2O-KySgYWsZO1Q,,,,,未识别
@@ -107,17 +104,14 @@ fintrac,FINTRAC,P2,,,,,,未识别
 first-capital-reit,First Capital REIT,P2,https://fcr.ca/careers/,,,,,未识别
 first-national-financial,First National Financial,P2,https://www.firstnational.ca/about/careers,,,,,未识别
 foresters-financial,Foresters Financial,P2,https://www.foresters.com/en/careers,,workday,foresters/wd3/ForestersFinancialCareers,,已是当前设置
-fsra,FSRA,P2,https://www.fsrao.ca/about-fsra/careers,,workday,fsra/wd3/FSRA_Careers,,已是当前设置
 fundata-canada,Fundata Canada,P2,https://www.fundata.com/,,bamboohr,vincentinc,high,浏览器顺着招聘页链接找到招聘系统
 galerie-st-laurent-hill,Galerie St. Laurent + Hill,P2,,,,,,未识别
 gallery-44,Gallery 44 Centre for Contemporary Photography,P2,,,,,,未识别
 gardiner-museum,Gardiner Museum,P2,https://gardinermuseum.on.ca/the-museum/jobs-volunteering/jobs,,,,,未识别
-general-mills-canada,General Mills Canada,P2,https://careers.generalmills.com,,workday,genmills/wd1/GMI_External_Careers,,已是当前设置
 general-motors-canada,General Motors Canada,P1,https://search-careers.gm.com/en/locations/canada/,,,,,未识别
-genumark,Genumark,P2,https://www.genumark.com/careers/,,successfactors,https://genumark.espwebsites.com,,招聘页打不开：ReadTimeout
+genumark,Genumark,P2,https://www.genumark.com/careers/,,successfactors,https://genumark.espwebsites.com,,未识别到新的招聘系统
 gesco,Gesco,P2,https://www.gesco.ca/en-ca/careers,,,,,未识别
 gfl-environmental,GFL Environmental,P2,https://careers.gflenv.com/jobs,,,,,未识别
-giant-tiger,Giant Tiger,P2,https://www.gianttiger.com/pages/careers,,workday,gianttiger/wd3/gianttiger,high,浏览器打开招聘页后找到招聘系统
 glenn-gould-foundation,The Glenn Gould Foundation,P2,https://workinculture.ca/jobs-and-more/the-glenn-gould-foundation-part-time-assistant-arts-administrator/,,,,,未识别
 google-canada,Google Canada,P0,https://www.google.com/about/careers/applications/jobs/results/?location=Toronto&target_level=EARLY,,,,,未识别
 government-of-canada-rpl-fswep-gc-jobs,Government of Canada (RPL/FSWEP/GC Jobs),P0,https://www.dfo-mpo.gc.ca/career-carriere/policy-leaders-politiques/index-eng.html,,,,,未识别
@@ -130,6 +124,7 @@ harbourfront-centre,Harbourfront Centre,P2,https://harbourfrontcentre.com/career
 haus-of-dada,Haus of Dada (Lisa Anita Wegner studio),P2,https://workinculture.ca/jobs-and-more/haus-of-dada-part-time-studio-assistant-project-coordinator/,,,,,未识别
 heffel-fine-art-auction-house,Heffel Fine Art Auction House,P2,https://www.heffel.com/Links/Careers_E.aspx,,,,,未识别
 holt-renfrew,Holt Renfrew,P2,https://www.holtrenfrew.com/en/careers,,,,,招聘页打不开：HTTPError
+home-depot-canada,Home Depot Canada,P2,https://careers.homedepot.ca/job-search,,workday,homedepot/wd5/CareerDepotCanada,,已是当前设置
 homeequity-bank,HomeEquity Bank,P2,,,,,,未识别
 honda-canada,Honda Canada,P2,https://www.honda.ca/en/careers,,,,,未识别
 honeywell-canada,Honeywell Canada,P2,https://www.honeywell.com/us/en/careers,,,,,未识别
@@ -143,16 +138,15 @@ infrastructure-ontario,Infrastructure Ontario,P1,https://www.infrastructureontar
 ingenium,Ingenium,P2,https://ingenium.ca/en/careers,,,,,未识别
 intact-financial,Intact Financial,P0,https://careers.intactfc.com/new-grads,,workday,intactfc/wd3/intactfc,,已是当前设置
 integricon,Integricon,P2,,,,,,未识别
-interac,Interac,P1,https://interac.wd3.myworkdayjobs.com/Interac,,workday,interac/wd3/Interac;interac/wd3/cdn-cgi;interac/wd3/6b0ae3c3-fc26-4555-9f7a-e1c3c09622c2,high,浏览器打开招聘页后找到招聘系统
+interac,Interac,P1,https://interac.wd3.myworkdayjobs.com/Interac,,workday,interac/wd3/Interac,high,浏览器打开招聘页后找到招聘系统
 inuit-art-foundation,Inuit Art Foundation,P2,https://www.inuitartfoundation.org/work-with-us,,,,,未识别
 invest-ontario,Invest Ontario,P2,https://www.investontario.ca/careers,,,,,未识别
 jarislowsky-fraser,Jarislowsky Fraser,P2,https://www.jflglobal.com/en/careers,,successfactors,https://jobs.scotiabank.com,,已是当前设置
-jll-canada,JLL Canada,P2,https://www.us.jll.com/en/careers,,workday,jll/wd1/jllcareers,,已是当前设置
 johnvince-foods,JohnVince Foods,P2,https://johnvince.com/work-at-johnvince/,,,,,未识别
-kenvue-canada,Kenvue Canada,P2,https://www.kenvue.com/careers,,workday,kenvue/wd5/kenvue,,已是当前设置
 kimberly-clark-canada,Kimberly-Clark Canada,P2,https://www.kimberly-clark.com/en-us/careers,,,,,招聘页打不开：HTTPError
 kinaxis,Kinaxis,P1,https://careers-kinaxis.icims.com/jobs/search,,,,,招聘页打不开：HTTPError
 kings-pastry,King's Pastry,P2,,,,,,未识别
+kpmg-canada,KPMG Canada,P0,https://careers.kpmg.ca/students,,sitemap,https://careers.kpmg.ca/sitemap.xml,,招聘页打不开：ConnectTimeout
 kraft-heinz-canada,Kraft Heinz Canada,P1,https://jobs.kraftheinz.com/careers,,,,,未识别
 kroll-canada,Kroll Canada,P2,https://careers.kroll.com/en,,,,,未识别
 l-e-k-consulting,L.E.K. Consulting,P1,https://www.lek.com/careers,,,,,未识别
@@ -184,7 +178,7 @@ mitel,Mitel,P2,,,,,,未识别
 mnr-capital-group,MNR Capital Group,P2,,,,,,未识别
 molson-coors-canada,Molson Coors Canada,P2,https://www.molsoncoors.com/careers,,,,,未识别
 mondelez-canada,Mondelez Canada,P1,https://www.mondelezinternational.com/careers/jobs/,,,,,未识别
-moneris,Moneris,P1,https://www.moneris.com/en/careers/start-at-moneris,,workday,moneris/wd3/Moneris,high,浏览器打开招聘页后找到招聘系统
+moneris,Moneris,P1,https://www.moneris.com/en/careers/start-at-moneris,,workday,moneris/wd3/Moneris,,已是当前设置
 mosaic-north-america,Mosaic North America,P2,https://mosaicjobs.com,,,,,招聘页打不开：SSLError
 murchinson,Murchinson Ltd.,P2,,,,,,未识别
 museum-of-contemporary-art-toronto,Museum of Contemporary Art Toronto,P2,https://careers.moca.ca,,,,,未识别
@@ -225,10 +219,10 @@ pact,Professional Association of Canadian Theatres (PACT),P2,,,,,,未识别
 parkdale-community-food-bank,Parkdale Community Food Bank,P2,https://www.pcfb.ca/careers,,,,,未识别
 parliamentary-budget-officer,Parliamentary Budget Officer,P2,,,,,,未识别
 penalta-group,Penalta Group,P2,,,,,,未识别
-pepsico-canada,PepsiCo Canada,P1,https://www.pepsicojobs.com/main/our-locations/northamerica/canada,,,,,未识别
+pepsico-canada,PepsiCo Canada,P1,https://www.pepsicojobs.com/main/our-locations/northamerica/canada,,,,,招聘页打不开：ConnectTimeout
 pet-valu,Pet Valu,P2,,,,,,未识别
 pinnacle,Pinnacle（在线博彩）,P2,,,,,,未识别
-porter-airlines,Porter Airlines,P1,https://careers.flyporter.com/,,,,,未识别
+porter-airlines,Porter Airlines,P1,https://careers.flyporter.com/,,,,,招聘页打不开：ConnectTimeout
 power-corporation-great-west-lifeco,Power Corporation / Great-West Lifeco,P1,,,,,,未识别
 procter-gamble-canada,Procter & Gamble Canada,P1,https://www.pgcareers.com/location-Canada,,workday,pg/wd5/1000,,已是当前设置
 psp-investments,PSP Investments,P1,https://www.investpsp.com/en/work/careers/,,workday,investpsp/wd3/psp_careers,,已是当前设置
@@ -242,6 +236,7 @@ redstone-food-group,Redstone Food Group,P2,,,,,,未识别
 region-of-peel,Region of Peel,P2,https://peelregion.ca/careers,,,,,未识别
 relx-lexisnexis-canada,RELX / LexisNexis Canada,P2,https://relx.wd3.myworkdayjobs.com/relx,,workday,relx/wd3/relx,high,浏览器打开招聘页后找到招聘系统
 rexall-pharmacy-group,Rexall Pharmacy Group,P2,https://careers.rexall.ca/,,,,,未识别
+rga-canada,RGA Canada,P2,https://www.rgare.com/careers,,phenom,https://www.rgarecareers.com/us/en,high,网页源码中找到招聘系统
 rideau-hall-foundation,Rideau Hall Foundation,P2,https://rhffrh.bamboohr.com/careers/60,,bamboohr,rhffrh,,已是当前设置
 risc-foundation,RISC Foundation,P2,,,,,,未识别
 robert-half-canada,Robert Half Canada,P2,https://www.roberthalf.com/ca/en/jobs,,,,,未识别
@@ -251,7 +246,7 @@ roots,Roots,P2,https://www.roots.com/us/en/careers-page.html,,,,,未识别
 royal-academy-of-dance-canada,Royal Academy of Dance (Canada),P2,https://www.royalacademyofdance.org/en-au/about-the-rad/work-at-the-rad/,,,,,招聘页打不开：HTTPError
 royal-conservatory-of-music,Royal Conservatory of Music,P2,https://www.rcmusic.com/about-us/careers-at-the-royal-conservatory,,,,,未识别
 rsm-canada,RSM Canada,P2,https://rsmcanada.com/careers.html,,workday,rsm/wd1/RSMCareers,high,浏览器顺着招聘页链接找到招聘系统
-s-p-global,S&P Global (Ratings),P1,https://careers.spglobal.com/jobs,,workday,spgi/wd5/SPGI_Careers,,已是当前设置
+s-p-global,S&P Global (Ratings),P1,https://careers.spglobal.com/jobs,,workday,spgi/wd5/SPGI_Careers,,招聘页打不开：ConnectTimeout
 salesforce-canada,Salesforce Canada,P2,https://www.salesforce.com/company/careers/,,,,,未识别
 saw-ottawa,SAW Centre,P2,,,,,,未识别
 shaw-festival,Shaw Festival,P2,https://www.shawfest.com/about/careers/,,,,,未识别
@@ -282,7 +277,7 @@ tapa,Toronto Alliance for the Performing Arts (TAPA),P2,https://tapa.ca/jobs/,,,
 tapestry-opera,Tapestry Opera,P2,https://tapestryopera.com/contact/careers/,,,,,未识别
 tarragon-theatre,Tarragon Theatre,P2,https://tarragontheatre.com/plays/news/job-opportunities-at-tarragon-theatre,,,,,未识别
 tc-energy,TC Energy,P1,https://www.tcenergy.com/about/careers/students-and-graduates,,workday,tcenergy/wd3/CAREER_SITE_TC,,已是当前设置
-td-bank,TD Bank,P0,https://careers.td.com/student-new-grads/early-talent-programs/,,workday,td/wd3/TD_Bank_Careers,,招聘页打不开：HTTPError
+td-bank,TD Bank,P0,https://careers.td.com/student-new-grads/early-talent-programs/,,workday,td/wd3/TD_Bank_Careers,,已是当前设置
 terrapure,Terrapure,P2,https://terrapureenv.com/careers/,,,,,未识别
 textile-museum-of-canada,Textile Museum of Canada,P2,https://textilemuseum.ca/?p=291,,,,,未识别
 the-519,The 519,P2,https://www.the519.org/,,,,,未识别
@@ -295,7 +290,7 @@ theatre-direct,Theatre Direct,P2,,,,,,未识别
 theatre-passe-muraille,Theatre Passe Muraille,P2,https://www.passemuraille.ca/employment-opportunities/,,,,,未识别
 thomson-reuters,Thomson Reuters,P0,https://www.thomsonreuters.com/en/careers.html,,workday,thomsonreuters/wd5/External_Career_Site,,已是当前设置
 tiff,TIFF,P2,https://tiff.net/careers,,,,,未识别
-tmx-group,TMX Group,P1,https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers,,workday,tmx/wd3/TMX_Careers;tmx/wd3/cdn-cgi;tmx/wd3/c41cebcc-f7a0-4878-b583-d24d26985179,high,浏览器打开招聘页后找到招聘系统
+tmx-group,TMX Group,P1,https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers,,workday,tmx/wd3/TMX_Careers,high,浏览器打开招聘页后找到招聘系统
 toronto-arts-council,Toronto Arts Council,P2,https://torontoartsfoundation.org/opportunities/,,,,,未识别
 toronto-biennial-of-art,Toronto Biennial of Art,P2,https://torontobiennial.org/opportunities,,,,,未识别
 toronto-dance-theatre,Toronto Dance Theatre,P2,https://tdt.org/about/careers/,,,,,未识别
@@ -307,9 +302,7 @@ toronto-public-library,Toronto Public Library,P2,https://tpl.ca/about-the-librar
 toronto-public-library-foundation,Toronto Public Library Foundation,P1,https://tplfoundation.ca/careers/,,,,,未识别
 toronto-summer-music,Toronto Summer Music Festival,P2,https://torontosummermusic.com/job-opportunities/,,,,,未识别
 toronto-symphony-orchestra,Toronto Symphony Orchestra,P2,https://www.tso.ca/footer-links/employment,,,,,未识别
-toyota-canada,Toyota Canada,P2,https://careers.toyota.com/us/en/,,workday,toyota/wd503/TMNA,,已是当前设置
 trailcon-leasing,Trailcon,P2,https://trailcon.com/about/careers/,,,,,未识别
-transunion-canada,TransUnion Canada,P2,https://www.transunion.ca/about-us/careers,,workday,transunion/wd5/transunion,high,浏览器打开招聘页后找到招聘系统
 tridel,Tridel,P2,https://www.tridel.com/about-tridel/careers/,,,,,未识别
 ttc,TTC,P2,https://www.ttc.ca/jobs,,,,,未识别
 uber-canada,Uber Canada,P2,https://www.uber.com/ca/en/careers/list/?location=CAN-Ontario-Toronto,,,,,招聘页打不开：HTTPError
@@ -318,6 +311,7 @@ united-way-greater-toronto,United Way Greater Toronto,P2,https://unitedwaygt.org
 university-health-network,University Health Network,P2,https://www.uhn.ca/corporate/Careers/pages/default.aspx,,,,,未识别
 varley-art-gallery,Varley Art Gallery of Markham,P2,,,,,,未识别
 veradek,Veradek,P2,,,,,,未识别
+visa-canada,Visa Canada,P1,https://corporate.visa.com/en/jobs/,,workday,visa/wd5/Visa,high,浏览器打开招聘页后找到招聘系统
 voda-backyard-leisure-group,VODA Backyard Leisure Group,P2,,,,,,未识别
 waddington-s,Waddington's,P2,,,,,,未识别
 waterfront-toronto,Waterfront Toronto,P2,https://waterfrontoronto.ca/opportunities/join-our-team,,,,,未识别
@@ -343,6 +337,7 @@ olli-brands,Olli Brands inc,P2,,,,,,未识别
 investment-regulatory-organization,Canadian Investment Regulatory Organization,P2,,,,,,未识别
 sapling-financial-consultants,Sapling Financial Consultants Inc.,P2,,,,,,未识别
 sns-tax-professional,SNS Tax Professional Corporation,P2,,,,,,未识别
+ringcentral,RingCentral Canada Inc.,P2,https://www.ringcentral.com/company/careers/overview.html,,workday,ringcentral/wd1/RingCentral_Careers,,已是当前设置
 toradex-solutions,Toradex Solutions Inc.,P2,,,,,,未识别
 springfield-college,Springfield College,P2,,,,,,未识别
 philrobben,Philrobben Group,P2,,,,,,未识别
@@ -482,10 +477,35 @@ scarlett-house-food,Scarlett House Food Group Inc.,P2,,,,,,未识别
 joardene-international,Joardene International Ltd.,P2,,,,,,未识别
 elite-m-d-developments,Elite M.D. Developments,P2,,,,,,未识别
 patel-brown,Patel Brown,P2,http://www.patelbrown.com,,,,,未识别
-armour-insurance-brokers,Armour Insurance Brokers Ltd,P2,,https://www.armourinsurance.ca/careers,,,high,按公司名找到官网招聘页（未识别招聘系统，按普通网页读取）
+armour-insurance-brokers,Armour Insurance Brokers Ltd,P2,https://www.armourinsurance.ca/careers,,,,,未识别
 ontario-medical-association,Ontario Medical Association,P2,,,,,,未识别
 heys-international,Heys International,P2,,,,,,未识别
 pizza-pizza-restaurant-067,PIZZA PIZZA RESTAURANT 067,P2,,,,,,未识别
 vanier-institute-family,The Vanier Institute of the Family,P2,,,,,,未识别
-fairweather,Fairweather Ltd.,P2,,https://www.fairweather.com/careers,,,high,按公司名找到官网招聘页（未识别招聘系统，按普通网页读取）
+fairweather,Fairweather Ltd.,P2,https://www.fairweather.com/careers,,,,,未识别
 prophix,Prophix,P2,,,,,,未识别
+artisan-aesthetics,Artisan Aesthetics,P2,,,,,,未识别
+toronto-children-s-chorus,Toronto Children's Chorus,P2,http://torontochildrenschorus.com,,,,,未识别
+gh-renovations,GH Renovations Inc.,P2,,,,,,未识别
+number-50-auto-sales-o-a-parkway-auto-trade,Number 50 Auto Sales Ltd. o/a Parkway Auto Trade,P2,,,,,,未识别
+tp-link,TP-LINK CANADA INC.,P2,,https://tplink.wd503.myworkdayjobs.com/External,workday,tplink/wd503/External,high,按公司名找到官网招聘页（暂时打不开）；浏览器打开招聘页后找到招聘系统
+scafom,Scafom Canada,P2,,https://www.scafom-rux-northamerica.com/en/en/career,,,high,按公司名找到官网招聘页（暂时打不开）
+shift-technologies,Shift Technologies Canada Inc.,P2,,https://shift-technologies.com/careers/,,,high,按公司名找到官网招聘页（未识别招聘系统，按普通网页读取）
+newgen-realty-experts-brokerage,Newgen Realty Experts Brokerage,P2,,,,,,未识别
+open-farm,Open Farm Inc,P2,,https://openfarmpet.com/pages/careers,greenhouse,openfarminc,high,按公司名找到官网招聘页，网页源码中找到招聘系统
+future-appliances,Future Appliances Inc.,P2,,,,,,未识别
+re-max-hallmark-realty,RE/MAX Hallmark Realty Ltd.,P2,,,,,,未识别
+zeidler-architecture,Zeidler Architecture,P2,,,,,,未识别
+independent-trading,Independent Trading Group (ITG) Inc.,P2,,,,,,未识别
+visions-science-network-for-learning,Visions of Science Network for Learning,P2,,,,,,未识别
+amj,AMJ,P2,,,,,,未识别
+fivestar-insurance-brokers,Fivestar insurance brokers ltd.,P2,,,,,,未识别
+dexd,DEXD,P2,,,,,,未识别
+aboriginal-legal-services,Aboriginal Legal Services,P2,,,,,,未识别
+maple-drywall,Maple Drywall Inc,P2,,https://mapledrywall.com/careers/,,,high,按公司名找到官网招聘页（未识别招聘系统，按普通网页读取）
+kfi-iinc,KFI Iinc.,P2,,,,,,未识别
+fram-slokker,FRAM + Slokker,P2,,https://framslokker.com/careers/,bamboohr,framslokker,high,按公司名找到官网招聘页，网页源码中找到招聘系统
+elite-alliance-services-learning-center,"Elite Alliance Services(EAS) Inc., Learning Center",P2,,,,,,未识别
+treasure-hunt,Treasure Hunt,P2,,,,,,未识别
+cre-ajax-fix-auto-ajax,CRE Ajax/Fix Auto Ajax,P2,,,,,,未识别
+toureto-travel-tours,Toureto Travel and Tours Inc,P2,,,,,,未识别

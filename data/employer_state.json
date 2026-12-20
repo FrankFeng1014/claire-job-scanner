@@ -719,6 +719,11 @@
   "first_ok": "2026-11-29",
   "kind": "page"
  },
+ "fram-slokker": {
+  "arg": "framslokker",
+  "first_ok": "2026-12-20",
+  "kind": "bamboohr"
+ },
  "fsra": {
   "arg": "fsra/wd3/FSRA_Careers",
   "first_ok": "2026-11-10",
@@ -1134,6 +1139,11 @@
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
+ "maple-drywall": {
+  "arg": "https://mapledrywall.com/careers/",
+  "first_ok": "2026-12-20",
+  "kind": "page"
+ },
  "maple-leaf-foods": {
   "arg": "https://www.mapleleaffoods.com/careers/",
   "first_ok": "2026-11-09",
@@ -1409,6 +1419,11 @@
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
+ "open-farm": {
+  "arg": "openfarminc",
+  "first_ok": "2026-12-20",
+  "kind": "greenhouse"
+ },
  "opentext": {
   "arg": "https://careers.opentext.com/us/en",
   "first_ok": "2026-11-08",
@@ -1605,9 +1620,9 @@
   "kind": "page"
  },
  "rga-canada": {
-  "arg": "rgare/wd1/Careers",
+  "arg": "https://www.rgarecareers.com/us/en",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "phenom"
  },
  "richter": {
   "arg": "recruiting.ultipro.ca/RSM5000RSMR/fb29febb-ec04-413d-9596-1496a4ffe2ad",
@@ -1727,6 +1742,11 @@
  "shaw-festival": {
   "arg": "https://www.shawfest.com/about/careers/",
   "first_ok": "2026-11-08",
+  "kind": "page"
+ },
+ "shift-technologies": {
+  "arg": "https://shift-technologies.com/careers/",
+  "first_ok": "2026-12-20",
   "kind": "page"
  },
  "shopify": {
