@@ -66,7 +66,9 @@ def detect(html, final_url=""):
                 aid = g[0]
             if aid.split("/")[0].lower() in IGNORE_IDS or aid in ids:
                 continue
-            if kind == "workday" and g[2].lower() in ("wday", "en-us", "job"):
+            # cdn-cgi 是 Cloudflare 的脚本、一长串编号是图片等资源，都不是招聘板
+            if kind == "workday" and (g[2].lower() in ("wday", "en-us", "job", "en", "fr", "cdn-cgi")
+                                      or re.fullmatch(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}", g[2], re.I)):
                 continue
             ids.append(aid)
         if ids:

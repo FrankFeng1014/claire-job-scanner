@@ -30,13 +30,16 @@ JOBBANK_QUERIES = [
     # 2026-11-10 新增岗位族
     "reconciliation", "financial operations", "data quality", "budget coordinator", "client onboarding",
     "proposal coordinator", "grants coordinator", "development assistant", "art handler", "fund accounting",
+    # 2026-12-20 新增：风险/合规/内控/监管政策、能源
+    "risk analyst", "compliance analyst", "internal controls", "regulatory analyst", "policy analyst",
+    "anti-money laundering", "privacy analyst", "energy analyst",
 ]
 JOBBANK_PAGES = 2          # 每个搜索词读前几页（每页 25 个，按日期排序）
 JOBBANK_DELAY = 5          # Job Bank 的 robots.txt 要求每次请求间隔 5 秒
 
 ADZUNA_QUERIES = ["analyst", "junior accountant", "entry level finance", "coordinator arts",
                   "research assistant", "new graduate", "reconciliation", "operations coordinator",
-                  "grants coordinator"]
+                  "grants coordinator", "risk analyst", "compliance analyst", "policy analyst"]
 ADZUNA_WHERE = ["Toronto", "Ottawa"]
 
 

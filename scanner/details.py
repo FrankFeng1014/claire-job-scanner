@@ -142,7 +142,9 @@ def fetch(s, url):
     """返回 (描述文字, JSON-LD 或其他结构化信息 dict)。"""
     api = _workday_api(url)
     if api:
-        r = s.get(api, headers={"Accept": "application/json"}, timeout=TIMEOUT)
+        from .adapters import workday_request
+        r = workday_request(lambda: s.get(api, headers={"Accept": "application/json"}, timeout=TIMEOUT),
+                            api, kind="detail", tries=3)
         r.raise_for_status()
         info = (r.json() or {}).get("jobPostingInfo") or {}
         return _text(info.get("jobDescription") or ""), {"startDate": info.get("startDate"),
@@ -340,6 +342,18 @@ def fit_adjust(d):
     return 0
 
 
+GONE = "职位页已不存在"
+MAX_TRIES = 3              # 职位页没读到时，以后几次扫描再试，最多试几次
+
+
+def needs_check(rec, today):
+    """还没打开过职位页，或上次没读到、还可以再试（同一天不重复试）。"""
+    d = rec.get("details")
+    if not d:
+        return True
+    return not d.get("ok") and d.get("checked") != today and (d.get("tries") or 1) < MAX_TRIES
+
+
 def check_many(recs, today=None, workers=8):
     """打开一批职位页。recs: 记录列表（会被原地修改）。返回 {'excluded': [...], 'review': [...], 'checked': n}。"""
     from . import browser
@@ -352,12 +366,15 @@ def check_many(recs, today=None, workers=8):
         try:
             txt, extra = fetch(s, rec["url"])
             return rec, txt, extra, None
+        except requests.HTTPError as e:
+            code = getattr(e.response, "status_code", None)
+            return rec, "", {}, GONE if code in (404, 410) else f"HTTP {code}"
         except Exception as e:  # noqa: BLE001
             return rec, "", {}, f"{type(e).__name__}"
 
     with cf.ThreadPoolExecutor(max_workers=workers) as ex:
         for rec, txt, extra, err in ex.map(one, recs):
-            if err or len(txt.strip()) < 300:
+            if err != GONE and (err or len(txt.strip()) < 300):
                 short.append(rec)
             results[id(rec)] = (txt, extra, err)
     if short and browser.available():
@@ -372,7 +389,10 @@ def check_many(recs, today=None, workers=8):
     for rec in recs:
         txt, extra, err = results.get(id(rec), ("", {}, "未读取"))
         if err or len(txt.strip()) < 300:
-            rec["details"] = {"ok": False, "checked": today, "error": err or "职位页内容太少"}
+            tries = ((rec.get("details") or {}).get("tries") or 0) + 1
+            rec["details"] = {"ok": False, "checked": today, "error": err or "职位页内容太少", "tries": tries}
+            if err == GONE:          # 职位页已经不存在：标为下架，不再报告
+                rec.update(active=False, closed_seen=today, closed_reason="打开职位页时已不存在")
             continue
         d = extract(txt, extra)
         d.update(ok=True, checked=today)

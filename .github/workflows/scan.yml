@@ -136,7 +136,7 @@ jobs:
           if [ "${{ steps.commit.outcome }}" = "failure" ]; then problem="$problem 扫描结果没有保存成功。"; fi
           nb=0
           if [ -f data/latest.json ] && [ "${{ steps.scan.outcome }}" = "success" ]; then
-            nb=$(python -c "import json;print(len(json.load(open('data/latest.json')).get('newly_broken',[])))")
+            nb=$(python -c "import json;L=json.load(open('data/latest.json'));print(len(L.get('newly_broken',[]))+sum(1 for b in L.get('long_broken',[]) if b.get('days') and (b['days']==3 or b['days']%7==0)))")
           fi
           if [ -z "$problem" ] && [ "$nb" = "0" ]; then echo "一切正常"; exit 0; fi
           day=$(date -u +%F)
@@ -145,6 +145,9 @@ jobs:
             if [ "$nb" != "0" ]; then
               echo "上次还能读取、这次读不到的重点雇主（P0/P1）："
               python -c "import json;[print('- %s %s：%s'%(b['tier'],b['name'],b['detail'])) for b in json.load(open('data/latest.json'))['newly_broken']]"
+              echo
+              echo "连续多天读不到的重点雇主："
+              python -c "import json;[print('- %s %s：%s 天（上次成功 %s）'%(b['tier'],b['name'],b['days'],b['last_ok'])) for b in json.load(open('data/latest.json')).get('long_broken',[]) if b.get('days')]"
               echo
             fi
             echo "运行记录：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

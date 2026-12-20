@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import re
+import threading
 import time
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -182,7 +183,17 @@ def workable(s, account):
 #    分页读完 → 新职位能发现，但整板不完整 → complete=False（不判定下架）。
 # 3. 找不到地点筛选：退回关键词搜索 → complete=False，并在 note 里写明。
 # 任何一页中途失败、空页提前出现、总数和实际不符，都会标记为不完整，不会静默截断。
+#
+# 限流（429）按 Workday 服务器（wd1、wd3、wd5…）分开计算，而且 GitHub 的机器和别人共用出口地址：
+# 2026-11-26 到 12-20 的 36 次扫描里，wd10 的 9 家每次都成功，wd3 的 37 家（TD、Manulife、Intact、BDO…）
+# 只有约 9% 成功。所以：
+#   - 每台服务器单独一个闸门（WorkdayGate）、单独排队，一台被限流不影响其他；
+#   - 被限流后每隔几秒才试一次，不连续猛发；每台服务器有时间预算，用完就留到下次；
+#   - 平时只增量读取：职位按发布时间倒序，连续两页都是见过的职位就停（complete=False，不判定下架）；
+#     每家定期轮到一次完整读取（由 main.py 安排），那时才判定下架。
+# 这只能提高读到的机会，不能保证 wd3 每次都读到；读不到的重点雇主会列在简报顶部。
 WORKDAY_PAGE = 20
+INCREMENTAL = "增量读取"
 WORKDAY_FULL_MAX = 1000          # 完整分页的上限（50 页）
 WORKDAY_SCOPED_MAX = 1000        # 地点筛选后的分页上限
 WORKDAY_DELAY = 0.25             # 每页之间稍停，避免触发限流
@@ -190,6 +201,83 @@ WORKDAY_SEARCHES = ["Toronto", "Mississauga", "Ottawa", "Ontario"]
 WORKDAY_LOC_WORDS = re.compile(
     r"toronto|mississauga|ottawa|ontario|markham|vaughan|oakville|brampton|north york|"
     r"etobicoke|scarborough|richmond hill|concord|burlington|kanata|canada", re.I)
+
+
+class WorkdayBudgetError(RuntimeError):
+    """本次运行分给这台 Workday 服务器的时间用完了。"""
+
+
+class WorkdayGate:
+    """一台 Workday 服务器的闸门：控制请求间隔，被限流（429）后放慢。线程安全。"""
+
+    def __init__(self, interval=0.7, slow=6.0, budget=1500.0):
+        self.base, self.slow, self.budget = interval, slow, budget
+        self.interval, self.next_at, self.deadline = interval, 0.0, None
+        self.lock = threading.Lock()
+        self.sent = self.limited = 0
+        self.retry_after = ""
+
+    def wait(self):
+        with self.lock:
+            now = time.monotonic()
+            if self.deadline is None:
+                self.deadline = now + self.budget
+            at = max(now, self.next_at)
+            if at > self.deadline:
+                raise WorkdayBudgetError("这台 Workday 服务器持续限流（429），本次时间用完，下次优先读取")
+            self.next_at = at + self.interval
+            self.sent += 1
+        if at > now:
+            time.sleep(at - now)
+
+    def ok(self):
+        with self.lock:
+            self.interval = self.base
+
+    def hit_limit(self, retry_after=None):
+        with self.lock:
+            self.limited += 1
+            self.interval = self.slow
+            pause = self.slow
+            if retry_after:
+                self.retry_after = str(retry_after)[:40]
+                try:                          # 网站写明了要等多久，就听它的
+                    pause = max(pause, float(retry_after))
+                except ValueError:
+                    pass
+            self.next_at = max(self.next_at, time.monotonic() + pause)
+
+
+GATES: dict = {}
+_GATES_LOCK = threading.Lock()
+WORKDAY_TRIES = 8
+
+
+def workday_host(url):
+    """链接或 ats_id 里的 Workday 服务器名，如 wd3。"""
+    m = re.search(r"(?:\.|/)(wd\d+)(?:\.|/)", url or "")
+    return m.group(1) if m else "wd"
+
+
+def gate_for(url, kind="list"):
+    key = (kind, workday_host(url))
+    with _GATES_LOCK:
+        if key not in GATES:
+            GATES[key] = WorkdayGate() if kind == "list" else WorkdayGate(interval=0.3, budget=600)
+        return GATES[key]
+
+
+def workday_request(send, url, kind="list", tries=None):
+    """经过该服务器的闸门发送一个请求；被限流时隔几秒再试。send 是不带参数的函数，返回 response。"""
+    g = gate_for(url, kind)
+    for _ in range(tries or WORKDAY_TRIES):
+        g.wait()
+        r = send()
+        if getattr(r, "status_code", 200) != 429:
+            g.ok()
+            return r
+        g.hit_limit((getattr(r, "headers", None) or {}).get("Retry-After"))
+    return r
 
 
 def _wd_location_facets(first):
@@ -215,7 +303,9 @@ def _wd_location_facets(first):
     return best
 
 
-def workday(s, ats_id):
+def workday(s, ats_id, known=None):
+    """known：这家雇主已经见过的职位编号；给了就增量读取，不给（或为空）就完整读取。"""
+    known = known or set()
     tenant, wd, site = ats_id.split("/")
     base = f"https://{tenant}.{wd}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{tenant}/{site}/jobs"
@@ -228,7 +318,8 @@ def workday(s, ats_id):
         body = {"appliedFacets": facets or {}, "limit": WORKDAY_PAGE, "offset": offset, "searchText": search}
         hdr = {"Accept": "application/json", "Content-Type": "application/json", "Accept-Language": "en-US",
                "Origin": base, "Referer": f"{base}/en-US/{site}"}
-        r = s.post(api, json=body, headers=hdr, timeout=TIMEOUT)
+        send = lambda: s.post(api, json=body, headers=hdr, timeout=TIMEOUT)   # noqa: E731
+        r = workday_request(send, base)
         if getattr(r, "status_code", 200) in (401, 403, 422) and not warmed:
             # 有的 Workday 招聘板要求先打开一次招聘页、拿到会话 cookie 才肯回答接口（BDO 2026-11-14 起如此）
             warmed.append(True)
@@ -237,7 +328,7 @@ def workday(s, ats_id):
             except Exception:  # noqa: BLE001
                 pass
             time.sleep(2)
-            r = s.post(api, json=body, headers=hdr, timeout=TIMEOUT)
+            r = workday_request(send, base)
         r.raise_for_status()
         d = r.json()
         if not isinstance(d, dict) or not isinstance(d.get("jobPostings"), list):
@@ -259,9 +350,13 @@ def workday(s, ats_id):
         total = first.get("total") or 0     # Workday 只在第一页给 total
         add(first["jobPostings"])
         offset = WORKDAY_PAGE
+        seen_all = lambda ps: bool(known) and bool(ps) and all((p.get("externalPath") or "") in known for p in ps)   # noqa: E731
+        old_pages = int(seen_all(first["jobPostings"]))
         while offset < total:
             if offset >= cap:
                 return False, f"共 {total} 个，超过上限只读了前 {cap} 个"
+            if old_pages >= 2:
+                return False, f"{INCREMENTAL}：共 {total} 个，读了最新的 {offset} 个，更早的都已见过"
             time.sleep(WORKDAY_DELAY)
             try:
                 d = fetch(offset, search, facets)
@@ -270,6 +365,7 @@ def workday(s, ats_id):
             if not d["jobPostings"]:
                 return False, f"报告共 {total} 个，但第 {offset // WORKDAY_PAGE + 1} 页为空"
             add(d["jobPostings"])
+            old_pages = old_pages + 1 if seen_all(d["jobPostings"]) else 0
             offset += WORKDAY_PAGE
         return True, ""
 
@@ -1001,6 +1097,7 @@ def sitemap(s, url, known=None):
 
 
 sitemap.wants_known = True
+workday.wants_known = True
 successfactors.wants_known = True
 
 
