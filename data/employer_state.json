@@ -7,7 +7,8 @@
  "accenture-canada": {
   "arg": "accenture/wd103/AccentureCareers",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "active-dynamics": {
   "arg": "https://www.activedynamics.com/careers",
@@ -17,7 +18,8 @@
  "adobe-canada": {
   "arg": "https://careers.adobe.com/us/en",
   "first_ok": "2026-11-10",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "aga-khan-museum": {
   "arg": "https://agakhanmuseum.org/current-job-openings/",
@@ -32,12 +34,14 @@
  "air-canada": {
   "arg": "https://careers.aircanada.com/ca/en",
   "first_ok": "2026-11-08",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "albourne-partners": {
   "arg": "https://www.albourne.com/careers",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "alectra-utilities": {
   "arg": "https://www.alectra.com/careers",
@@ -52,7 +56,8 @@
  "allied-properties-reit": {
   "arg": "alliedreit",
   "first_ok": "2026-11-10",
-  "kind": "lever"
+  "kind": "lever",
+  "last_ok": "2026-12-20"
  },
  "altus-group": {
   "arg": "altusgroup/wd3/AltusGroup",
@@ -62,7 +67,8 @@
  "amazon-canada": {
   "arg": "CAN",
   "first_ok": "2026-11-08",
-  "kind": "amazon"
+  "kind": "amazon",
+  "last_ok": "2026-12-20"
  },
  "amd-canada": {
   "arg": "https://careers.amd.com/careers-home/jobs?location=Markham",
@@ -72,7 +78,8 @@
  "american-express-canada": {
   "arg": "egug.fa.us2.oraclecloud.com/CX_1",
   "first_ok": "2026-11-08",
-  "kind": "oracle"
+  "kind": "oracle",
+  "last_ok": "2026-12-20"
  },
  "amir-quality-meats": {
   "arg": "https://amirqualitymeats.com/careers/",
@@ -87,7 +94,8 @@
  "aon-canada": {
   "arg": "https://jobs.aon.com/jobs?location=Canada",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "aritzia": {
   "arg": "aritzia/wd3/External",
@@ -102,7 +110,8 @@
  "armstrong-fluid-technology": {
   "arg": "armstrongfluidtechnology",
   "first_ok": "2026-11-08",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "art-canada-institute": {
   "arg": "https://artcanada.com/about/jobs",
@@ -117,7 +126,8 @@
  "art-gallery-of-ontario": {
   "arg": "https://jobs.jobvite.com/ago/jobs/viewall",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "aurora-cultural-centre": {
   "arg": "http://www.auroraculturalcentre.ca",
@@ -147,27 +157,33 @@
  "bain-company": {
   "arg": "https://www.bain.com/careers/find-a-role/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "ballet-jorgen": {
   "arg": "https://www.jorgendance.ca/jorgen-dance/careers/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "bank-of-canada": {
   "arg": "https://www.bankofcanada.ca/careers/students/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "bata-shoe-museum": {
   "arg": "https://batashoemuseum.ca/careers",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "bdc": {
   "arg": "bdc/wd10/BDC_Careers",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "bdo-canada": {
   "arg": "bdo/wd3/BDO",
@@ -177,47 +193,57 @@
  "bell-canada": {
   "arg": "https://jobs.bce.ca",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "blackrock": {
   "arg": "https://careers.blackrock.com",
   "first_ok": "2026-11-08",
-  "kind": "radancy"
+  "kind": "radancy",
+  "last_ok": "2026-12-20"
  },
  "bloomberg-toronto": {
   "arg": "https://bloomberg.avature.net/careers",
   "first_ok": "2026-11-10",
-  "kind": "avature"
+  "kind": "avature",
+  "last_ok": "2026-12-20"
  },
  "bmo": {
   "arg": "https://jobs.bmo.com/ca/en",
   "first_ok": "2026-11-08",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "bombardier": {
   "arg": "https://jobs.bombardier.com",
   "first_ok": "2026-11-09",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "borrowell": {
   "arg": "borrowell",
   "first_ok": "2026-11-09",
-  "kind": "workable"
+  "kind": "workable",
+  "last_ok": "2026-12-20"
  },
  "boston-consulting-group": {
   "arg": "https://careers.bcg.com/global/en",
   "first_ok": "2026-11-08",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "broadridge-canada": {
-  "arg": "broadridge/wd5/Careers;broadridge/wd5/cdn-cgi;broadridge/wd5/22491104-1698-4215-85cf-8893c4848e2a",
+  "arg": "broadridge/wd5/Careers",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "brookfield": {
   "arg": "brookfield/wd5/brookfield",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "brunswick-bierworks": {
   "arg": "https://www.brunswickbierworks.com/careers",
@@ -247,12 +273,15 @@
  "caat-pension-plan": {
   "arg": "caatpension/wd10/Careers",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "cadillac-fairview": {
   "arg": "recruiting.ultipro.ca/cad5000cfcl/89aff150-d66c-444e-b2df-be190dad9e87",
   "first_ok": "2026-11-09",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "campus-living-centres": {
   "arg": "https://campuslivingcentres.com/careers/",
@@ -262,17 +291,21 @@
  "can-art-aluminum-extrusion": {
   "arg": "canartaluminumextrusion",
   "first_ok": "2026-11-08",
-  "kind": "jazzhr"
+  "kind": "jazzhr",
+  "last_ok": "2026-12-20"
  },
  "canaccord-genuity": {
   "arg": "cgf/wd10/CG",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "canada-council-for-the-arts": {
   "arg": "https://careers.canadacouncil.ca/vacancies.html",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "canada-goose": {
   "arg": "canadagoose/wd3/CanadaGooseCareers",
@@ -282,27 +315,32 @@
  "canada-infrastructure-bank": {
   "arg": "canadainfrastructurebank",
   "first_ok": "2026-11-10",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "canada-life": {
   "arg": "https://jobs.canadalife.com",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "canada-post": {
   "arg": "https://jobs.canadapost.ca",
   "first_ok": "2026-11-10",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "canada-revenue-agency": {
   "arg": "https://www.canada.ca/en/revenue-agency/corporate/careers-cra.html",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "canadian-heritage": {
   "arg": "https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/students-graduates/careers-heritage-graduates.html",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "canadian-museum-of-history": {
   "arg": "https://historymuseum.ca/about/jobs-redirect",
@@ -317,12 +355,14 @@
  "canadian-music-centre": {
   "arg": "https://cmccanada.org/employment-opportunities/",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "canadian-opera-company": {
   "arg": "coc",
   "first_ok": "2026-11-08",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "canadian-stage": {
   "arg": "https://www.canadianstage.com/about/jobs",
@@ -332,17 +372,20 @@
  "canadian-tire": {
   "arg": "canadiantirecorporation/wd3/Enterprise_External_Careers_Site",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "capco": {
   "arg": "capco",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "capital-one-canada": {
   "arg": "capitalone/wd12/Capital_One",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "capreit": {
   "arg": null,
@@ -354,10 +397,16 @@
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
+ "cdic": {
+  "arg": "https://www.cdic.ca/about/careers/career-opportunities/",
+  "first_ok": "2026-12-20",
+  "kind": "page"
+ },
  "celestica": {
   "arg": "https://careers.celestica.com",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "cgi": {
   "arg": "https://www.cgi.com/en/careers",
@@ -367,7 +416,8 @@
  "chamber-music-society-of-mississauga": {
   "arg": "https://workinculture.ca/jobs-and-more/the-chamber-music-society-of-mississauga-inc-independent-contractor-marketing-audience-development-coordinator/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "channel:jobbank": {
   "arg": "jobbank",
@@ -382,7 +432,8 @@
  "charles-river-associates-toronto": {
   "arg": "charlesriverassociates",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "choice-properties-reit": {
   "arg": "myview/wd3/Choice_Properties_REIT",
@@ -397,7 +448,8 @@
  "cibc": {
   "arg": "cibc/wd3/search;cibc/wd3/campus",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "cibc-mellon": {
   "arg": "https://www.cibcmellon.com/en/careers-home.jsp",
@@ -407,7 +459,8 @@
  "ciena": {
   "arg": "ciena/wd5/Careers",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "cineplex": {
   "arg": "cineplex/wd3/Cineplex",
@@ -417,57 +470,73 @@
  "ciro": {
   "arg": "recruiting.ultipro.ca/INV5000IIRO/794be965-00dd-4119-bd51-c4257eccf3b2",
   "first_ok": "2026-11-10",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "cisco-canada": {
   "arg": "https://careers.cisco.com/global/en",
   "first_ok": "2026-11-08",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "citi-canada": {
   "arg": "citi/wd5/2",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "city-of-mississauga": {
   "arg": "https://jobs.mississauga.ca",
   "first_ok": "2026-11-10",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "city-of-ottawa": {
   "arg": "https://jobs-emplois.ottawa.ca",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "city-of-toronto": {
   "arg": "https://jobs.toronto.ca/jobsatcity",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "clearpoint-health-network": {
   "arg": "recruiting.ultipro.ca/CLE5000CHNI/01bd4578-9226-4f46-8b4a-15b53fd3c28c",
   "first_ok": "2026-11-09",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "cmhc": {
   "arg": "https://careers.cmhc-schl.gc.ca",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
+ },
+ "cmic": {
+  "arg": "cmic",
+  "first_ok": "2026-12-20",
+  "kind": "workable"
  },
  "cn-rail": {
   "arg": "https://careers.cn.ca",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "cohere": {
   "arg": "cohere",
   "first_ok": "2026-11-08",
-  "kind": "ashby"
+  "kind": "ashby",
+  "last_ok": "2026-12-20"
  },
  "colgate-palmolive-canada": {
   "arg": "https://jobs.colgate.com",
   "first_ok": "2026-11-10",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "colliers": {
   "arg": "colliers/wd3/Colliers-External-Career-Site",
@@ -482,12 +551,14 @@
  "conference-board-of-canada": {
   "arg": "signal49",
   "first_ok": "2026-11-08",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "convoy-finance": {
   "arg": "convoy-finance",
   "first_ok": "2026-11-22",
-  "kind": "workable"
+  "kind": "workable",
+  "last_ok": "2026-12-20"
  },
  "costco-canada": {
   "arg": "https://www.costco.com/jobs.html",
@@ -502,7 +573,8 @@
  "council-of-ontario-universities": {
   "arg": "https://cou.ca/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "cowley-abbott": {
   "arg": "https://www.cowleyabbott.ca",
@@ -517,12 +589,15 @@
  "cpp-investments": {
   "arg": "cppib/wd10/cppinvestments",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "crowe-soberman": {
   "arg": "crowesoberman",
   "first_ok": "2026-11-10",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "crows-theatre": {
   "arg": "https://www.crowstheatre.com/about/careers",
@@ -532,12 +607,14 @@
  "cushman-wakefield-canada": {
   "arg": "cw/wd1/External",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "d2l": {
   "arg": "d2l",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "dance-umbrella-of-ontario": {
   "arg": "https://danceumbrella.net/job-board",
@@ -547,32 +624,39 @@
  "dawson-partners": {
   "arg": "dawsonpartners",
   "first_ok": "2026-11-10",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "dayforce": {
   "arg": "https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "definity-financial": {
   "arg": "https://careers.definityfinancial.com/",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "deloitte-canada": {
   "arg": "https://careers.deloitte.ca",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "desjardins": {
   "arg": "desjardins/wd10/Desjardins",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "dexterra": {
   "arg": "Dexterra",
   "first_ok": "2026-11-10",
-  "kind": "smartrecruiters"
+  "kind": "smartrecruiters",
+  "last_ok": "2026-12-20"
  },
  "diageo-canada": {
   "arg": "diageo/wd3/Diageo_Careers",
@@ -582,22 +666,26 @@
  "diamond-schmitt": {
   "arg": "https://dsai.ca/careers/",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "dollarama": {
   "arg": "https://jobs.dollarama.com",
   "first_ok": "2026-11-09",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "dream-unlimited": {
   "arg": "recruiting.ultipro.ca/DRE5000DOMC/641409c4-22a9-4262-b1c5-14ed9a4d73fb",
   "first_ok": "2026-11-10",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "dying-with-dignity-canada": {
   "arg": "https://www.dyingwithdignity.ca/?p=3209",
   "first_ok": "2026-11-09",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "ellisdon": {
   "arg": "ellisdon/wd3/Ellis-Don",
@@ -607,7 +695,8 @@
  "emco-corporation": {
   "arg": "EMCOCorporation",
   "first_ok": "2026-11-10",
-  "kind": "smartrecruiters"
+  "kind": "smartrecruiters",
+  "last_ok": "2026-12-20"
  },
  "enbridge": {
   "arg": "enbridge/wd3/enbridge_careers;enbridge/wd3/cdn-cgi;enbridge/wd3/115039ae-1763-4809-aee4-4788626c3420",
@@ -622,12 +711,14 @@
  "eq-bank": {
   "arg": "eqbank",
   "first_ok": "2026-11-08",
-  "kind": "lever"
+  "kind": "lever",
+  "last_ok": "2026-12-20"
  },
  "equifax-canada": {
   "arg": "https://careers.equifax.com/en/",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "erco-worldwide": {
   "arg": "https://www.ercoworldwide.com/careers/",
@@ -647,7 +738,8 @@
  "est-e-lauder-canada": {
   "arg": "https://elchxmprod.jobs.hr.cloud.sap",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "export-development-canada": {
   "arg": "edc",
@@ -657,12 +749,14 @@
  "ey-canada": {
   "arg": "https://eyglobal.yello.co/job_boards/c1riT--B2O-KySgYWsZO1Q",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "faire": {
   "arg": "faire",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "fairfax-financial": {
   "arg": "https://www.fairfax.ca/employment/",
@@ -682,22 +776,38 @@
  "fidelity-investments-canada": {
   "arg": "fil/wd3/fidelitycanada",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
+ },
+ "financial-consumer-agency-of-canada": {
+  "arg": "https://www.canada.ca/en/financial-consumer-agency/corporate/job-opportunities.html",
+  "first_ok": "2026-12-20",
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "financial-modeling-prep": {
   "arg": "emgi.fa.ca3.oraclecloud.com/CX_1001",
   "first_ok": "2026-11-08",
-  "kind": "oracle"
+  "kind": "oracle",
+  "last_ok": "2026-12-20"
  },
  "findev-canada": {
-  "arg": "https://jobs.workable.com/view/0879fa9e-008d-4cea-9e1e-710a2023350c",
+  "arg": "findevcanada",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "workable",
+  "last_ok": "2026-12-20"
+ },
+ "fintrac": {
+  "arg": "https://fintrac-canafe.canada.ca/emplo/opp-eng",
+  "first_ok": "2026-12-20",
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "first-capital-reit": {
   "arg": "https://fcr.ca/careers/",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "first-national-financial": {
   "arg": "https://www.firstnational.ca/about/careers",
@@ -707,7 +817,8 @@
  "ford-motor-company-of-canada": {
   "arg": "efds.fa.em5.oraclecloud.com/CX_1",
   "first_ok": "2026-11-10",
-  "kind": "oracle"
+  "kind": "oracle",
+  "last_ok": "2026-12-20"
  },
  "foresters-financial": {
   "arg": "foresters/wd3/ForestersFinancialCareers",
@@ -717,12 +828,14 @@
  "forward": {
   "arg": "https://forward.com/about-us/employment/",
   "first_ok": "2026-11-29",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "fram-slokker": {
   "arg": "framslokker",
   "first_ok": "2026-12-20",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "fsra": {
   "arg": "fsra/wd3/FSRA_Careers",
@@ -732,7 +845,8 @@
  "fti-consulting-canada": {
   "arg": "fticonsulting/wd108/FTIConsultingCareers",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "fundata-canada": {
   "arg": "vincentinc",
@@ -747,12 +861,14 @@
  "general-mills-canada": {
   "arg": "genmills/wd1/GMI_External_Careers",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "general-motors-canada": {
   "arg": "https://search-careers.gm.com/en/locations/canada/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "genumark": {
   "arg": "https://www.genumark.com/careers/",
@@ -767,7 +883,8 @@
  "gfl-environmental": {
   "arg": "https://careers.gflenv.com/jobs",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "giant-tiger": {
   "arg": "gianttiger/wd3/gianttiger",
@@ -777,7 +894,8 @@
  "glenn-gould-foundation": {
   "arg": "https://workinculture.ca/jobs-and-more/the-glenn-gould-foundation-part-time-assistant-arts-administrator/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "google-canada": {
   "arg": "https://www.google.com/about/careers/applications/jobs/results/?location=Toronto&target_level=EARLY",
@@ -787,12 +905,14 @@
  "gore-mutual": {
   "arg": "goremutualinsurance",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "government-of-canada-rpl-fswep-gc-jobs": {
   "arg": "https://www.dfo-mpo.gc.ca/career-carriere/policy-leaders-politiques/index-eng.html",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "grafton-apparel": {
   "arg": "https://www.tiptop.ca/pages/careers",
@@ -807,12 +927,14 @@
  "greater-toronto-airports-authority": {
   "arg": "recruiting.ultipro.ca/GRE5001GRAT/f3ff6021-0c43-4d9f-a20d-4f8139a89507",
   "first_ok": "2026-11-10",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "greenhouse-juice": {
   "arg": "greenhousejuice",
   "first_ok": "2026-11-10",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "greenwin": {
   "arg": "https://www.greenwin.ca/about/careers",
@@ -837,12 +959,14 @@
  "harbourfront-centre": {
   "arg": "https://harbourfrontcentre.com/careers/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "harry-rosen": {
   "arg": "harry/wd10/HRI",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "haus-of-dada": {
   "arg": "https://workinculture.ca/jobs-and-more/haus-of-dada-part-time-studio-assistant-project-coordinator/",
@@ -862,7 +986,8 @@
  "home-depot-canada": {
   "arg": "homedepot/wd5/CareerDepotCanada",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "honda-canada": {
   "arg": "https://www.honda.ca/en/careers",
@@ -877,12 +1002,15 @@
  "hoopp": {
   "arg": "hoopp/wd10/HOOPPStudent;hoopp/wd10/HOOPP",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "humanbranding": {
   "arg": "https://humanbranding.com/careers",
   "first_ok": "2026-11-29",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "humberview-group": {
   "arg": "https://www.humberviewgroup.com/en/careers",
@@ -892,7 +1020,8 @@
  "hydro-one": {
   "arg": "https://jobs.hydroone.com",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "hydro-ottawa": {
   "arg": "hydroottawa/wd3/hydro_ottawa_careersite",
@@ -907,22 +1036,26 @@
  "ibm-canada": {
   "arg": "https://careers.ibm.com",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "ieso": {
   "arg": "https://careers.ieso.ca",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "igm-financial-mackenzie-investments": {
   "arg": "https://www.mackenzieinvestments.com/en/careers",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "ikea-canada": {
   "arg": "https://jobs.ikea.com",
   "first_ok": "2026-11-09",
-  "kind": "radancy"
+  "kind": "radancy",
+  "last_ok": "2026-12-20"
  },
  "imco": {
   "arg": "imcoinvest/wd3/IMCO",
@@ -932,12 +1065,14 @@
  "indigo": {
   "arg": "IndigoBooksMusic",
   "first_ok": "2026-11-08",
-  "kind": "smartrecruiters"
+  "kind": "smartrecruiters",
+  "last_ok": "2026-12-20"
  },
  "info-tech-research-group": {
   "arg": "recruiting.ultipro.ca/INF5000IFTC/2526a5be-e33e-4de9-90ae-3b23d42b9441",
   "first_ok": "2026-11-08",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "infrastructure-ontario": {
   "arg": "https://www.infrastructureontario.ca/en/careers-at-io/",
@@ -952,12 +1087,14 @@
  "instacart-canada": {
   "arg": "instacart",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "intact-financial": {
   "arg": "intactfc/wd3/intactfc",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "interac": {
   "arg": "interac/wd3/Interac;interac/wd3/cdn-cgi;interac/wd3/6b0ae3c3-fc26-4555-9f7a-e1c3c09622c2",
@@ -967,12 +1104,14 @@
  "intuit-canada": {
   "arg": "https://jobs.intuit.com",
   "first_ok": "2026-11-08",
-  "kind": "radancy"
+  "kind": "radancy",
+  "last_ok": "2026-12-20"
  },
  "inuit-art-foundation": {
   "arg": "https://www.inuitartfoundation.org/work-with-us",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "invest-ontario": {
   "arg": "https://www.investontario.ca/careers",
@@ -987,7 +1126,8 @@
  "jll-canada": {
   "arg": "jll/wd1/jllcareers",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "johnvince-foods": {
   "arg": "https://johnvince.com/work-at-johnvince/",
@@ -995,14 +1135,17 @@
   "kind": "page"
  },
  "kearney": {
-  "arg": "kearney/wd504/External;kearney/wd504/cdn-cgi",
+  "arg": "kearney/wd504/External",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "kenvue-canada": {
   "arg": "kenvue/wd5/kenvue",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "kimberly-clark-canada": {
   "arg": "https://www.kimberly-clark.com/en-us/careers",
@@ -1017,12 +1160,14 @@
  "koffler-arts": {
   "arg": "jstreet",
   "first_ok": "2026-11-08",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "koho": {
   "arg": "koho",
   "first_ok": "2026-11-08",
-  "kind": "ashby"
+  "kind": "ashby",
+  "last_ok": "2026-12-20"
  },
  "kpmg-canada": {
   "arg": "https://careers.kpmg.ca/sitemap.xml",
@@ -1032,7 +1177,8 @@
  "kraft-heinz-canada": {
   "arg": "https://jobs.kraftheinz.com/careers",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "kroll-canada": {
   "arg": "https://careers.kroll.com/en",
@@ -1042,7 +1188,9 @@
  "kruger-products": {
   "arg": "kruger/wd10/Kruger_Products",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "l-e-k-consulting": {
   "arg": "https://www.lek.com/careers",
@@ -1052,12 +1200,14 @@
  "l-or-al-canada": {
   "arg": "https://careers.loreal.com",
   "first_ok": "2026-11-08",
-  "kind": "radancy"
+  "kind": "radancy",
+  "last_ok": "2026-12-20"
  },
  "landinc": {
   "arg": "landinc",
   "first_ok": "2026-11-29",
-  "kind": "jazzhr"
+  "kind": "jazzhr",
+  "last_ok": "2026-12-20"
  },
  "laurentian-bank": {
   "arg": "https://www.laurentianbank.ca/en/about-us/careers",
@@ -1077,7 +1227,8 @@
  "library-and-archives-canada": {
   "arg": "https://www.canada.ca/en/library-archives/corporate/join-team/career.html",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "lightspeed-commerce": {
   "arg": "https://www.lightspeedhq.com/careers/",
@@ -1087,7 +1238,8 @@
  "linamar": {
   "arg": "fa-epmd-saasfaprod1.fa.ocs.oraclecloud.com/CX_3001",
   "first_ok": "2026-11-10",
-  "kind": "oracle"
+  "kind": "oracle",
+  "last_ok": "2026-12-20"
  },
  "linezero": {
   "arg": "https://www.linezero.com/careers",
@@ -1097,7 +1249,8 @@
  "lmc-diabetes-endocrinology": {
   "arg": "lmcdiabetesendocrinology",
   "first_ok": "2026-11-08",
-  "kind": "jazzhr"
+  "kind": "jazzhr",
+  "last_ok": "2026-12-20"
  },
  "loblaw-companies": {
   "arg": "https://careers.loblaw.ca/corporate/emerging-talent",
@@ -1107,12 +1260,14 @@
  "lord-cultural-resources": {
   "arg": "https://www.lord.ca/who-we-are/careers",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "lululemon": {
   "arg": "https://careers.lululemon.com/en_US/careers",
   "first_ok": "2026-11-08",
-  "kind": "avature"
+  "kind": "avature",
+  "last_ok": "2026-12-20"
  },
  "luminato": {
   "arg": "https://www.luminatofestival.com/careers",
@@ -1122,7 +1277,8 @@
  "lush-handmade-cosmetics": {
   "arg": "lush",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "mad-elevator": {
   "arg": "https://madelevator.com/company/careers",
@@ -1132,12 +1288,14 @@
  "magna-international": {
   "arg": "https://www.magna.com/careers/students",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "manulife": {
   "arg": "manulife/wd3/MFCJH_Jobs",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "maple-drywall": {
   "arg": "https://mapledrywall.com/careers/",
@@ -1152,17 +1310,20 @@
  "marsh-canada": {
   "arg": "https://careers.marsh.com/global/en",
   "first_ok": "2026-11-09",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "mastercard-canada": {
   "arg": "mastercard/wd1/CorporateCareers",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "mattamy-homes": {
   "arg": "https://jobs.jobvite.com/mattamyhomes",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "mcmichael-canadian-art-collection": {
   "arg": "https://mcmichael.com/jobs/",
@@ -1182,27 +1343,32 @@
  "mejuri": {
   "arg": "mejuri",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "menkes-developments": {
   "arg": "https://menkes.com/careers",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "mercer-canada": {
   "arg": "mmc/wd1/MMC",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "mercor": {
   "arg": "mercor",
   "first_ok": "2026-11-14",
-  "kind": "ashby"
+  "kind": "ashby",
+  "last_ok": "2026-12-20"
  },
  "metalogics": {
   "arg": "https://metalogics.ca/employment/",
   "first_ok": "2026-11-14",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "metro-inc": {
   "arg": "https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=E1EA9276FE3A682DD15CD3D2402B9E5E",
@@ -1212,12 +1378,14 @@
  "metrolinx": {
   "arg": "ehtc.fa.ca2.oraclecloud.com/CX_1",
   "first_ok": "2026-11-08",
-  "kind": "oracle"
+  "kind": "oracle",
+  "last_ok": "2026-12-20"
  },
  "mevotech": {
   "arg": "mevotech",
   "first_ok": "2026-11-08",
-  "kind": "jazzhr"
+  "kind": "jazzhr",
+  "last_ok": "2026-12-20"
  },
  "microsoft-canada": {
   "arg": "https://careers.microsoft.com/v2/global/en/recentgraduate",
@@ -1232,7 +1400,8 @@
  "mnp": {
   "arg": "recruiting.ultipro.ca/MNP5000MNPL/d1e870eb-9c8c-4ce5-88ee-9f042cf2a12f",
   "first_ok": "2026-11-08",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "mnr-capital-group": {
   "arg": null,
@@ -1247,7 +1416,8 @@
  "mondelez-canada": {
   "arg": "https://www.mondelezinternational.com/careers/jobs/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "moneris": {
   "arg": "moneris/wd3/Moneris",
@@ -1262,12 +1432,14 @@
  "morningstar-dbrs": {
   "arg": "morningstar/wd5/morningstar",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "munich-re-canada": {
   "arg": "https://careers.munichre.com",
   "first_ok": "2026-11-09",
-  "kind": "radancy"
+  "kind": "radancy",
+  "last_ok": "2026-12-20"
  },
  "murchinson": {
   "arg": null,
@@ -1292,7 +1464,8 @@
  "national-arts-centre": {
   "arg": "https://nac-cna.ca/en/careers",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "national-ballet-of-canada": {
   "arg": "https://national.ballet.ca/about-us/join-our-team/",
@@ -1302,7 +1475,8 @@
  "national-bank-of-canada": {
   "arg": "https://emplois.bnc.ca/en_CA/careers",
   "first_ok": "2026-11-08",
-  "kind": "avature"
+  "kind": "avature",
+  "last_ok": "2026-12-20"
  },
  "national-gallery-of-canada": {
   "arg": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ac9cb340-83f7-41e5-a99c-269ca5134608&ccId=19000101_000001&lang=en_CA&selectedMenuKey=CareerCenter",
@@ -1322,7 +1496,8 @@
  "nokia-canada": {
   "arg": "https://www.nokia.com/careers/",
   "first_ok": "2026-11-09",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "north-york-harvest-food-bank": {
   "arg": "https://northyorkharvest.com/careers/",
@@ -1332,22 +1507,26 @@
  "northbridge-financial": {
   "arg": "https://careers.nbfc.com/ca/en",
   "first_ok": "2026-11-10",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "northern-trust-canada": {
   "arg": "ntrs/wd1/northerntrust",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "northleaf-capital-partners": {
   "arg": "northleafcapitalpartners",
   "first_ok": "2026-11-08",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "nvidia": {
   "arg": "nvidia/wd5/NVIDIAExternalCareerSite",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "oakville-galleries": {
   "arg": "https://oakvillegalleries.com/jobs",
@@ -1357,7 +1536,8 @@
  "odell-hvac-group": {
   "arg": "odellhvac",
   "first_ok": "2026-11-09",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "office-of-the-auditor-general-of-canada": {
   "arg": "https://www.oag-bvg.gc.ca/internet/English/admin_e_41.html",
@@ -1382,27 +1562,37 @@
  "omers": {
   "arg": "https://careers.omers.com/ca/en",
   "first_ok": "2026-11-08",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "onex": {
   "arg": "onexgeneral",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "ontario-arts-council": {
   "arg": "https://www.arts.on.ca/about-us/careers-at-oac",
   "first_ok": "2026-11-08",
   "kind": "page"
  },
+ "ontario-energy-board": {
+  "arg": "https://careers.oeb.ca",
+  "first_ok": "2026-12-20",
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
+ },
  "ontario-pension-board": {
   "arg": "https://www.opb.ca/about-opb/careers",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "ontario-power-generation": {
   "arg": "https://jobs.opg.com",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "ontario-public-service": {
   "arg": "https://www.gojobs.gov.on.ca",
@@ -1412,7 +1602,8 @@
  "ontario-securities-commission": {
   "arg": "https://www.osc.ca/en/about-us/careers-osc",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "ontario-teachers-pension-plan": {
   "arg": "otppb/wd3/OntarioTeachers_Careers",
@@ -1422,12 +1613,14 @@
  "open-farm": {
   "arg": "openfarminc",
   "first_ok": "2026-12-20",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "opentext": {
   "arg": "https://careers.opentext.com/us/en",
   "first_ok": "2026-11-08",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "opera-atelier": {
   "arg": "https://www.operaatelier.com/work-with-us/",
@@ -1445,9 +1638,11 @@
   "kind": "page"
  },
  "osfi": {
-  "arg": "https://www.osfi-bsif.gc.ca/en/careers/job-opportunities-osfi",
+  "arg": "osfibsif/wd10/OSFI",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "ottawa-art-gallery": {
   "arg": "https://oaggao.ca/about-us/careers-and-opportunities/",
@@ -1482,7 +1677,8 @@
  "park-lawn-corporation": {
   "arg": "recruiting.ultipro.com/SIG1005SIGM/25f0a774-289e-4deb-a0c0-2982887ab0ba",
   "first_ok": "2026-11-08",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "parkdale-community-food-bank": {
   "arg": "https://www.pcfb.ca/careers",
@@ -1502,7 +1698,8 @@
  "peoples-group": {
   "arg": "recruiting.ultipro.ca/PEO5000PTC/6694b516-8e57-41f9-b4c2-78527f59c1f4",
   "first_ok": "2026-11-08",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "pepsico-canada": {
   "arg": "https://www.pepsicojobs.com/main/our-locations/northamerica/canada",
@@ -1512,17 +1709,20 @@
  "picton-investments": {
   "arg": "pictonmahoney",
   "first_ok": "2026-11-10",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "piper-arms": {
   "arg": "https://piperarms.com/job-openings/",
   "first_ok": "2026-11-14",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "pointclickcare": {
   "arg": "pointclickcare",
   "first_ok": "2026-11-08",
-  "kind": "lever"
+  "kind": "lever",
+  "last_ok": "2026-12-20"
  },
  "porter-airlines": {
   "arg": "https://careers.flyporter.com/",
@@ -1537,7 +1737,8 @@
  "prep-doctors": {
   "arg": "https://ca.prepdoctors.com/careers",
   "first_ok": "2026-11-14",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "procter-gamble-canada": {
   "arg": "pg/wd5/1000",
@@ -1547,7 +1748,8 @@
  "protiviti-canada": {
   "arg": "roberthalf/wd1/ProtivitiNA",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "psp-investments": {
   "arg": "investpsp/wd3/psp_careers",
@@ -1562,17 +1764,20 @@
  "purolator": {
   "arg": "https://careers.purolator.com",
   "first_ok": "2026-11-09",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "pwc-canada": {
   "arg": "https://jobs-ca.pwc.com/ca/en",
   "first_ok": "2026-11-08",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "q4-inc": {
   "arg": "https://careers.q4inc.com/overview/default.aspx",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "questrade": {
   "arg": "https://jobs.dayforcehcm.com/qfg/CANDIDATEPORTAL",
@@ -1587,17 +1792,20 @@
  "ratehub": {
   "arg": "ratehubinc",
   "first_ok": "2026-11-08",
-  "kind": "jazzhr"
+  "kind": "jazzhr",
+  "last_ok": "2026-12-20"
  },
  "rbc": {
   "arg": "https://jobs.rbc.com/ca/en",
   "first_ok": "2026-11-08",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "red-head-gallery": {
   "arg": "https://www.redheadgallery.org",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "region-of-peel": {
   "arg": "https://peelregion.ca/careers",
@@ -1612,7 +1820,8 @@
  "restaurant-brands-international": {
   "arg": "https://careers.rbi.com/global/en",
   "first_ok": "2026-11-10",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "rexall-pharmacy-group": {
   "arg": "https://careers.rexall.ca/",
@@ -1622,12 +1831,14 @@
  "rga-canada": {
   "arg": "https://www.rgarecareers.com/us/en",
   "first_ok": "2026-11-10",
-  "kind": "phenom"
+  "kind": "phenom",
+  "last_ok": "2026-12-20"
  },
  "richter": {
   "arg": "recruiting.ultipro.ca/RSM5000RSMR/fb29febb-ec04-413d-9596-1496a4ffe2ad",
   "first_ok": "2026-11-08",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "rideau-hall-foundation": {
   "arg": "rhffrh",
@@ -1637,17 +1848,20 @@
  "ringcentral": {
   "arg": "ringcentral/wd1/RingCentral_Careers",
   "first_ok": "2026-12-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "riocan-reit": {
   "arg": "riocan",
   "first_ok": "2026-11-08",
-  "kind": "lever"
+  "kind": "lever",
+  "last_ok": "2026-12-20"
  },
  "robert-half-canada": {
   "arg": "https://www.roberthalf.com/ca/en/jobs",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "robert-mclaughlin-gallery": {
   "arg": "https://rmg.on.ca/about/opportunities/",
@@ -1657,7 +1871,8 @@
  "rogers": {
   "arg": "https://jobs.rogers.com",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "roots": {
   "arg": "https://www.roots.com/us/en/careers-page.html",
@@ -1672,37 +1887,45 @@
  "royal-conservatory-of-music": {
   "arg": "https://www.rcmusic.com/about-us/careers-at-the-royal-conservatory",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "royal-ontario-museum": {
   "arg": "royalontariomuseum",
   "first_ok": "2026-11-10",
-  "kind": "jazzhr"
+  "kind": "jazzhr",
+  "last_ok": "2026-12-20"
  },
  "rsm-canada": {
   "arg": "rsm/wd1/RSMCareers",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "russel-metals": {
   "arg": "recruiting.ultipro.ca/RUS5000RUME/2c9eb4de-0808-4f40-b4f2-98e190b8f525",
   "first_ok": "2026-11-08",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "rxfood": {
   "arg": "https://rxfood.com/careers",
   "first_ok": "2026-11-29",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "s-p-global": {
   "arg": "spgi/wd5/SPGI_Careers",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "sagard": {
   "arg": "sagardholdings/wd10/sagardcareers",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "salesforce-canada": {
   "arg": "https://www.salesforce.com/company/careers/",
@@ -1717,12 +1940,14 @@
  "sap-canada": {
   "arg": "dremio",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "scotiabank": {
   "arg": "https://jobs.scotiabank.com",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "scott-mission": {
   "arg": "https://scottmission.com/employment-opportunities/",
@@ -1737,12 +1962,14 @@
  "sephora-canada": {
   "arg": "https://jobs.sephora.com",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "shaw-festival": {
   "arg": "https://www.shawfest.com/about/careers/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "shift-technologies": {
   "arg": "https://shift-technologies.com/careers/",
@@ -1752,7 +1979,8 @@
  "shopify": {
   "arg": "https://www.shopify.com/careers",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "sia-partners": {
   "arg": "https://www.sia-partners.com/en/opportunities",
@@ -1767,7 +1995,8 @@
  "sidefx": {
   "arg": "sidefx",
   "first_ok": "2026-11-10",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "siemens-canada": {
   "arg": "https://www.siemens.com/en-gb/company/jobs/",
@@ -1792,7 +2021,8 @@
  "sleep-country-canada": {
   "arg": "eklv.fa.ca3.oraclecloud.com/CX_1001",
   "first_ok": "2026-11-09",
-  "kind": "oracle"
+  "kind": "oracle",
+  "last_ok": "2026-12-20"
  },
  "small-world-music": {
   "arg": "https://smallworldmusic.com/get-involved",
@@ -1802,7 +2032,8 @@
  "smartcentres": {
   "arg": "https://smartcentres.com/careers",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "snappay": {
   "arg": "https://www.snappay.ca/about/careers/",
@@ -1817,7 +2048,8 @@
  "sotheby-s-canada": {
   "arg": "sothebys",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "soulpepper-theatre": {
   "arg": "https://soulpepper.ca/work-with-us/",
@@ -1827,17 +2059,20 @@
  "soundstreams-canada": {
   "arg": "https://soundstreams.ca/about-us/employment-opportunities/",
   "first_ok": "2026-11-09",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "south-riverdale-community-health-centre": {
   "arg": "srchc",
   "first_ok": "2026-11-10",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "sprott": {
   "arg": "sprott",
   "first_ok": "2026-11-08",
-  "kind": "bamboohr"
+  "kind": "bamboohr",
+  "last_ok": "2026-12-20"
  },
  "staples-canada": {
   "arg": "https://careers.staples.ca/hcmUI/CandidateExperience/en/sites/StaplesCanada",
@@ -1847,12 +2082,14 @@
  "starlight-investments": {
   "arg": "https://www.starlightinvest.com/our-company/careers",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "state-street-canada": {
   "arg": "statestreet/wd1/Global",
   "first_ok": "2026-11-10",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "stellantis-canada": {
   "arg": "https://www.stellantis.com/en/careers",
@@ -1867,7 +2104,8 @@
  "stripe-canada": {
   "arg": "stripe",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "substrakt": {
   "arg": "substrakt",
@@ -1882,7 +2120,8 @@
  "swiss-re-canada": {
   "arg": "https://www.swissre.com/careers.html",
   "first_ok": "2026-11-09",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "tapa": {
   "arg": "https://tapa.ca/jobs/",
@@ -1892,7 +2131,8 @@
  "tapestry-opera": {
   "arg": "https://tapestryopera.com/contact/careers/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "tarragon-theatre": {
   "arg": "https://tarragontheatre.com/plays/news/job-opportunities-at-tarragon-theatre",
@@ -1902,7 +2142,9 @@
  "tc-energy": {
   "arg": "tcenergy/wd3/CAREER_SITE_TC",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_full": "2026-12-20",
+  "last_ok": "2026-12-20"
  },
  "td-bank": {
   "arg": "td/wd3/TD_Bank_Careers",
@@ -1912,12 +2154,14 @@
  "telesat": {
   "arg": "telesat",
   "first_ok": "2026-11-08",
-  "kind": "lever"
+  "kind": "lever",
+  "last_ok": "2026-12-20"
  },
  "telus": {
   "arg": "https://careers.telus.com",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "terrapure": {
   "arg": "https://terrapureenv.com/careers/",
@@ -1937,17 +2181,20 @@
  "the-bentway": {
   "arg": "https://thebentway.ca/category/job-opportunities",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "the-brattle-group-toronto": {
   "arg": "thebrattlegroup",
   "first_ok": "2026-11-08",
-  "kind": "greenhouse"
+  "kind": "greenhouse",
+  "last_ok": "2026-12-20"
  },
  "the-co-operators": {
   "arg": "recruiting.ultipro.com/COO5000COOP/163383cc-cbae-4201-956e-c5e437bbfeb3",
   "first_ok": "2026-11-09",
-  "kind": "ultipro"
+  "kind": "ultipro",
+  "last_ok": "2026-12-20"
  },
  "the-power-plant-contemporary-art-gallery": {
   "arg": "https://www.thepowerplant.org/about/opportunities",
@@ -1967,17 +2214,20 @@
  "thomson-reuters": {
   "arg": "thomsonreuters/wd5/External_Career_Site",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "tiff": {
   "arg": "https://tiff.net/careers",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "tmx-group": {
-  "arg": "tmx/wd3/TMX_Careers;tmx/wd3/cdn-cgi;tmx/wd3/c41cebcc-f7a0-4878-b583-d24d26985179",
+  "arg": "tmx/wd3/TMX_Careers",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "toronto-arts-council": {
   "arg": "https://torontoartsfoundation.org/opportunities/",
@@ -2002,22 +2252,26 @@
  "toronto-foundation": {
   "arg": "https://torontofoundation.ca/careers",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "toronto-hydro": {
   "arg": "https://jobs.torontohydro.com",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "toronto-mendelssohn-choir": {
   "arg": "https://tmchoir.org/job-postings/",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "toronto-metropolitan-university": {
   "arg": "https://www.torontomu.ca/careers/",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "toronto-public-library": {
   "arg": "https://tpl.ca/about-the-library/jobs/",
@@ -2032,22 +2286,26 @@
  "toronto-summer-music": {
   "arg": "https://torontosummermusic.com/job-opportunities/",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "toronto-symphony-orchestra": {
   "arg": "https://www.tso.ca/footer-links/employment",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "toyota-canada": {
   "arg": "toyota/wd503/TMNA",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "tp-link": {
   "arg": "tplink/wd503/External",
   "first_ok": "2026-12-20",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "trailcon-leasing": {
   "arg": "https://trailcon.com/about/careers/",
@@ -2082,7 +2340,8 @@
  "united-way-greater-toronto": {
   "arg": "https://unitedwaygt.org/career-opportunities",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "university-health-network": {
   "arg": "https://www.uhn.ca/corporate/Careers/pages/default.aspx",
@@ -2092,77 +2351,92 @@
  "university-of-toronto": {
   "arg": "https://jobs.utoronto.ca",
   "first_ok": "2026-11-08",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "util-assist": {
   "arg": "util-assist",
   "first_ok": "2026-11-08",
-  "kind": "lever"
+  "kind": "lever",
+  "last_ok": "2026-12-20"
  },
  "vale-base-metals": {
   "arg": "https://valebasemetals.com/careers/",
   "first_ok": "2026-11-14",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "visa-canada": {
-  "arg": "visa/wd5/Visa_Early_Careers",
+  "arg": "visa/wd5/Visa",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "walmart-canada": {
   "arg": "walmart/wd504/WalmartExternal",
   "first_ok": "2026-11-08",
-  "kind": "workday"
+  "kind": "workday",
+  "last_ok": "2026-12-20"
  },
  "waterfront-toronto": {
   "arg": "https://waterfrontoronto.ca/opportunities/join-our-team",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "wave-financial": {
   "arg": "waveapps",
   "first_ok": "2026-11-10",
-  "kind": "lever"
+  "kind": "lever",
+  "last_ok": "2026-12-20"
  },
  "wawanesa-insurance": {
   "arg": "https://jobs.wawanesa.com",
   "first_ok": "2026-11-10",
-  "kind": "successfactors"
+  "kind": "successfactors",
+  "last_ok": "2026-12-20"
  },
  "wealthsimple": {
   "arg": "wealthsimple",
   "first_ok": "2026-11-08",
-  "kind": "ashby"
+  "kind": "ashby",
+  "last_ok": "2026-12-20"
  },
  "welch-llp": {
   "arg": "https://welchllp.com/careers/",
   "first_ok": "2026-11-08",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "wildbrain": {
   "arg": "wildbrain",
   "first_ok": "2026-11-10",
-  "kind": "smartrecruiters"
+  "kind": "smartrecruiters",
+  "last_ok": "2026-12-20"
  },
  "woodgreen-community-services": {
   "arg": "woodgreencommunityservices",
   "first_ok": "2026-11-08",
-  "kind": "jazzhr"
+  "kind": "jazzhr",
+  "last_ok": "2026-12-20"
  },
  "workman-arts": {
   "arg": "https://workmanarts.com/employment-opportunities/",
   "first_ok": "2026-11-09",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "york-region": {
   "arg": "https://www.york.ca/york-region/careers",
   "first_ok": "2026-11-10",
-  "kind": "page"
+  "kind": "page",
+  "last_ok": "2026-12-20"
  },
  "yorkville-university": {
   "arg": "yorkvilleuniversity",
   "first_ok": "2026-11-08",
-  "kind": "jazzhr"
+  "kind": "jazzhr",
+  "last_ok": "2026-12-20"
  },
  "zeifmans": {
   "arg": "https://www.zeifmans.ca/career/",
