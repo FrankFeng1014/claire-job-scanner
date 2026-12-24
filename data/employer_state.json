@@ -960,7 +960,7 @@
   "kind": "workday"
  },
  "interac": {
-  "arg": "interac/wd3/Interac;interac/wd3/cdn-cgi;interac/wd3/6b0ae3c3-fc26-4555-9f7a-e1c3c09622c2",
+  "arg": "interac/wd3/Interac",
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
@@ -2105,7 +2105,7 @@
   "kind": "page"
  },
  "visa-canada": {
-  "arg": "visa/wd5/Visa_Early_Careers",
+  "arg": "visa/wd5/Visa",
   "first_ok": "2026-11-08",
   "kind": "workday"
  },
