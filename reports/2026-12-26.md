@@ -1,17 +1,16 @@
 # 扫描简报 2026-12-26
 
-雇主共 673 家：读取成功 375，失败 61，无招聘页跳过 237。
+雇主共 673 家：读取成功 365，失败 71，无招聘页跳过 237。
 
-读取质量：完整成功 127，部分成功 28，返回零职位 152，需人工核验 68，数据异常 1。（只有“完整成功”的雇主才会判定职位下架）
+读取质量：完整成功 124，部分成功 20，返回零职位 149，需人工核验 72，数据异常 1。（只有“完整成功”的雇主才会判定职位下架）
 
-## ⏰ 7 天内截止（30）
+## ⏰ 7 天内截止（29）
 
 所有在招、可能相关的职位里，职位页写明的截止日期在 7 天内的（不只是本次新出现的）。
 
 | 截止 | 剩余 | 雇主 | 职位 | 地点 | 职位页信息 | 链接 |
 |---|---|---|---|---|---|---|
 | 2026-12-26 | 0 天 | Coal Mine Theatre | Development Officer (contract) | Toronto, ON | 截止 2026-12-26；$40,000 – $50,000 | [打开](https://workinculture.ca/jobs-and-more/coal-mine-theatre-contract-development-officer/) |
-| 2026-12-26 | 0 天 | Metrolinx | Financial Reporting Analyst | Canada | 截止 2026-12-26；要求 Power BI 等技术能力（简历里没有） | [打开](https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117069) |
 | 2026-12-26 | 0 天 | The Glenn Gould Foundation | Assistant Arts Administrator (part time) | Toronto, ON | 截止 2026-12-26；$23.00 per hour | [打开](https://workinculture.ca/jobs-and-more/the-glenn-gould-foundation-part-time-assistant-arts-administrator/) |
 | 2026-12-26 | 0 天 | The Glenn Gould Foundation | Assistant Arts Administrator | — | 截止 2026-12-26；$23.00 per hour | [打开](https://workinculture.ca/jobs-and-more/the-glenn-gould-foundation-part-time-assistant-arts-administrator/) |
 | 2026-12-27 | 1 天 | Home Depot Canada | Merchandising Associate Part Time - MISSISSAUGA S | MISSISSAUGA SOUTH STORE - 7112 | 截止 2026-12-27 | [打开](https://homedepot.wd5.myworkdayjobs.com/en-US/CareerDepotCanada/job/MISSISSAUGA-SOUTH-STORE---7112/Merchandising-Associate-Part-Time---MISSISSAUGA-S_Req200131-1) |
@@ -21,7 +20,7 @@
 | 2026-12-29 | 3 天 | BMO | Personal Banking Associate | Brampton, ON L6Z 1Y4, Canada | 经验≥1年；截止 2026-12-29；$35,500.00 - $65,000.00 | [打开](https://jobs.bmo.com/ca/en/job/R260033183/Personal-Banking-Associate) |
 | 2026-12-29 | 3 天 | BMO | Personal Banking Associate | Markham, ON L3R 9V8, Canada | 经验≥1年；截止 2026-12-29；$35,500.00 - $65,000.00 | [打开](https://jobs.bmo.com/ca/en/job/R260033371/Personal-Banking-Associate) |
 | 2026-12-30 | 4 天 | BMO | Specialist, AI Governance | Toronto, ON M8X 1C4, Canada | 截止 2026-12-30；$70,000.00 - $150,000.00 | [打开](https://jobs.bmo.com/ca/en/job/R260032516/Specialist-AI-Governance) |
-| 2026-12-30 | 4 天 | BMO | Investment Specialist - Mutual Funds | REMOTE/TELETRAVAIL, MB R3X 0X1, Canada | 经验≥2年；截止 2026-12-30；$40,500.00 - $80,000.00 | [打开](https://jobs.bmo.com/ca/en/job/R260032580/Investment-Specialist-Mutual-Funds) |
+| 2026-12-30 | 4 天 | BMO | Investment Specialist - Mutual Funds | REMOTE/TELETRAVAIL, NS X0X 0X0, Canada | 经验≥2年；截止 2026-12-30；$40,500.00 - $80,000.00 | [打开](https://jobs.bmo.com/ca/en/job/R260032580/Investment-Specialist-Mutual-Funds) |
 | 2026-12-30 | 4 天 | Metrolinx | Long Term Planning Officer (12-month contract) | Canada | 截止 2026-12-30 | [打开](https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/118005) |
 | 2026-12-31 | 5 天 | BMO | Financial Analyst, Contract Management (New or Recent Graduate) | Toronto, ON M8X 1C4, Canada | 截止 2026-12-31；$45,000.00 - $100,000.00 | [打开](https://jobs.bmo.com/ca/en/job/R260032418/Financial-Analyst-Contract-Management-New-or-Recent-Graduate) |
 | 2026-12-31 | 5 天 | Canadian Tire | Communications Data Analyst | Toronto, ON | 截止 2026-12-31；$50,000 and $60,000.00 | [打开](https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Toronto-ON/Communications-Data-Analyst_JR168989) |
@@ -41,25 +40,30 @@
 | 2027-01-01 | 6 天 | University of Toronto | Aquatic Programs Coordinator | Mississauga, ON, CA | 经验≥2年；截止 2027-01-01；$70,633 | [打开](https://jobs.utoronto.ca/job/Mississauga-Aquatic-Programs-Coordinator-ON/608924617/) |
 | 2027-01-02 | 7 天 | National Arts Centre | SPECIALIST, CORPORATE GIVING | Ottawa, ON | 截止 2027-01-02；$77,800 – $97,100 | [打开](https://workinculture.ca/jobs-and-more/national-arts-centre-full-time-specialist-corporate-giving/) |
 
-## ⚠️ 重点雇主突然读不到（3）
+## ⚠️ 重点雇主突然读不到（9）
 
 上次还能读取、这次读取失败的 P0/P1 雇主，可能是招聘网站改版或临时拦截，需要修复。这是数据读取问题，不代表没有职位；它们已有的职位不会被判为下架。
 
-- P1 American Express Canada：oracle: HTTPError: 503 Server Error: Service Unavailable for url: https://egug.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequi
-- P0 Brookfield：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfield/jobs
-- P1 TMX Group：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tmx.wd3.myworkdayjobs.com/wday/cxs/tmx/TMX_Careers/jobs
+- P0 Canadian Tire：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://canadiantirecorporation.wd3.myworkdayjobs.com/wday/cxs/canadiantirecorporatio
+- P1 Citi Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs
+- P1 Mastercard Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
+- P1 Mercer Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs
+- P1 NVIDIA：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+- P1 Procter & Gamble Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs
+- P1 S&P Global (Ratings)：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs
+- P0 Thomson Reuters：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_
+- P1 Walmart Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
 
-## 本次可申请的职位（3）
+## 本次可申请的职位（2）
 
-其中新发布 3 个，其余是 Claire 之前没见过的已有职位（新接入的雇主/渠道，或搜索规则扩大后新纳入）。全部一视同仁，**先按资格等级、再按与 Claire 的匹配度排序**。
+其中新发布 2 个，其余是 Claire 之前没见过的已有职位（新接入的雇主/渠道，或搜索规则扩大后新纳入）。全部一视同仁，**先按资格等级、再按与 Claire 的匹配度排序**。
 
 资格等级（扫描程序根据职位页自动初评，最终以打开职位页核对为准）：**A 已满足**＝职位页读到了，没发现她不满足的硬性要求；**B 部分满足**＝有 1 项需要确认或弥补（如要 2 年经验、要证书）；**C 待核查**＝职位页没读到或差距 2 项以上。明确不符合的（要 3 年以上经验、仅限在校生的全职岗）已排除，单独列在后面。
 
 | 资格 | 匹配 | 雇主 | 职位 | 地点 | 来源 | 匹配原因 | 职位页信息 | 建议简历 | 链接 |
 |---|---|---|---|---|---|---|---|---|---|
-| A | 73 | EllisDon Corporation | production planning coordinator | Mississauga, ON | 新发布 | 多伦多/渥太华、入门级、运营/项目类 | $60,000-$80,000 | Commercial_Product_Ops | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50993276) |
-| C | 60 | Divinity Auto Service Centre | office services coordinator | North York, ON | 新发布 | 多伦多/渥太华、入门级 | — | Coordination_Client_Ops | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50992615) |
-| C | 60 | Legacy Stronghold | assistant executive housekeeper | Mississauga, ON | 新发布 | 多伦多/渥太华、入门级 | $25 per hour | Business_Analyst | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50992464) |
+| A | 43 | Foresters Financial | Commissions Administrator | Toronto, Ontario | 新发布 | 多伦多/渥太华、运营/项目类 | — | Coordination_Client_Ops | [打开](https://foresters.wd3.myworkdayjobs.com/en-US/ForestersFinancialCareers/job/Toronto-Ontario/Commissions-Administrator_R-2370) |
+| C | 60 | SIERRA CLEANING HUB INC. | assistant executive housekeeper | Toronto, ON | 新发布 | 多伦多/渥太华、入门级 | $20 per hour | Business_Analyst | [打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50993624) |
 
 ## 可能相关、需要核实（0）
 
@@ -67,60 +71,48 @@
 
 无
 
-## 打开职位页后排除（1）
+## 已下架的相关职位（3）
 
-职位名看起来合适，但职位页写明要求 3 年以上经验或仅限在校生。列在这里备查，不用申请。
+- Bell Canada · Security Operations Analyst I（首次出现 2026-12-08）
+- Home Depot Canada · Windows & Doors Sales Specialist Full Time - MISSISSAUGA BRITANNIA（首次出现 2026-11-28）
+- Sephora Canada · Operations Associate - Full Time（首次出现 2026-12-12）
 
-- EllisDon Corporation · operations vice-president - health, education, social and community services and membership organizations：职位页要求 3 年以上经验（[打开](https://www.jobbank.gc.ca/jobsearch/jobposting/50993394)）
+## 只读到部分或数据异常的雇主（21）
 
-## 已下架的相关职位（0）
-
-
-## 只读到部分或数据异常的雇主（29）
-
-- 3M Canada：部分成功，第 14 页读取失败（HTTPError），已读 260 个
 - Bloomberg (Toronto)：部分成功，报告共 275 个，实际只读到 168 个
-- Bombardier：部分成功，报告共 641 个，实际只读到 474 个
-- Broadridge Canada：部分成功，第 8 页读取失败（HTTPError），已读 140 个；部分入口读取失败：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/cdn-cgi/jobs；workday: HTTPError: 404 Client Error: Not Found for url: https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/22491104-1698-4215-85cf-8893c4848e2a/jobs
+- Bombardier：部分成功，报告共 641 个，实际只读到 478 个
+- Brookfield：部分成功，第 2 页读取失败（HTTPError），已读 20 个
 - Canada Post：部分成功，只读到最新职位的 RSS（不完整）
-- Canadian Tire：部分成功，第 2 页读取失败（HTTPError），已读 20 个
-- Capital One Canada：部分成功，招聘板共 1975 个职位，按地点筛选只读目标地区
+- Capital One Canada：部分成功，招聘板共 1974 个职位，按地点筛选只读目标地区
 - CBRE Canada：数据异常
 - Ciena：部分成功，第 2 页读取失败（HTTPError），已读 20 个
-- Citi Canada：部分成功，招聘板共 2000 个职位，按地点筛选只读目标地区
 - City of Toronto：部分成功，按网站地图读取（不完整）
-- CN Rail：部分成功，报告共 165 个，实际只读到 109 个
-- Colgate-Palmolive Canada：部分成功，报告共 270 个，实际只读到 204 个
-- Cushman & Wakefield Canada：部分成功，招聘板共 1955 个职位，按地点筛选只读目标地区；第 2 页读取失败（HTTPError），已读 20 个
-- Deloitte Canada：部分成功，报告共 469 个，实际只读到 333 个
-- General Mills Canada：部分成功，第 6 页读取失败（HTTPError），已读 100 个
-- Giant Tiger：部分成功，第 2 页读取失败（HTTPError），已读 20 个
+- CN Rail：部分成功，报告共 162 个，实际只读到 114 个
+- Colgate-Palmolive Canada：部分成功，报告共 270 个，实际只读到 205 个
+- Deloitte Canada：部分成功，报告共 469 个，实际只读到 344 个
+- Enbridge：部分成功，第 2 页读取失败（HTTPError），已读 20 个；部分入口读取失败：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/cdn-cgi/jobs；workday: HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/115039ae-1763-4809-aee4-4788626c3420/jobs
+- Foresters Financial：部分成功，第 2 页读取失败（HTTPError），已读 20 个
 - IESO：部分成功，按网站地图读取（不完整）
 - JLL Canada：部分成功，招聘板共 2000 个职位，按地点筛选只读目标地区
 - Kearney：部分成功，部分入口读取失败：workday: HTTPError: 404 Client Error: Not Found for url: https://kearney.wd504.myworkdayjobs.com/wday/cxs/kearney/cdn-cgi/jobs
-- Lululemon：部分成功，报告共 921 个，实际只读到 456 个
-- Mastercard Canada：部分成功，第 7 页读取失败（HTTPError），已读 120 个
-- Mercer Canada：部分成功，招聘板共 1994 个职位，按地点筛选只读目标地区；第 3 页读取失败（HTTPError），已读 40 个
-- NVIDIA：部分成功，招聘板共 2000 个职位，按地点筛选只读目标地区
+- Lululemon：部分成功，报告共 918 个，实际只读到 456 个
+- Northern Trust Canada：部分成功，第 2 页读取失败（HTTPError），已读 20 个
 - Ontario Power Generation：部分成功，只读到最新职位的 RSS（不完整）
-- Procter & Gamble Canada：部分成功，第 2 页读取失败（HTTPError），已读 20 个
-- S&P Global (Ratings)：部分成功，第 2 页读取失败（HTTPError），已读 20 个
-- Toronto Hydro：部分成功，报告共 17 个，去重后只有 10 个
-- Walmart Canada：部分成功，招聘板共 2000 个职位，按地点筛选只读目标地区
+- Toronto Hydro：部分成功，报告共 16 个，去重后只有 10 个
+- Unilever Canada：部分成功，第 2 页读取失败（HTTPError），已读 20 个
 
-## 读取失败的雇主（61）
+## 读取失败的雇主（71）
 
 这是**数据读取问题**，不代表这些雇主没有职位：上次读到的职位保持在招状态，不会因此判为下架。需要人工到官网核查，或等下次扫描恢复。
 
 - Accenture Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs
 - Altus Group：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://altusgroup.wd3.myworkdayjobs.com/wday/cxs/altusgroup/AltusGroup/jobs
 - AMD Canada：page: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs?location=Markham (Caused by ConnectTimeoutErr
-- American Express Canada：oracle: HTTPError: 503 Server Error: Service Unavailable for url: https://egug.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=tr
-- Aon Canada：page: HTTPError: 403 Client Error: Forbidden for url: https://www.aon.com/en/about/careers?location=Canada
 - Aritzia：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://aritzia.wd3.myworkdayjobs.com/wday/cxs/aritzia/External/jobs
 - BDO Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://bdo.wd3.myworkdayjobs.com/wday/cxs/bdo/BDO/jobs
-- Brookfield：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfield/jobs
+- Broadridge Canada：workday: HTTPError: 404 Client Error: Not Found for url: https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/22491104-1698-4215-85cf-8893c4848e2a/jobs
 - Canada Goose：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://canadagoose.wd3.myworkdayjobs.com/wday/cxs/canadagoose/CanadaGooseCareers/jobs
+- Canadian Tire：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://canadiantirecorporation.wd3.myworkdayjobs.com/wday/cxs/canadiantirecorporation/Enterprise_Externa
 - CAPREIT (Canadian Apartment Properties REIT)：page: ConnectionError: HTTPSConnectionPool(host='careers-capreit.icims.com', port=443): Max retries exceeded with url: /jobs/search (Caused by NameResolutionError("HTTPSConn
 - CBC/Radio-Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://cbcrc.wd3.myworkdayjobs.com/wday/cxs/cbcrc/CBC_Radio-Canada_Future_Opportunities/jobs
 - CBRE Canada：avature: 数据异常: Avature 页面里找不到职位链接
@@ -128,56 +120,67 @@
 - CI Financial：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ci.wd3.myworkdayjobs.com/wday/cxs/ci/CI_FINANCIAL_EXTERNAL_CAREER-SITE/jobs
 - CIBC：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/campus/jobs
 - Cineplex：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://cineplex.wd3.myworkdayjobs.com/wday/cxs/cineplex/Cineplex/jobs
+- Citi Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs
 - Colliers：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://colliers.wd3.myworkdayjobs.com/wday/cxs/colliers/Colliers-External-Career-Site/jobs
 - Corus Entertainment：page: SSLError: HTTPSConnectionPool(host='www.corus.ca', port=443): Max retries exceeded with url: /en/careers/ (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAN
 - CPKC：page: SSLError: HTTPSConnectionPool(host='careers.cpkcr.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTI
+- Cushman & Wakefield Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://cw.wd1.myworkdayjobs.com/wday/cxs/cw/External/jobs
 - Diageo Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs
 - EllisDon Corporation：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ellisdon.wd3.myworkdayjobs.com/wday/cxs/ellisdon/Ellis-Don/jobs
-- Enbridge：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/115039ae-1763-4809-aee4-4788626c3420/jobs
+- Ericsson Canada：page: HTTPError: 403 Client Error: Forbidden for url: https://www.ericsson.ca/fr/careers
 - Fidelity Investments Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/fidelitycanada/jobs
 - FinDev Canada：page: HTTPError: 410 Client Error: Gone for url: https://jobs.workable.com/view/23H94p8G1Rrgw7VSvHTynA/hybrid-analyst%2C-investments-in-montreal-at-findev-canada
-- Ford Motor Company of Canada：oracle: HTTPError: 503 Server Error: Service Unavailable for url: https://efds.fa.em5.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=tr
-- Foresters Financial：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://foresters.wd3.myworkdayjobs.com/wday/cxs/foresters/ForestersFinancialCareers/jobs
 - FSRA：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fsra.wd3.myworkdayjobs.com/wday/cxs/fsra/FSRA_Careers/jobs
+- General Mills Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs
 - Genumark：successfactors: HTTPError: 404 Client Error: Not Found for url: https://genumark.espwebsites.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0
+- Giant Tiger：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://gianttiger.wd3.myworkdayjobs.com/wday/cxs/gianttiger/gianttiger/jobs
 - Holt Renfrew：page: HTTPError: 403 Client Error: Forbidden for url: https://www.holtrenfrew.com/en/careers
-- Home Depot Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepotCanada/jobs
 - Hydro Ottawa：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://hydroottawa.wd3.myworkdayjobs.com/wday/cxs/hydroottawa/hydro_ottawa_careersite/jobs
 - iA Financial Group：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ia.wd3.myworkdayjobs.com/wday/cxs/ia/Professional/jobs
+- IGM Financial / Mackenzie Investments：page: HTTPError: 403 Client Error: Forbidden for url: https://www.mackenzieinvestments.com/en/careers
 - IMCO：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://imcoinvest.wd3.myworkdayjobs.com/wday/cxs/imcoinvest/IMCO/jobs
 - Intact Financial：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://intactfc.wd3.myworkdayjobs.com/wday/cxs/intactfc/intactfc/jobs
 - Interac：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://interac.wd3.myworkdayjobs.com/wday/cxs/interac/Interac/jobs
+- Kenvue Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://kenvue.wd5.myworkdayjobs.com/wday/cxs/kenvue/kenvue/jobs
 - Kinaxis：page: ConnectionError: HTTPSConnectionPool(host='careers-kinaxis.icims.com', port=443): Max retries exceeded with url: /jobs/search (Caused by NameResolutionError("HTTPSConn
 - KPMG Canada：sitemap: ConnectTimeout: HTTPSConnectionPool(host='careers.kpmg.ca', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(hos
 - LCBO：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://lcbo.wd3.myworkdayjobs.com/wday/cxs/lcbo/en/jobs
 - Manulife：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs
+- Mastercard Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
 - McKinsey & Company：page: ReadTimeout: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=25)
+- Mercer Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs
 - Moneris：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://moneris.wd3.myworkdayjobs.com/wday/cxs/moneris/Moneris/jobs
 - Mosaic North America：page: SSLError: HTTPSConnectionPool(host='mosaicjobs.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME]
 - Nestlé Canada：page: HTTPError: 403 Client Error: Forbidden for url: https://www.corporate.nestle.ca/en/jobs/students-graduates
-- Office of the Auditor General of Ontario：page: ConnectTimeout: HTTPSConnectionPool(host='auditor.on.ca', port=443): Max retries exceeded with url: /careers.html (Caused by ConnectTimeoutError(<HTTPSConnection(host
+- NVIDIA：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - OLG：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://olg.wd3.myworkdayjobs.com/wday/cxs/olg/Careers/jobs
 - Ontario Teachers' Pension Plan：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://otppb.wd3.myworkdayjobs.com/wday/cxs/otppb/OntarioTeachers_Careers/jobs
 - OPTrust：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://optrust.wd3.myworkdayjobs.com/wday/cxs/optrust/OPTrust/jobs
 - Oxford Properties：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/OMERS_External/jobs
 - PepsiCo Canada：page: ConnectTimeout: HTTPSConnectionPool(host='www.pepsicojobs.com', port=443): Max retries exceeded with url: /main/our-locations/northamerica/canada (Caused by ConnectTi
+- Procter & Gamble Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs
 - PSP Investments：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://investpsp.wd3.myworkdayjobs.com/wday/cxs/investpsp/psp_careers/jobs
 - Purpose Investments：page: HTTPError: 429 Client Error: Too Many Requests for url: https://www.purposeinvest.com/careers
 - RELX / LexisNexis Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/relx/jobs
-- Staples Canada：page: HTTPError: 503 Server Error: Service Unavailable for url: https://careers.staples.ca/hcmUI/CandidateExperience/en/sites/StaplesCanada
+- RSM Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://rsm.wd1.myworkdayjobs.com/wday/cxs/rsm/RSMCareers/jobs
+- S&P Global (Ratings)：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs
+- Stratford Festival：page: HTTPError: 403 Client Error: Forbidden for url: https://www.stratfordfestival.ca/AboutUs/JobsandAuditions
 - Sun Life：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/Experienced-Jobs/jobs
 - TC Energy：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tcenergy.wd3.myworkdayjobs.com/wday/cxs/tcenergy/CAREER_SITE_TC/jobs
 - TD Bank：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs
+- Thomson Reuters：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs
 - TMX Group：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tmx.wd3.myworkdayjobs.com/wday/cxs/tmx/TMX_Careers/jobs
-- Toronto Public Library Foundation：page: ConnectTimeout: HTTPSConnectionPool(host='tplfoundation.ca', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=
+- Toyota Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs
 - TransUnion Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/transunion/jobs
-- Unilever Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs
+- Walmart Canada：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs
+- RingCentral Canada Inc.：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ringcentral.wd1.myworkdayjobs.com/wday/cxs/ringcentral/RingCentral_Careers/jobs
+- TP-LINK CANADA INC.：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tplink.wd503.myworkdayjobs.com/wday/cxs/tplink/External/jobs
 - Scafom Canada：page: HTTPError: 404 Client Error: Not Found for url: https://www.scafom-rux-northamerica.com/en/en/career
 
 ## 外部招聘渠道
 
 - Work In Culture：成功，82 个职位，新记录相关 0 个，新加入名单的雇主 0 家
-- Job Bank：成功，339 个职位，新记录相关 4 个，新加入名单的雇主 0 家
+- Job Bank：成功，337 个职位，新记录相关 1 个，新加入名单的雇主 0 家
 - Adzuna：跳过，未设置接口密钥，跳过
 
 ## 还没有招聘入口的雇主（237）
