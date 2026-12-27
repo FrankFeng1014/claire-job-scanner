@@ -124,6 +124,11 @@
   "first_ok": "2026-11-10",
   "kind": "page"
  },
+ "av-contracting": {
+  "arg": "https://www.av-contracting.com/careers",
+  "first_ok": "2026-12-27",
+  "kind": "page"
+ },
  "avanade": {
   "arg": "https://www.avanade.com/en-ca/career",
   "first_ok": "2026-11-09",
@@ -613,6 +618,11 @@
   "arg": "enbridge/wd3/enbridge_careers;enbridge/wd3/cdn-cgi;enbridge/wd3/115039ae-1763-4809-aee4-4788626c3420",
   "first_ok": "2026-11-08",
   "kind": "workday"
+ },
+ "enersavings": {
+  "arg": "https://enersavings.com/career/",
+  "first_ok": "2026-12-27",
+  "kind": "page"
  },
  "epic-investment-services": {
   "arg": "https://epicinvestmentservices.com/careers/",
@@ -1154,6 +1164,11 @@
   "first_ok": "2026-11-09",
   "kind": "phenom"
  },
+ "massage-addict": {
+  "arg": "https://www.massageaddict.ca/careers",
+  "first_ok": "2026-12-27",
+  "kind": "page"
+ },
  "mastercard-canada": {
   "arg": "mastercard/wd1/CorporateCareers",
   "first_ok": "2026-11-08",
@@ -1404,6 +1419,11 @@
   "first_ok": "2026-11-08",
   "kind": "successfactors"
  },
+ "ontario-presents": {
+  "arg": "https://www.ontariopresents.ca/job-board",
+  "first_ok": "2026-12-27",
+  "kind": "page"
+ },
  "ontario-public-service": {
   "arg": "https://www.gojobs.gov.on.ca",
   "first_ok": "2026-11-08",
@@ -1534,6 +1554,11 @@
   "first_ok": "2026-11-10",
   "kind": "successfactors"
  },
+ "premier-brands": {
+  "arg": "https://www.premier-brands.com/careers.html",
+  "first_ok": "2026-12-27",
+  "kind": "page"
+ },
  "prep-doctors": {
   "arg": "https://ca.prepdoctors.com/careers",
   "first_ok": "2026-11-14",
@@ -1543,6 +1568,11 @@
   "arg": "pg/wd5/1000",
   "first_ok": "2026-11-08",
   "kind": "workday"
+ },
+ "proserveit": {
+  "arg": "https://www.proserveit.com/about-us/careers",
+  "first_ok": "2026-12-27",
+  "kind": "page"
  },
  "protiviti-canada": {
   "arg": "roberthalf/wd1/ProtivitiNA",
@@ -2040,9 +2070,9 @@
   "kind": "page"
  },
  "toyota-canada": {
-  "arg": "toyota/wd503/TMNA",
+  "arg": "https://careers.toyota.com/us/en",
   "first_ok": "2026-11-09",
-  "kind": "workday"
+  "kind": "phenom"
  },
  "tp-link": {
   "arg": "tplink/wd503/External",

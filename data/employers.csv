@@ -44,7 +44,7 @@ bmo,BMO,P0,银行,phenom,https://jobs.bmo.com/ca/en,https://jobs.bmo.com/ca/en/r
 bombardier,Bombardier,P2,航空/制造,successfactors,https://jobs.bombardier.com,https://jobs.bombardier.com/?locale=en_CA,original,
 borrowell,Borrowell,P2,金融科技,workable,borrowell,https://borrowell.com/careers,original,
 boston-consulting-group,Boston Consulting Group,P0,咨询,phenom,https://careers.bcg.com/global/en,https://careers.bcg.com/early-careers,original,
-broadridge-canada,Broadridge Canada,P2,金融科技,workday,broadridge/wd5/Careers;broadridge/wd5/cdn-cgi;broadridge/wd5/22491104-1698-4215-85cf-8893c4848e2a,https://broadridge.wd5.myworkdayjobs.com/Careers,original,
+broadridge-canada,Broadridge Canada,P2,金融科技,workday,broadridge/wd5/Careers,https://broadridge.wd5.myworkdayjobs.com/Careers,original,
 brookfield,Brookfield,P0,资产管理,workday,brookfield/wd5/brookfield,https://www.brookfield.com/careers/career-opportunities,original,
 brooklin-concrete-products,Brooklin Concrete Products,P2,预制混凝土建材（Whitby (Durham)）,,,,original,
 brunswick-bierworks,Brunswick Bierworks,P2,饮料代工（Toronto）,,,https://www.brunswickbierworks.com/careers,original,
@@ -206,7 +206,7 @@ ingenium,Ingenium,P2,博物馆（Ottawa）,,,https://ingenium.ca/en/careers,orig
 instacart-canada,Instacart Canada,P2,科技,greenhouse,instacart,,original,
 intact-financial,Intact Financial,P0,保险,workday,intactfc/wd3/intactfc,https://careers.intactfc.com/new-grads,original,
 integricon,Integricon,P2,房屋修复（Vaughan）,,,,original,
-interac,Interac,P1,金融科技,workday,interac/wd3/Interac,https://interac.wd3.myworkdayjobs.com/Interac,original,
+interac,Interac,P1,金融科技,workday,interac/wd3/Interac;interac/wd3/cdn-cgi;interac/wd3/3097e84c-71fb-407f-adcb-00f61b5edd7c,https://interac.wd3.myworkdayjobs.com/Interac,original,
 intuit-canada,Intuit Canada,P1,科技,radancy,https://jobs.intuit.com,https://jobs.intuit.com,original,
 inuit-art-foundation,Inuit Art Foundation,P2,艺术服务组织（Toronto）,,,https://www.inuitartfoundation.org/work-with-us,original,
 invest-ontario,Invest Ontario,P2,公共部门,,,https://www.investontario.ca/careers,original,
@@ -297,7 +297,7 @@ ontario-arts-council,Ontario Arts Council,P2,公共部门/文化,,,https://www.a
 ontario-financing-authority,Ontario Financing Authority,P2,公共部门/金融,,,,original,
 ontario-pension-board,Ontario Pension Board,P2,养老金,,,https://www.opb.ca/about-opb/careers,original,
 ontario-power-generation,Ontario Power Generation,P1,公用事业,successfactors,https://jobs.opg.com,https://jobs.opg.com/go/Our-Students-&-New-Grads/2626017/,original,
-ontario-presents,Ontario Presents,P2,艺术服务组织（Toronto）,,,,original,
+ontario-presents,Ontario Presents,P2,艺术服务组织（Toronto）,,,https://www.ontariopresents.ca/job-board,original,
 ontario-public-service,Ontario Public Service,P0,公共部门,,,https://www.gojobs.gov.on.ca,original,
 ontario-securities-commission,Ontario Securities Commission,P1,公共部门,,,https://www.osc.ca/en/about-us/careers-osc,original,
 ontario-teachers-pension-plan,Ontario Teachers' Pension Plan,P0,养老金,workday,otppb/wd3/OntarioTeachers_Careers,https://otpp.com/en-ca/careers/early-talent/new-graduates/,original,
@@ -339,7 +339,7 @@ rbc,RBC,P0,银行,phenom,https://jobs.rbc.com/ca/en,https://jobs.rbc.com/ca/en/s
 red-head-gallery,Red Head Gallery,P2,画廊/艺术家合作社,,,https://www.redheadgallery.org,original,
 redstone-food-group,Redstone Food Group,P2,商业烘焙/自有品牌食品（Mississauga）,,,,original,
 region-of-peel,Region of Peel,P2,公共部门,,,https://peelregion.ca/careers,original,
-relx-lexisnexis-canada,RELX / LexisNexis Canada,P2,信息服务/出版,workday,relx/wd3/relx,https://relx.wd3.myworkdayjobs.com/relx,original,
+relx-lexisnexis-canada,RELX / LexisNexis Canada,P2,信息服务/出版,workday,relx/wd3/relx;relx/wd3/cdn-cgi;relx/wd3/86fc1f63-187e-4628-9f50-45aba28f345e,https://relx.wd3.myworkdayjobs.com/relx,original,
 restaurant-brands-international,Restaurant Brands International,P2,消费品,phenom,https://careers.rbi.com/global/en,https://careers.rbi.com/global/en,original,
 rexall-pharmacy-group,Rexall Pharmacy Group,P2,连锁药房零售（GTA（总部待核实））,,,https://careers.rexall.ca/,original,
 rga-canada,RGA Canada,P2,再保险,phenom,https://www.rgarecareers.com/us/en,https://www.rgare.com/careers,original,
@@ -391,7 +391,7 @@ stellantis-canada,Stellantis Canada,P2,汽车,,,https://www.stellantis.com/en/ca
 stephen-bulger-gallery,Stephen Bulger Gallery,P2,商业画廊（摄影）（Toronto）,,,,original,
 stratford-festival,Stratford Festival,P2,文化机构,,,https://www.stratfordfestival.ca/AboutUs/JobsandAuditions,original,
 stripe-canada,Stripe Canada,P2,金融科技,greenhouse,stripe,,original,
-sun-life,Sun Life,P0,保险,workday,sunlife/wd3/Experienced-Jobs,https://www.sunlife.ca/en/careers/student-and-new-graduate-programs/,original,
+sun-life,Sun Life,P0,保险,workday,sunlife/wd3/Campus,https://www.sunlife.ca/en/careers/student-and-new-graduate-programs/,original,
 swiss-re-canada,Swiss Re Canada,P2,再保险,,,https://www.swissre.com/careers.html,original,
 tafelmusik,Tafelmusik Baroque Orchestra & Chamber Choir,P2,乐团（Toronto）,,,,original,
 tapa,Toronto Alliance for the Performing Arts (TAPA),P2,艺术服务组织（兼招聘板）（Toronto）,,,https://tapa.ca/jobs/,original,
@@ -428,7 +428,7 @@ toronto-public-library,Toronto Public Library,P2,公共部门/文化,,,https://t
 toronto-public-library-foundation,Toronto Public Library Foundation,P1,非营利/公共图书馆基金会,,,https://tplfoundation.ca/careers/,original,
 toronto-summer-music,Toronto Summer Music Festival,P2,艺术节（Toronto）,,,https://torontosummermusic.com/job-opportunities/,original,
 toronto-symphony-orchestra,Toronto Symphony Orchestra,P2,文化机构,,,https://www.tso.ca/footer-links/employment,original,
-toyota-canada,Toyota Canada,P2,汽车,workday,toyota/wd503/TMNA,https://careers.toyota.com/us/en/,original,
+toyota-canada,Toyota Canada,P2,汽车,phenom,https://careers.toyota.com/us/en,https://careers.toyota.com/us/en/,original,
 trailcon-leasing,Trailcon,P2,挂车租赁与维修（Brampton）,,,https://trailcon.com/about/careers/,original,
 transunion-canada,TransUnion Canada,P2,金融数据,workday,transunion/wd5/transunion,https://www.transunion.ca/about-us/careers,original,
 tridel,Tridel,P2,房地产,,,https://www.tridel.com/about-tridel/careers/,original,
@@ -654,23 +654,24 @@ toureto-travel-tours,Toureto Travel and Tours Inc,P2,自动发现（Job Bank）,
 i-a-professional,I&A Professional Corporation,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
 arbor-operating-partners,Arbor Operating Partners,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
 coventry-connections,Coventry Connections Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
-premier-brands,Premier Brands Canada Ltd.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
+premier-brands,Premier Brands Canada Ltd.,P2,自动发现（Job Bank）,,,https://www.premier-brands.com/careers.html,auto:jobbank,2026-12-22
 t1,T1,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
 brandboosty,BRANDBOOSTY INC,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
 meadowvale-ford-sales-service,Meadowvale Ford Sales & Service Limited,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
 window-city-industries,Window City Industries Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
 an-wah-trading,An Wah Trading,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
 wellstar,WELLSTAR,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-22
-av-contracting,AV Contracting,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-23
-massage-addict,Massage Addict,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-23
+av-contracting,AV Contracting,P2,自动发现（Job Bank）,,,https://www.av-contracting.com/careers,auto:jobbank,2026-12-23
+massage-addict,Massage Addict,P2,自动发现（Job Bank）,,,https://www.massageaddict.ca/careers,auto:jobbank,2026-12-23
 f-j-construction-specialties,F J Construction specialties ltd,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-23
 keydata-associates,KeyData Associates Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-23
 spier-mackay,SPIER & MACKAY,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-23
-proserveit,ProServeIT Corporation,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-23
-enersavings,ENERSAVINGS,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-23
+proserveit,ProServeIT Corporation,P2,自动发现（Job Bank）,,,https://www.proserveit.com/about-us/careers,auto:jobbank,2026-12-23
+enersavings,ENERSAVINGS,P2,自动发现（Job Bank）,,,https://enersavings.com/career/,auto:jobbank,2026-12-23
 flare,The FLARE,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-23
 pioneer-international,Pioneer International,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-24
 mama-fatma-turkish-cuisine,Mama Fatma Turkish Cuisine,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-24
 mg,MG Canada Ltd.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-24
 boldr,Boldr,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-25
 kara-mia-restaurants-markham,Kara Mia Restaurants Markham Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-25
+ceha,Ceha Canada Inc.,P2,自动发现（Job Bank）,,,,auto:jobbank,2026-12-27
