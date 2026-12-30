@@ -714,6 +714,11 @@
   "first_ok": "2026-11-08",
   "kind": "page"
  },
+ "firstontario-performing-arts-centre": {
+  "arg": "http://www.firstontariopac.ca",
+  "first_ok": "2026-12-30",
+  "kind": "page"
+ },
  "ford-motor-company-of-canada": {
   "arg": "efds.fa.em5.oraclecloud.com/CX_1",
   "first_ok": "2026-11-10",
