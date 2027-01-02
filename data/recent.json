@@ -3,79 +3,6 @@
  "items": [
   {
    "deadline": "",
-   "details": "$60,000-$80,000",
-   "eligibility": "A",
-   "eligibility_notes": [],
-   "employer": "EllisDon Corporation",
-   "employer_id": "ellisdon",
-   "fit_reasons": "多伦多/渥太华、入门级、运营/项目类",
-   "fit_score": 73,
-   "found_at": "2026-12-26T03:06:34+00:00",
-   "kind": "new_relevant",
-   "location": "Mississauga, ON",
-   "posted": "December 24, 2026",
-   "reason": "职能与地点相关（来源：Job Bank）",
-   "resume_version": "Commercial_Product_Ops",
-   "rule_included": false,
-   "scan_id": "20261226T030634Z-c2e4ba",
-   "source": "channel:jobbank",
-   "status": "relevant",
-   "tier": "P2",
-   "title": "production planning coordinator",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50993276"
-  },
-  {
-   "deadline": "",
-   "details": "",
-   "eligibility": "C",
-   "eligibility_notes": [
-    "职位名只有 assistant/coordinator 等通用词，职能是否对口需看描述"
-   ],
-   "employer": "Divinity Auto Service Centre",
-   "employer_id": "channel-jobbank",
-   "fit_reasons": "多伦多/渥太华、入门级",
-   "fit_score": 60,
-   "found_at": "2026-12-26T03:06:34+00:00",
-   "kind": "new_relevant",
-   "location": "North York, ON",
-   "posted": "December 25, 2026",
-   "reason": "职能与地点相关（来源：Job Bank）",
-   "resume_version": "Coordination_Client_Ops",
-   "rule_included": false,
-   "scan_id": "20261226T030634Z-c2e4ba",
-   "source": "channel:jobbank",
-   "status": "relevant",
-   "tier": "—",
-   "title": "office services coordinator",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992615"
-  },
-  {
-   "deadline": "",
-   "details": "$25 per hour",
-   "eligibility": "C",
-   "eligibility_notes": [
-    "职位名只有 assistant/coordinator 等通用词，职能是否对口需看描述"
-   ],
-   "employer": "Legacy Stronghold",
-   "employer_id": "channel-jobbank",
-   "fit_reasons": "多伦多/渥太华、入门级",
-   "fit_score": 60,
-   "found_at": "2026-12-26T03:06:34+00:00",
-   "kind": "new_relevant",
-   "location": "Mississauga, ON",
-   "posted": "December 25, 2026",
-   "reason": "职能与地点相关（来源：Job Bank）",
-   "resume_version": "Business_Analyst",
-   "rule_included": false,
-   "scan_id": "20261226T030634Z-c2e4ba",
-   "source": "channel:jobbank",
-   "status": "relevant",
-   "tier": "—",
-   "title": "assistant executive housekeeper",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992464"
-  },
-  {
-   "deadline": "",
    "details": "",
    "eligibility": "A",
    "eligibility_notes": [],
@@ -3758,7 +3685,57 @@
    "tier": "P2",
    "title": "Visual Merchandising Specialist | Blakeney Shopping Center",
    "url": "https://careers.lululemon.com/en_US/careers/JobDetail/Visual-Merchandising-Specialist-Blakeney-Shopping-Center/65219"
+  },
+  {
+   "deadline": "",
+   "details": "",
+   "eligibility": "C",
+   "eligibility_notes": [
+    "职位页没读到，只按职位名判断"
+   ],
+   "employer": "Fidelity Investments Canada",
+   "employer_id": "fidelity-investments-canada",
+   "fit_reasons": "多伦多/渥太华、财务/审计/分析",
+   "fit_score": 72,
+   "found_at": "2027-01-02T03:31:59+00:00",
+   "kind": "new_relevant",
+   "location": "Toronto Office",
+   "posted": "Posted 8 Days Ago",
+   "reason": "职能与地点相关",
+   "resume_version": "Business_Analyst",
+   "rule_included": false,
+   "scan_id": "20270102T033159Z-321d40",
+   "source": "workday",
+   "status": "relevant",
+   "tier": "P1",
+   "title": "Market Research Analyst",
+   "url": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Toronto-Office/Market-Research-Analyst_J73466-1"
+  },
+  {
+   "deadline": "",
+   "details": "经验≥1年；$79,000 to $96,000",
+   "eligibility": "C",
+   "eligibility_notes": [
+    "职位名只有 assistant/coordinator 等通用词，职能是否对口需看描述"
+   ],
+   "employer": "Fidelity Investments Canada",
+   "employer_id": "fidelity-investments-canada",
+   "fit_reasons": "多伦多/渥太华、入门级",
+   "fit_score": 72,
+   "found_at": "2027-01-02T03:31:59+00:00",
+   "kind": "new_relevant",
+   "location": "Mississauga Office",
+   "posted": "Posted 8 Days Ago",
+   "reason": "职能与地点相关",
+   "resume_version": "Business_Analyst",
+   "rule_included": false,
+   "scan_id": "20270102T033159Z-321d40",
+   "source": "workday",
+   "status": "relevant",
+   "tier": "P1",
+   "title": "Client Experience Associate, Investly",
+   "url": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Mississauga-Office/Client-Experience-Associate--Investly_J74662"
   }
  ],
- "updated": "2027-01-01T18:54:15+00:00"
+ "updated": "2027-01-02T03:31:59+00:00"
 }

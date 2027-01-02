@@ -1,83 +1,79 @@
 {
  "ats_detected_by_browser": [],
  "baseline": [],
- "candidates": [],
- "candidates_review": [
+ "candidates": [
   {
    "active": true,
-   "candidate_status": "review",
+   "candidate_status": "relevant",
    "details": {
-    "checked": "2027-01-01",
-    "deadline": "",
-    "flags": [],
-    "new_grad_text": false,
-    "ok": true,
-    "salary": "$81,256 - $106,649",
-    "years_min": 2
+    "checked": "2027-01-02",
+    "error": "职位页内容太少",
+    "ok": false
    },
-   "details_note": "经验≥2年；$81,256 - $106,649",
-   "eligibility": "B",
+   "details_note": "",
+   "eligibility": "C",
    "eligibility_notes": [
-    "要求 2 年经验"
+    "职位页没读到，只按职位名判断"
    ],
-   "employer": "Equifax Canada",
-   "employer_id": "equifax-canada",
-   "filter_reason": "没写地点，需确认是否在加拿大/目标城市；职位页要求 2 年经验",
-   "first_seen": "2027-01-01",
-   "first_seen_run": "20270101T185415Z-3c0f32",
-   "fit_reasons": "地点待确认、财务/审计/分析",
-   "fit_score": 26,
+   "employer": "Fidelity Investments Canada",
+   "employer_id": "fidelity-investments-canada",
+   "filter_reason": "职能与地点相关",
+   "first_seen": "2027-01-02",
+   "first_seen_run": "20270102T033159Z-321d40",
+   "fit_reasons": "多伦多/渥太华、财务/审计/分析",
+   "fit_score": 72,
    "found_as": "新发布",
-   "job_id": "https://careers.equifax.com/en/jobs/j00180047/information-technology-security-analyst/",
-   "last_seen": "2027-01-01",
-   "location": "",
-   "posted": "",
-   "relevant": false,
+   "job_id": "/job/Toronto-Office/Market-Research-Analyst_J73466-1",
+   "last_seen": "2027-01-02",
+   "location": "Toronto Office",
+   "posted": "Posted 8 Days Ago",
+   "relevant": true,
    "resume_family": "ba",
    "resume_version": "Business_Analyst",
-   "source": "page",
-   "tier": "P2",
-   "title": "Information Technology Security Analyst",
-   "url": "https://careers.equifax.com/en/jobs/j00180047/information-technology-security-analyst/"
+   "source": "workday",
+   "tier": "P1",
+   "title": "Market Research Analyst",
+   "url": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Toronto-Office/Market-Research-Analyst_J73466-1"
   },
   {
    "active": true,
-   "candidate_status": "review",
+   "candidate_status": "relevant",
    "details": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "deadline": "",
     "flags": [],
     "new_grad_text": false,
     "ok": true,
-    "salary": "$20.00 - $23.01/hour",
+    "salary": "$79,000 to $96,000",
     "years_min": 1
    },
-   "details_note": "经验≥1年；$20.00 - $23.01/hour",
+   "details_note": "经验≥1年；$79,000 to $96,000",
    "eligibility": "C",
    "eligibility_notes": [
     "职位名只有 assistant/coordinator 等通用词，职能是否对口需看描述"
    ],
-   "employer": "Lululemon",
-   "employer_id": "lululemon",
-   "filter_reason": "没写地点，需确认是否在加拿大/目标城市",
-   "first_seen": "2027-01-01",
-   "first_seen_run": "20270101T185415Z-3c0f32",
-   "fit_reasons": "地点待确认",
-   "fit_score": 26,
+   "employer": "Fidelity Investments Canada",
+   "employer_id": "fidelity-investments-canada",
+   "filter_reason": "职能与地点相关",
+   "first_seen": "2027-01-02",
+   "first_seen_run": "20270102T033159Z-321d40",
+   "fit_reasons": "多伦多/渥太华、入门级",
+   "fit_score": 72,
    "found_as": "新发布",
-   "job_id": "65219",
-   "last_seen": "2027-01-01",
-   "location": "",
-   "posted": "",
-   "relevant": false,
-   "resume_family": "commercial",
-   "resume_version": "Commercial_Product_Ops",
-   "source": "avature",
-   "tier": "P2",
-   "title": "Visual Merchandising Specialist | Blakeney Shopping Center",
-   "url": "https://careers.lululemon.com/en_US/careers/JobDetail/Visual-Merchandising-Specialist-Blakeney-Shopping-Center/65219"
+   "job_id": "/job/Mississauga-Office/Client-Experience-Associate--Investly_J74662",
+   "last_seen": "2027-01-02",
+   "location": "Mississauga Office",
+   "posted": "Posted 8 Days Ago",
+   "relevant": true,
+   "resume_family": "ba",
+   "resume_version": "Business_Analyst",
+   "source": "workday",
+   "tier": "P1",
+   "title": "Client Experience Associate, Investly",
+   "url": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Mississauga-Office/Client-Experience-Associate--Investly_J74662"
   }
  ],
+ "candidates_review": [],
  "channels": [
   {
    "channel": "Work In Culture",
@@ -95,99 +91,11 @@
    "status": "skip"
   }
  ],
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "deadlines_7d": [
   {
    "candidate_status": "relevant",
    "days_left": 0,
-   "deadline": "2027-01-01",
-   "details_note": "截止 2027-01-01",
-   "employer": "All Time",
-   "location": "Toronto, ON",
-   "tier": "—",
-   "title": "Social Media & Administrative Coordinator",
-   "url": "https://workinculture.ca/jobs-and-more/all-time-full-time-social-media-administrative-coordinator/"
-  },
-  {
-   "candidate_status": "relevant",
-   "days_left": 0,
-   "deadline": "2027-01-01",
-   "details_note": "经验≥1年；截止 2027-01-01；$65,000.00 - $140,000.00",
-   "employer": "BMO",
-   "location": "Toronto, ON M8X 1C4, Canada",
-   "tier": "P0",
-   "title": "Intraday Liquidity Analyst",
-   "url": "https://jobs.bmo.com/ca/en/job/R260034102/Intraday-Liquidity-Analyst"
-  },
-  {
-   "candidate_status": "review",
-   "days_left": 0,
-   "deadline": "2027-01-01",
-   "details_note": "截止 2027-01-01；$22/hour",
-   "employer": "Marquee Theatrical Productions",
-   "location": "",
-   "tier": "—",
-   "title": "Administrative Associate – Youth Performing Arts Organization (part time)",
-   "url": "https://workinculture.ca/jobs-and-more/marquee-theatrical-productions-part-time-administrative-associate-youth-performing-arts-organization/"
-  },
-  {
-   "candidate_status": "relevant",
-   "days_left": 0,
-   "deadline": "2027-01-01",
-   "details_note": "写明应届可申；截止 2027-01-01；$65,000 and $75,000 per year",
-   "employer": "Munich Re Canada",
-   "location": "Toronto, Ontario",
-   "tier": "P2",
-   "title": "Underwriting Associate - 2027 New Graduate Program",
-   "url": "https://careers.munichre.com/en/job/toronto/underwriting-associate-2027-new-graduate-program/3342/47177887296"
-  },
-  {
-   "candidate_status": "review",
-   "days_left": 0,
-   "deadline": "2027-01-01",
-   "details_note": "经验≥2年；截止 2027-01-01；$62,000 to $102,000",
-   "employer": "S&P Global (Ratings)",
-   "location": "Toronto, CAN",
-   "tier": "P1",
-   "title": "Cashflow Modeling Analyst – ABS, Toronto, CA or Denver, CO",
-   "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Toronto-CAN/Cashflow-Modeling-Analyst---ABS--Toronto--Canada_332537-1"
-  },
-  {
-   "candidate_status": "relevant",
-   "days_left": 0,
-   "deadline": "2027-01-01",
-   "details_note": "截止 2027-01-01；$55K",
-   "employer": "Secret City",
-   "location": "",
-   "tier": "P2",
-   "title": "Marketing & Business Development Associate",
-   "url": "https://workinculture.ca/jobs-and-more/secret-city-full-time-marketing-business-development-associate/"
-  },
-  {
-   "candidate_status": "relevant",
-   "days_left": 0,
-   "deadline": "2027-01-01",
-   "details_note": "截止 2027-01-01",
-   "employer": "Toronto Metropolitan Students' Union (TMSU)",
-   "location": "Toronto, ON",
-   "tier": "—",
-   "title": "Campus Groups Coordinator",
-   "url": "https://workinculture.ca/jobs-and-more/toronto-metropolitan-students-union-tmsu-full-time-campus-groups-coordinator/"
-  },
-  {
-   "candidate_status": "review",
-   "days_left": 0,
-   "deadline": "2027-01-01",
-   "details_note": "经验≥2年；截止 2027-01-01；$70,633",
-   "employer": "University of Toronto",
-   "location": "Mississauga, ON, CA",
-   "tier": "P2",
-   "title": "Aquatic Programs Coordinator",
-   "url": "https://jobs.utoronto.ca/job/Mississauga-Aquatic-Programs-Coordinator-ON/608924617/"
-  },
-  {
-   "candidate_status": "relevant",
-   "days_left": 1,
    "deadline": "2027-01-02",
    "details_note": "截止 2027-01-02；$77,800 – $97,100",
    "employer": "National Arts Centre",
@@ -198,7 +106,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2027-01-03",
    "details_note": "截止 2027-01-03；$42,000/year",
    "employer": "Aurora Cultural Centre",
@@ -209,7 +117,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2027-01-03",
    "details_note": "经验≥2年；截止 2027-01-03；$37 000",
    "employer": "BMO",
@@ -220,7 +128,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2027-01-03",
    "details_note": "截止 2027-01-03；$45,000.00 - $100,000.00",
    "employer": "BMO",
@@ -231,7 +139,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2027-01-03",
    "details_note": "经验≥1年；截止 2027-01-03；$44,000 – $73,000",
    "employer": "Canadian Tire",
@@ -242,7 +150,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2027-01-03",
    "details_note": "截止 2027-01-03",
    "employer": "Ontario Media Development Corporation / Ontario Créatif",
@@ -253,7 +161,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 2,
+   "days_left": 1,
    "deadline": "2027-01-03",
    "details_note": "截止 2027-01-03",
    "employer": "Robert McLaughlin Gallery",
@@ -264,7 +172,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2027-01-04",
    "details_note": "截止 2027-01-04",
    "employer": "Accenture Canada",
@@ -275,7 +183,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2027-01-04",
    "details_note": "截止 2027-01-04",
    "employer": "Accenture Canada",
@@ -286,7 +194,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2027-01-04",
    "details_note": "截止 2027-01-04；$44,000 and $60,000",
    "employer": "Canadian Tire",
@@ -297,7 +205,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2027-01-04",
    "details_note": "截止 2027-01-04；$59,000.50",
    "employer": "Hydro Ottawa",
@@ -308,7 +216,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2027-01-04",
    "details_note": "经验≥2年；截止 2027-01-04",
    "employer": "Hydro Ottawa",
@@ -319,7 +227,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2027-01-04",
    "details_note": "经验≥2年；截止 2027-01-04",
    "employer": "JLL Canada",
@@ -330,7 +238,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2027-01-04",
    "details_note": "截止 2027-01-04；$50,000 to $63,000",
    "employer": "KPMG Canada",
@@ -341,7 +249,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2027-01-04",
    "details_note": "截止 2027-01-04；$45,000 - $63,000",
    "employer": "KPMG Canada",
@@ -352,7 +260,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 3,
+   "days_left": 2,
    "deadline": "2027-01-04",
    "details_note": "截止 2027-01-04",
    "employer": "Metrolinx",
@@ -363,7 +271,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 4,
+   "days_left": 3,
    "deadline": "2027-01-05",
    "details_note": "经验≥2年；截止 2027-01-05；$79,320.00 - $110,680.00",
    "employer": "Citi Canada",
@@ -374,7 +282,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 4,
+   "days_left": 3,
    "deadline": "2027-01-05",
    "details_note": "经验≥2年；截止 2027-01-05；$79,320.00 - $110,680.00",
    "employer": "Citi Canada",
@@ -385,7 +293,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 4,
+   "days_left": 3,
    "deadline": "2027-01-05",
    "details_note": "截止 2027-01-05",
    "employer": "Mirvish Productions",
@@ -396,7 +304,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 4,
+   "days_left": 3,
    "deadline": "2027-01-05",
    "details_note": "截止 2027-01-05",
    "employer": "STEPS Public Art",
@@ -407,7 +315,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 4,
+   "days_left": 3,
    "deadline": "2027-01-05",
    "details_note": "截止 2027-01-05；$75,913.43",
    "employer": "WoodGreen Community Services",
@@ -418,7 +326,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2027-01-06",
    "details_note": "截止 2027-01-06",
    "employer": "Bell Canada",
@@ -429,7 +337,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2027-01-06",
    "details_note": "截止 2027-01-06；$ 55,000 to $ 65,000",
    "employer": "Outward Bound Canada",
@@ -440,7 +348,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2027-01-06",
    "details_note": "写明应届可申；截止 2027-01-06；$89,794",
    "employer": "University of Toronto",
@@ -451,7 +359,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2027-01-06",
    "details_note": "经验≥1年；截止 2027-01-06",
    "employer": "University of Toronto",
@@ -462,7 +370,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 5,
+   "days_left": 4,
    "deadline": "2027-01-06",
    "details_note": "截止 2027-01-06；$60,000",
    "employer": "Yorkville University",
@@ -473,7 +381,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 6,
+   "days_left": 5,
    "deadline": "2027-01-07",
    "details_note": "经验≥1年；截止 2027-01-07；$35,500.00 - $65,000.00",
    "employer": "BMO",
@@ -484,7 +392,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 6,
+   "days_left": 5,
    "deadline": "2027-01-07",
    "details_note": "截止 2027-01-07",
    "employer": "Bell Canada",
@@ -495,7 +403,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 6,
+   "days_left": 5,
    "deadline": "2027-01-07",
    "details_note": "经验≥2年；截止 2027-01-07；要求交易/估值建模经验",
    "employer": "Desjardins",
@@ -506,7 +414,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 6,
+   "days_left": 5,
    "deadline": "2027-01-07",
    "details_note": "截止 2027-01-07",
    "employer": "Metrolinx",
@@ -517,7 +425,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 6,
+   "days_left": 5,
    "deadline": "2027-01-07",
    "details_note": "经验≥2年；截止 2027-01-07；$66,522",
    "employer": "University of Toronto",
@@ -528,7 +436,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 7,
+   "days_left": 6,
    "deadline": "2027-01-08",
    "details_note": "截止 2027-01-08",
    "employer": "Intact Financial",
@@ -539,7 +447,7 @@
   },
   {
    "candidate_status": "review",
-   "days_left": 7,
+   "days_left": 6,
    "deadline": "2027-01-08",
    "details_note": "截止 2027-01-08",
    "employer": "Metrolinx",
@@ -550,7 +458,7 @@
   },
   {
    "candidate_status": "relevant",
-   "days_left": 7,
+   "days_left": 6,
    "deadline": "2027-01-08",
    "details_note": "经验≥1年；截止 2027-01-08；$79,640",
    "employer": "University of Toronto",
@@ -558,47 +466,194 @@
    "tier": "P2",
    "title": "Coordinator, Annual and Leadership Giving",
    "url": "https://jobs.utoronto.ca/job/Toronto-Coordinator%2C-Annual-and-Leadership-Giving-ON/609035617/"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "截止 2027-01-09；$35,500.00 - $55,000.00",
+   "employer": "BMO",
+   "location": "Markham, ON L3R 9V8, Canada",
+   "tier": "P0",
+   "title": "Customer Service Representative-Mandarin Speaking",
+   "url": "https://jobs.bmo.com/ca/en/job/R260033168/Customer-Service-Representative-Mandarin-Speaking"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "截止 2027-01-09；$35,500.00 - $55,000.00",
+   "employer": "BMO",
+   "location": "Toronto, ON M8X 1C4, Canada",
+   "tier": "P0",
+   "title": "Customer Service Representative-Mandarin Speaking",
+   "url": "https://jobs.bmo.com/ca/en/job/R260033361/Customer-Service-Representative-Mandarin-Speaking"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "经验≥1年；截止 2027-01-09；$35,500.00 - $65,000.00",
+   "employer": "BMO",
+   "location": "Toronto, ON M8X 1C4, Canada",
+   "tier": "P0",
+   "title": "Personal Banking Associate",
+   "url": "https://jobs.bmo.com/ca/en/job/R260033474/Personal-Banking-Associate"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "经验≥1年；截止 2027-01-09；$35,500.00 - $65,000.00",
+   "employer": "BMO",
+   "location": "Mississauga, ON L4T 2T5, Canada",
+   "tier": "P0",
+   "title": "Personal Banking Associate",
+   "url": "https://jobs.bmo.com/ca/en/job/R260033696/Personal-Banking-Associate"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "经验≥1年；截止 2027-01-09；$35,500.00 - $65,000.00",
+   "employer": "BMO",
+   "location": "Toronto, ON M8X 1C4, Canada",
+   "tier": "P0",
+   "title": "Personal Banking Associate",
+   "url": "https://jobs.bmo.com/ca/en/job/R260033727/Personal-Banking-Associate"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "经验≥1年；截止 2027-01-09；$35,500.00 - $65,000.00",
+   "employer": "BMO",
+   "location": "Mississauga, ON L4T 2T5, Canada",
+   "tier": "P0",
+   "title": "Personal Banking Associate",
+   "url": "https://jobs.bmo.com/ca/en/job/R260033792/Personal-Banking-Associate"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "经验≥1年；截止 2027-01-09；$35,500.00 - $65,000.00",
+   "employer": "BMO",
+   "location": "Brampton, ON L6Z 1Y4, Canada",
+   "tier": "P0",
+   "title": "Personal Banking Associate (PBA)",
+   "url": "https://jobs.bmo.com/ca/en/job/R260033807/Personal-Banking-Associate-PBA"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "经验≥1年；截止 2027-01-09；$35,500.00 - $65,000.00",
+   "employer": "BMO",
+   "location": "Markham, ON L3R 9V8, Canada",
+   "tier": "P0",
+   "title": "Personal Banking Associate",
+   "url": "https://jobs.bmo.com/ca/en/job/R260033914/Personal-Banking-Associate"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "截止 2027-01-09；$35,500.00 - $55,000.00",
+   "employer": "BMO",
+   "location": "Richmond Hill, ON L4B 3M2, Canada",
+   "tier": "P0",
+   "title": "Customer Service Representatives-Mandarin Speaking",
+   "url": "https://jobs.bmo.com/ca/en/job/R260034099/Customer-Service-Representatives-Mandarin-Speaking"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "经验≥1年；截止 2027-01-09；$35,500.00 - $65,000.00",
+   "employer": "BMO",
+   "location": "Toronto, ON M8X 1C4, Canada",
+   "tier": "P0",
+   "title": "Personal Banking Associate",
+   "url": "https://jobs.bmo.com/ca/en/job/R260034323/Personal-Banking-Associate"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "经验≥1年；截止 2027-01-09；$35,500.00 - $65,000.00",
+   "employer": "BMO",
+   "location": "Whitby, ON L1N 2L1, Canada",
+   "tier": "P0",
+   "title": "Personal Banking Associate",
+   "url": "https://jobs.bmo.com/ca/en/job/R260034381/Personal-Banking-Associate"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "截止 2027-01-09；$35,500.00 - $55,000.00",
+   "employer": "BMO",
+   "location": "Toronto, ON M8X 1C4, Canada",
+   "tier": "P0",
+   "title": "Customer Service Representative-Mandarin Speaking",
+   "url": "https://jobs.bmo.com/ca/en/job/R260034444/Customer-Service-Representative-Mandarin-Speaking"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "截止 2027-01-09；$35,500.00 - $55,000.00",
+   "employer": "BMO",
+   "location": "Markham, ON L3R 9V8, Canada",
+   "tier": "P0",
+   "title": "Customer Service Representative-Mandarin/Cantonese Speaking",
+   "url": "https://jobs.bmo.com/ca/en/job/R260034448/Customer-Service-Representative-Mandarin-Cantonese-Speaking"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "截止 2027-01-09",
+   "employer": "Intact Financial",
+   "location": "Mississauga, Ontario, CAN",
+   "tier": "P0",
+   "title": "Claims Representative I, Subrogation",
+   "url": "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Mississauga-Ontario-CAN/Claims-Representative-I--Subrogation_R157193"
+  },
+  {
+   "candidate_status": "relevant",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "经验≥1年；截止 2027-01-09",
+   "employer": "Intact Financial",
+   "location": "Mississauga, Ontario, CAN",
+   "tier": "P0",
+   "title": "Claims Representative II, Subrogation",
+   "url": "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Mississauga-Ontario-CAN/Claims-Representative-II--Subrogation_R157199"
+  },
+  {
+   "candidate_status": "review",
+   "days_left": 7,
+   "deadline": "2027-01-09",
+   "details_note": "截止 2027-01-09",
+   "employer": "Metrolinx",
+   "location": "Canada",
+   "tier": "P1",
+   "title": "Asset Specialist, Reliability",
+   "url": "https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/117970"
   }
  ],
- "details_checked": 3,
- "employers_complete": 125,
- "employers_failed": 61,
- "employers_ok": 382,
+ "details_checked": 1,
+ "employers_complete": 129,
+ "employers_failed": 57,
+ "employers_ok": 386,
  "employers_skipped": 246,
  "employers_total": 689,
- "excluded_by_details": [
-  {
-   "active": true,
-   "candidate_status": "irrelevant",
-   "details": {
-    "checked": "2027-01-01",
-    "deadline": "2027-01-15",
-    "flags": [],
-    "new_grad_text": false,
-    "ok": true,
-    "salary": "$120,000 – $140,000",
-    "years_min": 7
-   },
-   "employer": "Enbridge",
-   "employer_id": "enbridge",
-   "excluded_by_details": true,
-   "filter_reason": "职位页要求 7 年以上经验",
-   "first_seen": "2027-01-01",
-   "first_seen_run": "20270101T185415Z-3c0f32",
-   "job_id": "/job/North-York-ON-CAN/Specialist-TIS-Product-Owner_74024-2",
-   "last_seen": "2027-01-01",
-   "location": "North York, ON, CAN",
-   "posted": "Posted Yesterday",
-   "relevant": false,
-   "source": "workday",
-   "tier": "P1",
-   "title": "Product Owner Specialist, Digital Customer Experience (Web & Mobile)",
-   "url": "https://enbridge.wd3.myworkdayjobs.com/en-US/enbridge_careers/job/North-York-ON-CAN/Specialist-TIS-Product-Owner_74024-2"
-  }
- ],
+ "excluded_by_details": [],
  "failed": [
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs",
    "id": "accenture-canada",
@@ -610,7 +665,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://altusgroup.wd3.myworkdayjobs.com/wday/cxs/altusgroup/AltusGroup/jobs",
    "id": "altus-group",
@@ -622,7 +677,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs?location=Markham (Caused by ConnectTimeoutErr",
    "id": "amd-canada",
@@ -634,7 +689,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://aritzia.wd3.myworkdayjobs.com/wday/cxs/aritzia/External/jobs",
    "id": "aritzia",
@@ -646,7 +701,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://bdo.wd3.myworkdayjobs.com/wday/cxs/bdo/BDO/jobs",
    "id": "bdo-canada",
@@ -658,7 +713,19 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
+   "complete": "no",
+   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfield/jobs",
+   "id": "brookfield",
+   "jobs_found": 0,
+   "name": "Brookfield",
+   "note": "",
+   "relevant_now": 0,
+   "scan_state": "failed",
+   "status": "fail"
+  },
+  {
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://canadagoose.wd3.myworkdayjobs.com/wday/cxs/canadagoose/CanadaGooseCareers/jobs",
    "id": "canada-goose",
@@ -670,7 +737,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://canadiantirecorporation.wd3.myworkdayjobs.com/wday/cxs/canadiantirecorporation/Enterprise_Externa",
    "id": "canadian-tire",
@@ -682,7 +749,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: ConnectionError: HTTPSConnectionPool(host='careers-capreit.icims.com', port=443): Max retries exceeded with url: /jobs/search (Caused by NameResolutionError(\"HTTPSConn",
    "id": "capreit",
@@ -694,7 +761,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://cbcrc.wd3.myworkdayjobs.com/wday/cxs/cbcrc/CBC_Radio-Canada_Future_Opportunities/jobs",
    "id": "cbc-radio-canada",
@@ -706,7 +773,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "avature: 数据异常: Avature 页面里找不到职位链接",
    "id": "cbre-canada",
@@ -718,7 +785,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://myview.wd3.myworkdayjobs.com/wday/cxs/myview/Choice_Properties_REIT/jobs",
    "id": "choice-properties-reit",
@@ -730,7 +797,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ci.wd3.myworkdayjobs.com/wday/cxs/ci/CI_FINANCIAL_EXTERNAL_CAREER-SITE/jobs",
    "id": "ci-financial",
@@ -742,7 +809,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/campus/jobs",
    "id": "cibc",
@@ -754,7 +821,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://cineplex.wd3.myworkdayjobs.com/wday/cxs/cineplex/Cineplex/jobs",
    "id": "cineplex",
@@ -766,19 +833,19 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://colliers.wd3.myworkdayjobs.com/wday/cxs/colliers/Colliers-External-Career-Site/jobs",
-   "id": "colliers",
+   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
+   "id": "citi-canada",
    "jobs_found": 0,
-   "name": "Colliers",
+   "name": "Citi Canada",
    "note": "",
    "relevant_now": 0,
    "scan_state": "failed",
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: SSLError: HTTPSConnectionPool(host='www.corus.ca', port=443): Max retries exceeded with url: /en/careers/ (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HAN",
    "id": "corus-entertainment",
@@ -790,7 +857,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: SSLError: HTTPSConnectionPool(host='careers.cpkcr.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTI",
    "id": "cpkc",
@@ -802,7 +869,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs",
    "id": "diageo-canada",
@@ -814,7 +881,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ellisdon.wd3.myworkdayjobs.com/wday/cxs/ellisdon/Ellis-Don/jobs",
    "id": "ellisdon",
@@ -826,19 +893,19 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/fidelitycanada/jobs",
-   "id": "fidelity-investments-canada",
+   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/115039ae-1763-4809-aee4-4788626c3420/jobs",
+   "id": "enbridge",
    "jobs_found": 0,
-   "name": "Fidelity Investments Canada",
+   "name": "Enbridge",
    "note": "",
    "relevant_now": 0,
    "scan_state": "failed",
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: HTTPError: 410 Client Error: Gone for url: https://jobs.workable.com/view/23H94p8G1Rrgw7VSvHTynA/hybrid-analyst%2C-investments-in-montreal-at-findev-canada",
    "id": "findev-canada",
@@ -850,19 +917,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://foresters.wd3.myworkdayjobs.com/wday/cxs/foresters/ForestersFinancialCareers/jobs",
-   "id": "foresters-financial",
-   "jobs_found": 0,
-   "name": "Foresters Financial",
-   "note": "",
-   "relevant_now": 0,
-   "scan_state": "failed",
-   "status": "fail"
-  },
-  {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fsra.wd3.myworkdayjobs.com/wday/cxs/fsra/FSRA_Careers/jobs",
    "id": "fsra",
@@ -874,7 +929,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "successfactors: HTTPError: 404 Client Error: Not Found for url: https://genumark.espwebsites.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0",
    "id": "genumark",
@@ -886,7 +941,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://gianttiger.wd3.myworkdayjobs.com/wday/cxs/gianttiger/gianttiger/jobs",
    "id": "giant-tiger",
@@ -898,7 +953,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: HTTPError: 403 Client Error: Forbidden for url: https://www.holtrenfrew.com/en/careers",
    "id": "holt-renfrew",
@@ -910,19 +965,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepotCanada/jobs",
-   "id": "home-depot-canada",
-   "jobs_found": 0,
-   "name": "Home Depot Canada",
-   "note": "",
-   "relevant_now": 0,
-   "scan_state": "failed",
-   "status": "fail"
-  },
-  {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://hydroottawa.wd3.myworkdayjobs.com/wday/cxs/hydroottawa/hydro_ottawa_careersite/jobs",
    "id": "hydro-ottawa",
@@ -934,7 +977,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ia.wd3.myworkdayjobs.com/wday/cxs/ia/Professional/jobs",
    "id": "ia-financial-group",
@@ -946,7 +989,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://imcoinvest.wd3.myworkdayjobs.com/wday/cxs/imcoinvest/IMCO/jobs",
    "id": "imco",
@@ -958,7 +1001,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://intactfc.wd3.myworkdayjobs.com/wday/cxs/intactfc/intactfc/jobs",
    "id": "intact-financial",
@@ -970,7 +1013,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://interac.wd3.myworkdayjobs.com/wday/cxs/interac/3097e84c-71fb-407f-adcb-00f61b5edd7c/jobs",
    "id": "interac",
@@ -982,7 +1025,19 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
+   "complete": "no",
+   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs",
+   "id": "jll-canada",
+   "jobs_found": 0,
+   "name": "JLL Canada",
+   "note": "",
+   "relevant_now": 0,
+   "scan_state": "failed",
+   "status": "fail"
+  },
+  {
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: ConnectionError: HTTPSConnectionPool(host='careers-kinaxis.icims.com', port=443): Max retries exceeded with url: /jobs/search (Caused by NameResolutionError(\"HTTPSConn",
    "id": "kinaxis",
@@ -994,7 +1049,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "sitemap: ConnectTimeout: HTTPSConnectionPool(host='careers.kpmg.ca', port=443): Max retries exceeded with url: /sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(hos",
    "id": "kpmg-canada",
@@ -1006,7 +1061,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://lcbo.wd3.myworkdayjobs.com/wday/cxs/lcbo/en/jobs",
    "id": "lcbo",
@@ -1018,7 +1073,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs",
    "id": "manulife",
@@ -1030,7 +1085,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: ReadTimeout: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=25)",
    "id": "mckinsey-company",
@@ -1042,7 +1097,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://moneris.wd3.myworkdayjobs.com/wday/cxs/moneris/Moneris/jobs",
    "id": "moneris",
@@ -1054,7 +1109,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: SSLError: HTTPSConnectionPool(host='mosaicjobs.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME]",
    "id": "mosaic-north-america",
@@ -1066,7 +1121,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: HTTPError: 403 Client Error: Forbidden for url: https://www.corporate.nestle.ca/en/jobs/students-graduates",
    "id": "nestl-canada",
@@ -1078,19 +1133,19 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs",
-   "id": "northern-trust-canada",
+   "detail": "page: ConnectTimeout: HTTPSConnectionPool(host='auditor.on.ca', port=443): Max retries exceeded with url: /careers.html (Caused by ConnectTimeoutError(<HTTPSConnection(host",
+   "id": "office-of-the-auditor-general-of-ontario",
    "jobs_found": 0,
-   "name": "Northern Trust Canada",
+   "name": "Office of the Auditor General of Ontario",
    "note": "",
    "relevant_now": 0,
    "scan_state": "failed",
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://olg.wd3.myworkdayjobs.com/wday/cxs/olg/Careers/jobs",
    "id": "olg",
@@ -1102,7 +1157,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://otppb.wd3.myworkdayjobs.com/wday/cxs/otppb/OntarioTeachers_Careers/jobs",
    "id": "ontario-teachers-pension-plan",
@@ -1114,7 +1169,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://optrust.wd3.myworkdayjobs.com/wday/cxs/optrust/OPTrust/jobs",
    "id": "optrust",
@@ -1126,7 +1181,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/OMERS_External/jobs",
    "id": "oxford-properties",
@@ -1138,7 +1193,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: ConnectTimeout: HTTPSConnectionPool(host='www.pepsicojobs.com', port=443): Max retries exceeded with url: /main/our-locations/northamerica/canada (Caused by ConnectTi",
    "id": "pepsico-canada",
@@ -1150,19 +1205,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://roberthalf.wd1.myworkdayjobs.com/wday/cxs/roberthalf/ProtivitiNA/jobs",
-   "id": "protiviti-canada",
-   "jobs_found": 0,
-   "name": "Protiviti Canada",
-   "note": "",
-   "relevant_now": 0,
-   "scan_state": "failed",
-   "status": "fail"
-  },
-  {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://investpsp.wd3.myworkdayjobs.com/wday/cxs/investpsp/psp_careers/jobs",
    "id": "psp-investments",
@@ -1174,7 +1217,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: HTTPError: 429 Client Error: Too Many Requests for url: https://www.purposeinvest.com/careers",
    "id": "purpose-investments",
@@ -1186,43 +1229,19 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "page: HTTPError: 403 Client Error: Forbidden for url: https://www.royalacademyofdance.org/en-au/about-the-rad/work-at-the-rad/",
-   "id": "royal-academy-of-dance-canada",
+   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/86fc1f63-187e-4628-9f50-45aba28f345e/jobs",
+   "id": "relx-lexisnexis-canada",
    "jobs_found": 0,
-   "name": "Royal Academy of Dance (Canada)",
+   "name": "RELX / LexisNexis Canada",
    "note": "",
    "relevant_now": 0,
    "scan_state": "failed",
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://rsm.wd1.myworkdayjobs.com/wday/cxs/rsm/RSMCareers/jobs",
-   "id": "rsm-canada",
-   "jobs_found": 0,
-   "name": "RSM Canada",
-   "note": "",
-   "relevant_now": 0,
-   "scan_state": "failed",
-   "status": "fail"
-  },
-  {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
-   "id": "state-street-canada",
-   "jobs_found": 0,
-   "name": "State Street Canada",
-   "note": "",
-   "relevant_now": 0,
-   "scan_state": "failed",
-   "status": "fail"
-  },
-  {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/Campus/jobs",
    "id": "sun-life",
@@ -1234,7 +1253,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tcenergy.wd3.myworkdayjobs.com/wday/cxs/tcenergy/CAREER_SITE_TC/jobs",
    "id": "tc-energy",
@@ -1246,7 +1265,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs",
    "id": "td-bank",
@@ -1258,19 +1277,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs",
-   "id": "thomson-reuters",
-   "jobs_found": 0,
-   "name": "Thomson Reuters",
-   "note": "",
-   "relevant_now": 0,
-   "scan_state": "failed",
-   "status": "fail"
-  },
-  {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://tmx.wd3.myworkdayjobs.com/wday/cxs/tmx/TMX_Careers/jobs",
    "id": "tmx-group",
@@ -1282,19 +1289,19 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/transunion/jobs",
-   "id": "transunion-canada",
+   "detail": "page: ConnectTimeout: HTTPSConnectionPool(host='tplfoundation.ca', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
+   "id": "toronto-public-library-foundation",
    "jobs_found": 0,
-   "name": "TransUnion Canada",
+   "name": "Toronto Public Library Foundation",
    "note": "",
    "relevant_now": 0,
    "scan_state": "failed",
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
    "id": "unilever-canada",
@@ -1306,7 +1313,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
    "id": "visa-canada",
@@ -1318,7 +1325,7 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "page: HTTPError: 404 Client Error: Not Found for url: https://www.scafom-rux-northamerica.com/en/en/career",
    "id": "scafom",
@@ -1333,19 +1340,7 @@
  "first_run": false,
  "needs_attention": [
   {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: 220 个职位",
-   "id": "3m-canada",
-   "jobs_found": 220,
-   "name": "3M Canada",
-   "note": "第 12 页读取失败（HTTPError），已读 220 个",
-   "relevant_now": 0,
-   "scan_state": "partial",
-   "status": "ok"
-  },
-  {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "avature: 163 个职位",
    "id": "bloomberg-toronto",
@@ -1357,31 +1352,19 @@
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "successfactors: 439 个职位",
+   "detail": "successfactors: 430 个职位",
    "id": "bombardier",
-   "jobs_found": 439,
+   "jobs_found": 430,
    "name": "Bombardier",
-   "note": "报告共 635 个，实际只读到 439 个",
+   "note": "报告共 635 个，实际只读到 430 个",
    "relevant_now": 0,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: 220 个职位",
-   "id": "broadridge-canada",
-   "jobs_found": 220,
-   "name": "Broadridge Canada",
-   "note": "第 12 页读取失败（HTTPError），已读 220 个",
-   "relevant_now": 0,
-   "scan_state": "partial",
-   "status": "ok"
-  },
-  {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "successfactors: 727 个职位",
    "id": "canada-post",
@@ -1393,7 +1376,7 @@
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: 62 个职位",
    "id": "capital-one-canada",
@@ -1405,7 +1388,7 @@
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "avature: 数据异常: Avature 页面里找不到职位链接",
    "id": "cbre-canada",
@@ -1417,31 +1400,19 @@
    "status": "fail"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: 20 个职位",
+   "detail": "workday: 100 个职位",
    "id": "ciena",
-   "jobs_found": 20,
+   "jobs_found": 100,
    "name": "Ciena",
-   "note": "第 2 页读取失败（HTTPError），已读 20 个",
+   "note": "第 6 页读取失败（HTTPError），已读 100 个",
    "relevant_now": 0,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: 181 个职位",
-   "id": "citi-canada",
-   "jobs_found": 181,
-   "name": "Citi Canada",
-   "note": "招聘板共 2000 个职位，按地点筛选只读目标地区",
-   "relevant_now": 1,
-   "scan_state": "partial",
-   "status": "ok"
-  },
-  {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "successfactors: 26 个职位",
    "id": "city-of-toronto",
@@ -1453,67 +1424,103 @@
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "successfactors: 139 个职位",
+   "detail": "successfactors: 132 个职位",
    "id": "cn-rail",
-   "jobs_found": 139,
+   "jobs_found": 132,
    "name": "CN Rail",
-   "note": "报告共 178 个，实际只读到 139 个",
+   "note": "报告共 178 个，实际只读到 132 个",
    "relevant_now": 0,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "successfactors: 197 个职位",
+   "detail": "successfactors: 180 个职位",
    "id": "colgate-palmolive-canada",
-   "jobs_found": 197,
+   "jobs_found": 180,
    "name": "Colgate-Palmolive Canada",
-   "note": "报告共 258 个，实际只读到 197 个",
+   "note": "报告共 258 个，实际只读到 180 个",
    "relevant_now": 0,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: 20 个职位",
-   "id": "cushman-wakefield-canada",
-   "jobs_found": 20,
-   "name": "Cushman & Wakefield Canada",
-   "note": "招聘板共 1938 个职位，按地点筛选只读目标地区；第 2 页读取失败（HTTPError），已读 20 个",
-   "relevant_now": 1,
+   "detail": "workday: 60 个职位",
+   "id": "colliers",
+   "jobs_found": 60,
+   "name": "Colliers",
+   "note": "第 4 页读取失败（HTTPError），已读 60 个",
+   "relevant_now": 2,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "successfactors: 328 个职位",
+   "detail": "workday: 23 个职位",
+   "id": "cushman-wakefield-canada",
+   "jobs_found": 23,
+   "name": "Cushman & Wakefield Canada",
+   "note": "招聘板共 1938 个职位，按地点筛选只读目标地区",
+   "relevant_now": 2,
+   "scan_state": "partial",
+   "status": "ok"
+  },
+  {
+   "checked": "2027-01-02",
+   "complete": "no",
+   "detail": "successfactors: 351 个职位",
    "id": "deloitte-canada",
-   "jobs_found": 328,
+   "jobs_found": 351,
    "name": "Deloitte Canada",
-   "note": "报告共 472 个，实际只读到 328 个",
+   "note": "报告共 472 个，实际只读到 351 个",
    "relevant_now": 7,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: 20 个职位",
-   "id": "enbridge",
-   "jobs_found": 20,
-   "name": "Enbridge",
-   "note": "第 2 页读取失败（HTTPError），已读 20 个；部分入口读取失败：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/cdn-cgi/jobs；workday: HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/115039ae-1763-4809-aee4-4788626c3420/jobs",
-   "relevant_now": 1,
+   "detail": "workday: 60 个职位",
+   "id": "fidelity-investments-canada",
+   "jobs_found": 60,
+   "name": "Fidelity Investments Canada",
+   "note": "第 4 页读取失败（HTTPError），已读 60 个",
+   "relevant_now": 4,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
+   "complete": "no",
+   "detail": "workday: 140 个职位",
+   "id": "general-mills-canada",
+   "jobs_found": 140,
+   "name": "General Mills Canada",
+   "note": "第 8 页读取失败（HTTPError），已读 140 个",
+   "relevant_now": 0,
+   "scan_state": "partial",
+   "status": "ok"
+  },
+  {
+   "checked": "2027-01-02",
+   "complete": "no",
+   "detail": "workday: 100 个职位",
+   "id": "home-depot-canada",
+   "jobs_found": 100,
+   "name": "Home Depot Canada",
+   "note": "第 6 页读取失败（HTTPError），已读 100 个",
+   "relevant_now": 0,
+   "scan_state": "partial",
+   "status": "ok"
+  },
+  {
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "successfactors: 9 个职位",
    "id": "ieso",
@@ -1525,31 +1532,19 @@
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: 25 个职位",
-   "id": "jll-canada",
-   "jobs_found": 25,
-   "name": "JLL Canada",
-   "note": "招聘板共 2000 个职位，按地点筛选只读目标地区",
-   "relevant_now": 1,
-   "scan_state": "partial",
-   "status": "ok"
-  },
-  {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: 137 个职位",
+   "detail": "workday: 120 个职位",
    "id": "kearney",
-   "jobs_found": 137,
+   "jobs_found": 120,
    "name": "Kearney",
-   "note": "部分入口读取失败：workday: HTTPError: 404 Client Error: Not Found for url: https://kearney.wd504.myworkdayjobs.com/wday/cxs/kearney/cdn-cgi/jobs",
+   "note": "第 7 页读取失败（HTTPError），已读 120 个；部分入口读取失败：workday: HTTPError: 404 Client Error: Not Found for url: https://kearney.wd504.myworkdayjobs.com/wday/cxs/kearney/cdn-cgi/jobs",
    "relevant_now": 1,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "avature: 433 个职位",
    "id": "lululemon",
@@ -1561,31 +1556,31 @@
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: 160 个职位",
-   "id": "mastercard-canada",
-   "jobs_found": 160,
-   "name": "Mastercard Canada",
-   "note": "第 9 页读取失败（HTTPError），已读 160 个",
+   "detail": "workday: 40 个职位",
+   "id": "mercer-canada",
+   "jobs_found": 40,
+   "name": "Mercer Canada",
+   "note": "招聘板共 1956 个职位，按地点筛选只读目标地区；第 3 页读取失败（HTTPError），已读 40 个",
+   "relevant_now": 2,
+   "scan_state": "partial",
+   "status": "ok"
+  },
+  {
+   "checked": "2027-01-02",
+   "complete": "no",
+   "detail": "workday: 140 个职位",
+   "id": "northern-trust-canada",
+   "jobs_found": 140,
+   "name": "Northern Trust Canada",
+   "note": "第 8 页读取失败（HTTPError），已读 140 个",
    "relevant_now": 0,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
-   "complete": "no",
-   "detail": "workday: 20 个职位",
-   "id": "mercer-canada",
-   "jobs_found": 20,
-   "name": "Mercer Canada",
-   "note": "招聘板共 1952 个职位，按地点筛选只读目标地区；第 2 页读取失败（HTTPError），已读 20 个",
-   "relevant_now": 1,
-   "scan_state": "partial",
-   "status": "ok"
-  },
-  {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: 19 个职位",
    "id": "nvidia",
@@ -1597,7 +1592,7 @@
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "successfactors: 31 个职位",
    "id": "ontario-power-generation",
@@ -1609,55 +1604,79 @@
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
-   "detail": "workday: 220 个职位",
+   "detail": "workday: 480 个职位",
    "id": "procter-gamble-canada",
-   "jobs_found": 220,
+   "jobs_found": 480,
    "name": "Procter & Gamble Canada",
-   "note": "第 12 页读取失败（HTTPError），已读 220 个",
+   "note": "第 25 页读取失败（HTTPError），已读 480 个",
    "relevant_now": 0,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
+   "complete": "no",
+   "detail": "workday: 40 个职位",
+   "id": "protiviti-canada",
+   "jobs_found": 40,
+   "name": "Protiviti Canada",
+   "note": "第 3 页读取失败（HTTPError），已读 40 个",
+   "relevant_now": 0,
+   "scan_state": "partial",
+   "status": "ok"
+  },
+  {
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: 60 个职位",
-   "id": "relx-lexisnexis-canada",
+   "id": "rsm-canada",
    "jobs_found": 60,
-   "name": "RELX / LexisNexis Canada",
-   "note": "第 4 页读取失败（HTTPError），已读 60 个；部分入口读取失败：workday: HTTPError: 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/cdn-cgi/jobs；workday: HTTPError: 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/86fc1f63-187e-4628-9f50-45aba28f345e/jobs",
+   "name": "RSM Canada",
+   "note": "第 4 页读取失败（HTTPError），已读 60 个",
    "relevant_now": 1,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
+   "complete": "no",
+   "detail": "workday: 140 个职位",
+   "id": "s-p-global",
+   "jobs_found": 140,
+   "name": "S&P Global (Ratings)",
+   "note": "第 8 页读取失败（HTTPError），已读 140 个",
+   "relevant_now": 0,
+   "scan_state": "partial",
+   "status": "ok"
+  },
+  {
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: 20 个职位",
-   "id": "s-p-global",
+   "id": "state-street-canada",
    "jobs_found": 20,
-   "name": "S&P Global (Ratings)",
+   "name": "State Street Canada",
    "note": "第 2 页读取失败（HTTPError），已读 20 个",
    "relevant_now": 0,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "successfactors: 10 个职位",
    "id": "toronto-hydro",
    "jobs_found": 10,
    "name": "Toronto Hydro",
    "note": "报告共 18 个，去重后只有 10 个",
-   "relevant_now": 3,
+   "relevant_now": 2,
    "scan_state": "partial",
    "status": "ok"
   },
   {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "complete": "no",
    "detail": "workday: 180 个职位",
    "id": "walmart-canada",
@@ -1670,94 +1689,98 @@
   }
  ],
  "new_employers": [],
- "new_relevant": [],
- "new_review": [
+ "new_relevant": [
   {
    "active": true,
-   "candidate_status": "review",
+   "candidate_status": "relevant",
    "details": {
-    "checked": "2027-01-01",
-    "deadline": "",
-    "flags": [],
-    "new_grad_text": false,
-    "ok": true,
-    "salary": "$81,256 - $106,649",
-    "years_min": 2
+    "checked": "2027-01-02",
+    "error": "职位页内容太少",
+    "ok": false
    },
-   "details_note": "经验≥2年；$81,256 - $106,649",
-   "eligibility": "B",
+   "details_note": "",
+   "eligibility": "C",
    "eligibility_notes": [
-    "要求 2 年经验"
+    "职位页没读到，只按职位名判断"
    ],
-   "employer": "Equifax Canada",
-   "employer_id": "equifax-canada",
-   "filter_reason": "没写地点，需确认是否在加拿大/目标城市；职位页要求 2 年经验",
-   "first_seen": "2027-01-01",
-   "first_seen_run": "20270101T185415Z-3c0f32",
-   "fit_reasons": "地点待确认、财务/审计/分析",
-   "fit_score": 26,
-   "job_id": "https://careers.equifax.com/en/jobs/j00180047/information-technology-security-analyst/",
-   "last_seen": "2027-01-01",
-   "location": "",
-   "posted": "",
-   "relevant": false,
+   "employer": "Fidelity Investments Canada",
+   "employer_id": "fidelity-investments-canada",
+   "filter_reason": "职能与地点相关",
+   "first_seen": "2027-01-02",
+   "first_seen_run": "20270102T033159Z-321d40",
+   "fit_reasons": "多伦多/渥太华、财务/审计/分析",
+   "fit_score": 72,
+   "job_id": "/job/Toronto-Office/Market-Research-Analyst_J73466-1",
+   "last_seen": "2027-01-02",
+   "location": "Toronto Office",
+   "posted": "Posted 8 Days Ago",
+   "relevant": true,
    "resume_family": "ba",
    "resume_version": "Business_Analyst",
-   "source": "page",
-   "tier": "P2",
-   "title": "Information Technology Security Analyst",
-   "url": "https://careers.equifax.com/en/jobs/j00180047/information-technology-security-analyst/"
+   "source": "workday",
+   "tier": "P1",
+   "title": "Market Research Analyst",
+   "url": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Toronto-Office/Market-Research-Analyst_J73466-1"
   },
   {
    "active": true,
-   "candidate_status": "review",
+   "candidate_status": "relevant",
    "details": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "deadline": "",
     "flags": [],
     "new_grad_text": false,
     "ok": true,
-    "salary": "$20.00 - $23.01/hour",
+    "salary": "$79,000 to $96,000",
     "years_min": 1
    },
-   "details_note": "经验≥1年；$20.00 - $23.01/hour",
+   "details_note": "经验≥1年；$79,000 to $96,000",
    "eligibility": "C",
    "eligibility_notes": [
     "职位名只有 assistant/coordinator 等通用词，职能是否对口需看描述"
    ],
-   "employer": "Lululemon",
-   "employer_id": "lululemon",
-   "filter_reason": "没写地点，需确认是否在加拿大/目标城市",
-   "first_seen": "2027-01-01",
-   "first_seen_run": "20270101T185415Z-3c0f32",
-   "fit_reasons": "地点待确认",
-   "fit_score": 26,
-   "job_id": "65219",
-   "last_seen": "2027-01-01",
-   "location": "",
-   "posted": "",
-   "relevant": false,
-   "resume_family": "commercial",
-   "resume_version": "Commercial_Product_Ops",
-   "source": "avature",
-   "tier": "P2",
-   "title": "Visual Merchandising Specialist | Blakeney Shopping Center",
-   "url": "https://careers.lululemon.com/en_US/careers/JobDetail/Visual-Merchandising-Specialist-Blakeney-Shopping-Center/65219"
+   "employer": "Fidelity Investments Canada",
+   "employer_id": "fidelity-investments-canada",
+   "filter_reason": "职能与地点相关",
+   "first_seen": "2027-01-02",
+   "first_seen_run": "20270102T033159Z-321d40",
+   "fit_reasons": "多伦多/渥太华、入门级",
+   "fit_score": 72,
+   "job_id": "/job/Mississauga-Office/Client-Experience-Associate--Investly_J74662",
+   "last_seen": "2027-01-02",
+   "location": "Mississauga Office",
+   "posted": "Posted 8 Days Ago",
+   "relevant": true,
+   "resume_family": "ba",
+   "resume_version": "Business_Analyst",
+   "source": "workday",
+   "tier": "P1",
+   "title": "Client Experience Associate, Investly",
+   "url": "https://fil.wd3.myworkdayjobs.com/en-US/fidelitycanada/job/Mississauga-Office/Client-Experience-Associate--Investly_J74662"
   }
  ],
+ "new_review": [],
  "newly_broken": [
   {
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://bdo.wd3.myworkdayjobs.com/wday/cxs/bdo/BDO/jobs",
-   "id": "bdo-canada",
-   "name": "BDO Canada",
+   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfield/jobs",
+   "id": "brookfield",
+   "name": "Brookfield",
+   "now": "failed",
+   "tier": "P0",
+   "was": "complete"
+  },
+  {
+   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
+   "id": "citi-canada",
+   "name": "Citi Canada",
    "now": "failed",
    "tier": "P1",
    "was": "partial"
   },
   {
-   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Profess",
-   "id": "unilever-canada",
-   "name": "Unilever Canada",
+   "detail": "workday: HTTPError: 429 Client Error: Too Many Requests for url: https://enbridge.wd3.myworkdayjobs.com/wday/cxs/enbridge/115039ae-1763-4809-aee4-4788",
+   "id": "enbridge",
+   "name": "Enbridge",
    "now": "failed",
    "tier": "P1",
    "was": "partial"
@@ -1766,64 +1789,145 @@
  "removed_relevant": [
   {
    "active": false,
-   "baseline": true,
+   "alt_urls": [
+    "https://foresters.wd3.myworkdayjobs.com/en-US/ForestersFinancialCareers/job/Remote-Office---Canada/Bilingual--French--Claims-Administrator_R-2345"
+   ],
    "candidate_status": "relevant",
    "change_history": [
     {
      "changes": {
       "posted": [
-       "8 Nov 2026",
-       "7 Dec 2026"
+       "Posted Today",
+       "Posted Yesterday"
       ]
      },
-     "date": "2026-12-07",
-     "run": "20261207T041948Z-4c5f0d"
+     "date": "2026-11-14",
+     "run": "20261114T171223Z-096dfd"
+    },
+    {
+     "changes": {
+      "posted": [
+       "Posted Yesterday",
+       "Posted 2 Days Ago"
+      ]
+     },
+     "date": "2026-11-15",
+     "run": "20261115T174854Z-1fb16f"
+    },
+    {
+     "changes": {
+      "posted": [
+       "Posted 2 Days Ago",
+       "Posted 4 Days Ago"
+      ]
+     },
+     "date": "2026-11-18",
+     "run": "20261118T043028Z-0685ee"
+    },
+    {
+     "changes": {
+      "posted": [
+       "Posted 4 Days Ago",
+       "Posted 6 Days Ago"
+      ]
+     },
+     "date": "2026-11-19",
+     "run": "20261119T193132Z-654877"
     }
    ],
-   "closed_run": "20270101T185415Z-3c0f32",
-   "closed_seen": "2027-01-01",
+   "closed_run": "20270102T033159Z-321d40",
+   "closed_seen": "2027-01-02",
    "details": {
     "checked": "2026-11-13",
     "deadline": "",
     "flags": [],
-    "new_grad_text": false,
+    "new_grad_text": true,
+    "ok": true,
+    "salary": "$50,000 - $70,000",
+    "years_min": null
+   },
+   "details_note": "写明应届可申；$50,000 - $70,000",
+   "eligibility": "A",
+   "eligibility_notes": [],
+   "employer": "Foresters Financial",
+   "employer_id": "foresters-financial",
+   "filter_reason": "职能与地点相关",
+   "first_seen": "2026-11-13",
+   "first_seen_run": "20261113T183457Z-b74ae7",
+   "fit_reasons": "多伦多/渥太华、运营/项目类",
+   "fit_score": 53,
+   "job_id": "/job/Toronto-Ontario/Bilingual--French--Claims-Administrator_R-2345",
+   "last_modified_seen": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "location": "Toronto, Ontario",
+   "posted": "Posted 6 Days Ago",
+   "relevant": true,
+   "resume_family": "coordination",
+   "resume_version": "Coordination_Client_Ops",
+   "source": "workday",
+   "tier": "P2",
+   "title": "Bilingual (French) Claims Administrator",
+   "url": "https://foresters.wd3.myworkdayjobs.com/en-US/ForestersFinancialCareers/job/Toronto-Ontario/Bilingual--French--Claims-Administrator_R-2345"
+  },
+  {
+   "active": false,
+   "candidate_status": "relevant",
+   "closed_run": "20270102T033159Z-321d40",
+   "closed_seen": "2027-01-02",
+   "details": {
+    "checked": "2026-12-11",
+    "deadline": "",
+    "flags": [],
+    "new_grad_text": true,
     "ok": true,
     "salary": "",
     "years_min": null
    },
-   "employer": "City of Ottawa",
-   "employer_id": "city-of-ottawa",
-   "filter_reason": "职能相关；地点未注明",
-   "first_seen": "2026-11-09",
-   "first_seen_run": "20261109T211917Z-3724fa",
-   "job_id": "1291457347",
-   "last_modified_seen": "2026-12-07",
+   "details_note": "写明应届可申",
+   "eligibility": "A",
+   "eligibility_notes": [],
+   "employer": "Scotiabank",
+   "employer_id": "scotiabank",
+   "filter_reason": "职能与地点相关",
+   "first_seen": "2026-12-11",
+   "first_seen_run": "20261211T042911Z-016902",
+   "fit_reasons": "多伦多/渥太华、财务/审计/分析",
+   "fit_score": 83,
+   "job_id": "607088117",
    "last_seen": "2027-01-01",
-   "location": "",
-   "posted": "7 Dec 2026",
+   "location": "Toronto, ON, CA, M5H1H1",
+   "posted": "Dec 11, 2026",
    "relevant": true,
+   "resume_family": "ba",
+   "resume_version": "Business_Analyst",
    "source": "successfactors",
-   "tier": "P2",
-   "title": "Waste Collection Operator Trainee",
-   "url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Waste-Collection-Operator-Trainee-ON-Ottawa%2C-ON/1291457347/"
+   "tier": "P0",
+   "title": "Business Analyst Specialist",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Business-Analyst-Specialist-ON-M5H1H1/607088117/"
   }
  ],
  "reopened_relevant": [],
- "scan_id": "20270101T185415Z-3c0f32",
+ "scan_id": "20270102T033159Z-321d40",
  "scan_states": {
-  "complete": 125,
-  "failed": 60,
+  "complete": 129,
+  "failed": 56,
   "invalid": 1,
   "not_configured": 246,
-  "partial": 27,
-  "unverified": 72,
-  "zero_jobs": 158
+  "partial": 28,
+  "unverified": 69,
+  "zero_jobs": 160
  },
- "scanned_at": "2027-01-01T18:54:15+00:00",
+ "scanned_at": "2027-01-02T03:31:59+00:00",
  "unreadable": [
   {
    "id": "accenture-canada",
    "name": "Accenture Canada",
+   "scan_state": "failed",
+   "tier": "P0"
+  },
+  {
+   "id": "brookfield",
+   "name": "Brookfield",
    "scan_state": "failed",
    "tier": "P0"
   },
@@ -1882,12 +1986,6 @@
    "tier": "P0"
   },
   {
-   "id": "thomson-reuters",
-   "name": "Thomson Reuters",
-   "scan_state": "failed",
-   "tier": "P0"
-  },
-  {
    "id": "amd-canada",
    "name": "AMD Canada",
    "scan_state": "failed",
@@ -1912,8 +2010,14 @@
    "tier": "P1"
   },
   {
-   "id": "fidelity-investments-canada",
-   "name": "Fidelity Investments Canada",
+   "id": "citi-canada",
+   "name": "Citi Canada",
+   "scan_state": "failed",
+   "tier": "P1"
+  },
+  {
+   "id": "enbridge",
+   "name": "Enbridge",
    "scan_state": "failed",
    "tier": "P1"
   },
@@ -1968,6 +2072,12 @@
   {
    "id": "tmx-group",
    "name": "TMX Group",
+   "scan_state": "failed",
+   "tier": "P1"
+  },
+  {
+   "id": "toronto-public-library-foundation",
+   "name": "Toronto Public Library Foundation",
    "scan_state": "failed",
    "tier": "P1"
   },
@@ -2344,12 +2454,6 @@
    "tier": "P2"
   },
   {
-   "id": "colliers",
-   "name": "Colliers",
-   "scan_state": "failed",
-   "tier": "P2"
-  },
-  {
    "id": "comfort-living",
    "name": "Comfort of Living",
    "scan_state": "not_configured",
@@ -2542,12 +2646,6 @@
    "tier": "P2"
   },
   {
-   "id": "foresters-financial",
-   "name": "Foresters Financial",
-   "scan_state": "failed",
-   "tier": "P2"
-  },
-  {
    "id": "future-appliances",
    "name": "Future Appliances Inc.",
    "scan_state": "not_configured",
@@ -2644,12 +2742,6 @@
    "tier": "P2"
   },
   {
-   "id": "home-depot-canada",
-   "name": "Home Depot Canada",
-   "scan_state": "failed",
-   "tier": "P2"
-  },
-  {
    "id": "homeequity-bank",
    "name": "HomeEquity Bank",
    "scan_state": "not_configured",
@@ -2713,6 +2805,12 @@
    "id": "integricon",
    "name": "Integricon",
    "scan_state": "not_configured",
+   "tier": "P2"
+  },
+  {
+   "id": "jll-canada",
+   "name": "JLL Canada",
+   "scan_state": "failed",
    "tier": "P2"
   },
   {
@@ -2968,12 +3066,6 @@
    "tier": "P2"
   },
   {
-   "id": "northern-trust-canada",
-   "name": "Northern Trust Canada",
-   "scan_state": "failed",
-   "tier": "P2"
-  },
-  {
    "id": "nova-networks",
    "name": "Nova Networks",
    "scan_state": "not_configured",
@@ -2994,6 +3086,12 @@
   {
    "id": "optrust",
    "name": "OPTrust",
+   "scan_state": "failed",
+   "tier": "P2"
+  },
+  {
+   "id": "office-of-the-auditor-general-of-ontario",
+   "name": "Office of the Auditor General of Ontario",
    "scan_state": "failed",
    "tier": "P2"
   },
@@ -3130,12 +3228,6 @@
    "tier": "P2"
   },
   {
-   "id": "protiviti-canada",
-   "name": "Protiviti Canada",
-   "scan_state": "failed",
-   "tier": "P2"
-  },
-  {
    "id": "purpose-investments",
    "name": "Purpose Investments",
    "scan_state": "failed",
@@ -3154,6 +3246,12 @@
    "tier": "P2"
   },
   {
+   "id": "relx-lexisnexis-canada",
+   "name": "RELX / LexisNexis Canada",
+   "scan_state": "failed",
+   "tier": "P2"
+  },
+  {
    "id": "risc-foundation",
    "name": "RISC Foundation",
    "scan_state": "not_configured",
@@ -3163,12 +3261,6 @@
    "id": "rpm-home-team",
    "name": "RPM @ Home Team Ltd",
    "scan_state": "not_configured",
-   "tier": "P2"
-  },
-  {
-   "id": "rsm-canada",
-   "name": "RSM Canada",
-   "scan_state": "failed",
    "tier": "P2"
   },
   {
@@ -3193,12 +3285,6 @@
    "id": "romet-limited",
    "name": "Romet Limited",
    "scan_state": "not_configured",
-   "tier": "P2"
-  },
-  {
-   "id": "royal-academy-of-dance-canada",
-   "name": "Royal Academy of Dance (Canada)",
-   "scan_state": "failed",
    "tier": "P2"
   },
   {
@@ -3343,12 +3429,6 @@
    "id": "standards-council",
    "name": "Standards Council of Canada",
    "scan_state": "not_configured",
-   "tier": "P2"
-  },
-  {
-   "id": "state-street-canada",
-   "name": "State Street Canada",
-   "scan_state": "failed",
    "tier": "P2"
   },
   {
@@ -3511,12 +3591,6 @@
    "id": "toureto-travel-tours",
    "name": "Toureto Travel and Tours Inc",
    "scan_state": "not_configured",
-   "tier": "P2"
-  },
-  {
-   "id": "transunion-canada",
-   "name": "TransUnion Canada",
-   "scan_state": "failed",
    "tier": "P2"
   },
   {
